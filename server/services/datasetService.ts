@@ -7,10 +7,10 @@ import type {
   FullAnalysisReport,
   ProcessingConfig,
   RecordClassification,
-} from '../models/types';
-import { compareBaselinesForDrift } from '../processing/driftEngine';
-import { DatasetValidationError, processDataset, recordsToCsv } from '../processing/engine';
-import { assertSafeId, type StorageAdapter } from '../storage/localStorage';
+} from '../models/types.js';
+import { compareBaselinesForDrift } from '../processing/driftEngine.js';
+import { DatasetValidationError, processDataset, recordsToCsv } from '../processing/engine.js';
+import { assertSafeId, type StorageAdapter } from '../storage/localStorage.js';
 
 export interface IngestDatasetParams {
   buffer: Buffer;

@@ -1,10 +1,10 @@
 import { Router, type Request, type Response, type NextFunction } from 'express';
 import multer from 'multer';
 import path from 'node:path';
-import { ProcessingConfigSchema, type RecordClassification } from '../models/types';
-import { DatasetValidationError } from '../processing/engine';
-import type { DatasetService } from '../services/datasetService';
-import { SAMPLE_DATASETS } from '../services/samples';
+import { ProcessingConfigSchema, type RecordClassification } from '../models/types.js';
+import { DatasetValidationError } from '../processing/engine.js';
+import type { DatasetService } from '../services/datasetService.js';
+import { SAMPLE_DATASETS } from '../services/samples.js';
 
 const MAX_UPLOAD_BYTES = 10 * 1024 * 1024; // 10 MB
 

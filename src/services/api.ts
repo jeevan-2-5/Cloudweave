@@ -22,7 +22,18 @@ async function handleJson<T>(res: Response): Promise<T> {
     try {
       data = JSON.parse(text);
     } catch {
-      throw new Error(res.ok ? 'Invalid JSON received from server.' : text.slice(0, 200));
+      if (res.ok) {
+        throw new Error('Invalid JSON received from server.');
+      }
+      if (res.status === 413) {
+        throw new Error('Uploaded file exceeds the host request size limit.');
+      }
+      if (res.status === 404) {
+        throw new Error(
+          'API endpoint returned 404 (not found). Ensure the backend server or serverless /api function is deployed.',
+        );
+      }
+      throw new Error(text.slice(0, 200));
     }
   }
   if (!res.ok) {
@@ -197,15 +208,41 @@ export const api = {
       body: JSON.stringify({ forceReprocess }),
     });
     const text = await res.text();
-    const parsed = text ? JSON.parse(text) : null;
-    // Note: backend intentionally returns 502 with structured { source, run } when upstream source fails
+    let parsed: {
+      source?: DataSourceConfig;
+      run?: SourceRunRecord;
+      analysisId?: string | null;
+      unchanged?: boolean;
+      error?: string;
+    } | null = null;
+    if (text) {
+      try {
+        parsed = JSON.parse(text);
+      } catch {
+        throw new Error(
+          res.ok
+            ? 'Invalid JSON received from server.'
+            : `Source collection failed (${res.status}): ${text.slice(0, 160)}`,
+        );
+      }
+    }
     if (res.status === 502 && parsed && parsed.source && parsed.run) {
-      return parsed;
+      return parsed as {
+        source: DataSourceConfig;
+        run: SourceRunRecord;
+        analysisId: string | null;
+        unchanged: boolean;
+      };
     }
     if (!res.ok) {
       throw new Error(parsed?.error || `Source collection failed (${res.status})`);
     }
-    return parsed;
+    return parsed as {
+      source: DataSourceConfig;
+      run: SourceRunRecord;
+      analysisId: string | null;
+      unchanged: boolean;
+    };
   },
 
   getPipelineHistory: async (): Promise<{

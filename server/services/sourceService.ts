@@ -4,11 +4,11 @@ import type {
   DataSourceConfig,
   SourceProvider,
   SourceRunRecord,
-} from '../models/types';
-import { CreateSourceSchema } from '../models/types';
-import { DatasetValidationError } from '../processing/engine';
-import { assertSafeId, type StorageAdapter } from '../storage/localStorage';
-import type { DatasetService } from './datasetService';
+} from '../models/types.js';
+import { CreateSourceSchema } from '../models/types.js';
+import { DatasetValidationError } from '../processing/engine.js';
+import { assertSafeId, type StorageAdapter } from '../storage/localStorage.js';
+import type { DatasetService } from './datasetService.js';
 
 /**
  * Strict outbound host allowlist (SSRF protection).

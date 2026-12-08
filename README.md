@@ -70,6 +70,13 @@ npx tsx --test server/processing/engine.test.ts   # Runs backend engine tests
 - `POST /api/pipeline/:jobId/replay`
 - `GET /api/dashboard/overview`
 
+## Deploying to Vercel
+
+`vercel.json` and `api/index.ts` configure Vercel to serve the Vite frontend from `dist/` and route all `/api/*` requests to the shared Express app (`server/app.ts`) as a Vercel Serverless Function:
+
+- **Storage:** Because Vercel serverless filesystems are read-only outside `/tmp`, `LocalStorageAdapter` automatically stores files under `/tmp/cloudweave-storage` when `VERCEL` is set. Serverless `/tmp` storage is **ephemeral** (it resets on cold starts and is not shared across instances). For durable persistence across restarts, deploy on a persistent Node host (e.g., Cloud Run, Railway, Render) or swap `StorageAdapter` for Amazon S3 / a database.
+- **Upload size:** Local Node allows uploads up to **10 MB**; Vercel serverless functions cap incoming HTTP request bodies at **4.5 MB**.
+
 ## Local vs. Future AWS Cloud Integration
 
 No AWS services are connected while running locally. Modular adapter interfaces (`StorageAdapter`, `QueueAdapter`) let you replace:

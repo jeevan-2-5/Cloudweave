@@ -5,8 +5,8 @@ import type {
   DriftComparisonResult,
   DriftSeverity,
   NumericDriftFeature,
-} from '../models/types';
-import { toFiniteNumber } from './isolationForest';
+} from '../models/types.js';
+import { toFiniteNumber } from './isolationForest.js';
 
 const EPSILON = 0.005;
 const MAX_SAMPLE_FOR_KS = 500;

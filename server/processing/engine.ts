@@ -11,10 +11,10 @@ import type {
   ProcessingConfig,
   ReliabilityTier,
   ScoringWeights,
-} from '../models/types';
-import { ProcessingConfigSchema } from '../models/types';
-import { runExplainableIsolationForest, toFiniteNumber } from './isolationForest';
-import { buildDatasetBaseline, computeSchemaSignature } from './driftEngine';
+} from '../models/types.js';
+import { ProcessingConfigSchema } from '../models/types.js';
+import { runExplainableIsolationForest, toFiniteNumber } from './isolationForest.js';
+import { buildDatasetBaseline, computeSchemaSignature } from './driftEngine.js';
 
 const FORBIDDEN_KEYS = new Set(['__proto__', 'constructor', 'prototype']);
 const MISSING_STRING_RE = /^(na|n\/a|null|nan|none|undefined|-)$/i;

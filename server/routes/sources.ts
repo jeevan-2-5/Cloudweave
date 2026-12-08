@@ -1,5 +1,5 @@
 import { Router, type Request, type Response, type NextFunction } from 'express';
-import { ALLOWED_EXTERNAL_HOSTS, type SourceService } from '../services/sourceService';
+import { ALLOWED_EXTERNAL_HOSTS, type SourceService } from '../services/sourceService.js';
 
 export function createSourceRoutes(sourceService: SourceService): Router {
   const router = Router();

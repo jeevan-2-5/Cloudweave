@@ -3,7 +3,7 @@ import type {
   ColumnProfile,
   FeatureDeviation,
   FlaggedAnomaly,
-} from '../models/types';
+} from '../models/types.js';
 
 /**
  * Deterministic seeded PRNG (Mulberry32) so Isolation Forest splits are reproducible

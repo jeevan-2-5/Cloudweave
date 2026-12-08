@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import type {
   ActivityEvent,
@@ -8,7 +9,7 @@ import type {
   DatasetSummary,
   FullAnalysisReport,
   PipelineJobRecord,
-} from '../models/types';
+} from '../models/types.js';
 
 export type StorageBucket =
   | 'raw'
@@ -35,6 +36,7 @@ const SAFE_ID_RE = /^[a-zA-Z0-9_-]{4,80}$/;
  */
 export interface StorageAdapter {
   readonly mode: 'local';
+  readonly isEphemeral: boolean;
   ensureInitialized(): void;
   resolveSafePath(bucket: StorageBucket, filename: string): string;
   writeBuffer(bucket: StorageBucket, filename: string, content: Buffer): void;
@@ -69,13 +71,57 @@ export function assertSafeId(value: string, label = 'identifier'): string {
   return value;
 }
 
+export function resolveDefaultStorageRoot(): { rootDir: string; isEphemeral: boolean } {
+  if (process.env.CLOUDWEAVE_STORAGE_DIR) {
+    return {
+      rootDir: path.resolve(process.env.CLOUDWEAVE_STORAGE_DIR),
+      isEphemeral: false,
+    };
+  }
+  if (process.env.VERCEL || process.env.AWS_LAMBDA_FUNCTION_NAME) {
+    return {
+      rootDir: path.resolve(os.tmpdir(), 'cloudweave-storage'),
+      isEphemeral: true,
+    };
+  }
+  return {
+    rootDir: path.resolve(process.cwd(), 'storage'),
+    isEphemeral: false,
+  };
+}
+
 export class LocalStorageAdapter implements StorageAdapter {
   readonly mode = 'local' as const;
-  private readonly rootDir: string;
+  readonly isEphemeral: boolean;
+  private rootDir: string;
 
   constructor(rootDir?: string) {
-    this.rootDir = path.resolve(rootDir ?? path.join(process.cwd(), 'storage'));
-    this.ensureInitialized();
+    if (rootDir) {
+      this.rootDir = path.resolve(rootDir);
+      this.isEphemeral = false;
+      this.ensureInitialized();
+      return;
+    }
+
+    const resolved = resolveDefaultStorageRoot();
+    this.rootDir = resolved.rootDir;
+    try {
+      this.ensureInitialized();
+      this.isEphemeral = resolved.isEphemeral;
+    } catch (err) {
+      const code = (err as NodeJS.ErrnoException)?.code;
+      if (!resolved.isEphemeral && (code === 'EROFS' || code === 'EACCES' || code === 'EPERM')) {
+        this.rootDir = path.resolve(os.tmpdir(), 'cloudweave-storage');
+        this.isEphemeral = true;
+        this.ensureInitialized();
+        return;
+      }
+      throw err;
+    }
+  }
+
+  getRootDir(): string {
+    return this.rootDir;
   }
 
   ensureInitialized(): void {
@@ -227,5 +273,3 @@ export class LocalStorageAdapter implements StorageAdapter {
     this.writeJson('metadata', 'activity.json', updated);
   }
 }
-
-export const storage = new LocalStorageAdapter();

@@ -1,5 +1,5 @@
 import { Router, type Request, type Response, type NextFunction } from 'express';
-import type { QueueAdapter } from '../services/pipelineService';
+import type { QueueAdapter } from '../services/pipelineService.js';
 
 export function createPipelineRoutes(queueAdapter: QueueAdapter): Router {
   const router = Router();

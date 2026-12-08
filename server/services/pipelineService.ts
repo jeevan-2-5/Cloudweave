@@ -3,10 +3,10 @@ import type {
   PipelineAttempt,
   PipelineJobRecord,
   SimulatePipelineRequest,
-} from '../models/types';
-import { SimulatePipelineRequestSchema } from '../models/types';
-import { DatasetValidationError } from '../processing/engine';
-import { assertSafeId, type StorageAdapter } from '../storage/localStorage';
+} from '../models/types.js';
+import { SimulatePipelineRequestSchema } from '../models/types.js';
+import { DatasetValidationError } from '../processing/engine.js';
+import { assertSafeId, type StorageAdapter } from '../storage/localStorage.js';
 
 /**
  * Modular queue/worker contract designed so LocalSimulatedQueueAdapter

@@ -3,13 +3,13 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { processDataset, DatasetValidationError, recordsToCsv } from './engine';
-import { compareBaselinesForDrift } from './driftEngine';
-import { LocalStorageAdapter } from '../storage/localStorage';
-import { DatasetService } from '../services/datasetService';
-import { validateSafeExternalUrl } from '../services/sourceService';
-import { LocalSimulatedQueueAdapter } from '../services/pipelineService';
-import { SAMPLE_DATASETS } from '../services/samples';
+import { processDataset, DatasetValidationError, recordsToCsv } from './engine.js';
+import { compareBaselinesForDrift } from './driftEngine.js';
+import { LocalStorageAdapter, resolveDefaultStorageRoot } from '../storage/localStorage.js';
+import { DatasetService } from '../services/datasetService.js';
+import { validateSafeExternalUrl } from '../services/sourceService.js';
+import { LocalSimulatedQueueAdapter } from '../services/pipelineService.js';
+import { SAMPLE_DATASETS } from '../services/samples.js';
 
 function getSampleBuffer(key: string): { buffer: Buffer; filename: string; format: 'csv' | 'json' } {
   const spec = SAMPLE_DATASETS.find((s) => s.key === key);
@@ -293,5 +293,31 @@ test('8. Enforces path traversal protection, SSRF allowlist, persistence across 
     assert.equal(recovered.attemptCount, 4);
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+});
+
+test('9. Resolves ephemeral /tmp storage automatically on Vercel serverless runtime', () => {
+  const prevVercel = process.env.VERCEL;
+  const prevLambda = process.env.AWS_LAMBDA_FUNCTION_NAME;
+  const prevCustom = process.env.CLOUDWEAVE_STORAGE_DIR;
+  try {
+    delete process.env.CLOUDWEAVE_STORAGE_DIR;
+    delete process.env.AWS_LAMBDA_FUNCTION_NAME;
+    process.env.VERCEL = '1';
+    const serverless = resolveDefaultStorageRoot();
+    assert.equal(serverless.isEphemeral, true);
+    assert.equal(serverless.rootDir, path.resolve(os.tmpdir(), 'cloudweave-storage'));
+
+    delete process.env.VERCEL;
+    const local = resolveDefaultStorageRoot();
+    assert.equal(local.isEphemeral, false);
+    assert.equal(local.rootDir, path.resolve(process.cwd(), 'storage'));
+  } finally {
+    if (prevVercel === undefined) delete process.env.VERCEL;
+    else process.env.VERCEL = prevVercel;
+    if (prevLambda === undefined) delete process.env.AWS_LAMBDA_FUNCTION_NAME;
+    else process.env.AWS_LAMBDA_FUNCTION_NAME = prevLambda;
+    if (prevCustom === undefined) delete process.env.CLOUDWEAVE_STORAGE_DIR;
+    else process.env.CLOUDWEAVE_STORAGE_DIR = prevCustom;
   }
 });
