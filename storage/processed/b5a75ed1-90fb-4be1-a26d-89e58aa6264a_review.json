@@ -1,0 +1,42 @@
+[
+  {
+    "rowIndex": 19,
+    "classification": "review",
+    "data": {
+      "reading_id": 19,
+      "interval_utc": "2026-09-01T18:00:00.000Z",
+      "region": "west_coastal",
+      "load_mw": 892.4,
+      "frequency_hz": 58.62,
+      "renewable_share_pct": 38,
+      "transformer_temp_c": 74.2
+    },
+    "issues": [
+      "Flagged for review by Isolation Forest (anomaly score 0.839 ≥ 0.580).",
+      "frequency_hz is 58.62, significantly lower than the typical interquartile range (59.98–60.02, mean 59.97, z = -6.60, p2)."
+    ],
+    "anomalyScore": 0.8393,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 37,
+    "classification": "review",
+    "data": {
+      "reading_id": 37,
+      "interval_utc": "2026-09-02T12:00:00.000Z",
+      "region": "west_coastal",
+      "load_mw": 112.5,
+      "frequency_hz": 59.985,
+      "renewable_share_pct": 94.2,
+      "transformer_temp_c": 39.1
+    },
+    "issues": [
+      "Flagged for review by Isolation Forest (anomaly score 0.798 ≥ 0.580).",
+      "renewable_share_pct is 94.20, significantly higher than the typical interquartile range (38–50.70, mean 44.93, z = +4.89, p100)."
+    ],
+    "anomalyScore": 0.7982,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  }
+]

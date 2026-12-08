@@ -1,0 +1,70 @@
+{
+  "analysisId": "3ce99dbc-39bc-4554-85c6-f7041c10794d",
+  "datasetName": "support_tickets_text_only",
+  "sourceType": "upload",
+  "sourceLabel": "Manual file upload",
+  "createdAt": "2026-12-08T16:46:00.653Z",
+  "rowCount": 14,
+  "columns": [
+    {
+      "name": "ticket_id",
+      "inferredType": "string"
+    },
+    {
+      "name": "created_at",
+      "inferredType": "date"
+    },
+    {
+      "name": "queue",
+      "inferredType": "string"
+    },
+    {
+      "name": "priority",
+      "inferredType": "string"
+    },
+    {
+      "name": "resolution_note",
+      "inferredType": "string"
+    }
+  ],
+  "schemaSignature": "created_at|priority|queue|resolution_note|ticket_id",
+  "numericFeatures": {},
+  "categoricalFeatures": {
+    "queue": {
+      "total": 14,
+      "counts": {
+        "billing": 3,
+        "ingestion": 4,
+        "schema": 4,
+        "access": 3
+      }
+    },
+    "priority": {
+      "total": 14,
+      "counts": {
+        "low": 6,
+        "high": 3,
+        "medium": 5
+      }
+    },
+    "resolution_note": {
+      "total": 14,
+      "counts": {
+        "Updated invoice billing contact address": 1,
+        "Re-ran delayed partner CSV feed after timeout": 1,
+        "Approved optional humidity unit column addition": 1,
+        "Clarified monthly storage retention window": 1,
+        "Rotated read-only analytics service token": 1,
+        "Investigated upstream 503 response window": 1,
+        "Documented ISO-8601 UTC timestamp convention": 1,
+        "Added analyst group to processed bucket policy": 1,
+        "Verified deduplication checksum behavior": 1,
+        "Exported annual compliance summary report": 1,
+        "Flagged unexpected mixed string values in telemetry": 1,
+        "Confirmed audit trail logging destination": 1,
+        "Configured retry backoff multiplier to 2x": 1,
+        "Validated baseline archive compatibility rules": 1
+      }
+    }
+  }
+}

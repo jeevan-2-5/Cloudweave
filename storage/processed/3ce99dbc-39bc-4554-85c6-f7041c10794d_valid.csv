@@ -1,0 +1,15 @@
+_row_index,_classification,_anomaly_score,_issues,ticket_id,created_at,queue,priority,resolution_note
+1,valid,,,TCK-101,2026-10-01,billing,low,Updated invoice billing contact address
+2,valid,,,TCK-102,2026-10-01,ingestion,high,Re-ran delayed partner CSV feed after timeout
+3,valid,,,TCK-103,2026-10-02,schema,medium,Approved optional humidity unit column addition
+4,valid,,,TCK-104,2026-10-02,billing,low,Clarified monthly storage retention window
+5,valid,,,TCK-105,2026-10-03,access,medium,Rotated read-only analytics service token
+6,valid,,,TCK-106,2026-10-03,ingestion,high,Investigated upstream 503 response window
+7,valid,,,TCK-107,2026-10-04,schema,low,Documented ISO-8601 UTC timestamp convention
+8,valid,,,TCK-108,2026-10-04,access,medium,Added analyst group to processed bucket policy
+9,valid,,,TCK-109,2026-10-05,ingestion,medium,Verified deduplication checksum behavior
+10,valid,,,TCK-110,2026-10-05,billing,low,Exported annual compliance summary report
+11,valid,,,TCK-111,2026-10-06,schema,high,Flagged unexpected mixed string values in telemetry
+12,valid,,,TCK-112,2026-10-06,access,low,Confirmed audit trail logging destination
+13,valid,,,TCK-113,2026-10-07,ingestion,medium,Configured retry backoff multiplier to 2x
+14,valid,,,TCK-114,2026-10-07,schema,low,Validated baseline archive compatibility rules

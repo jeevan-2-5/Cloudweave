@@ -1,0 +1,1491 @@
+{
+  "summary": {
+    "analysisId": "8cd9ad5d-dab4-474c-8a75-5105791b9c4b",
+    "datasetName": "San Francisco Hourly Weather (2026-12-08)",
+    "originalFilename": "san_francisco_hourly_weather_2026-12-08.json",
+    "fileFormat": "json",
+    "fileSizeBytes": 17731,
+    "contentHash": "6a46bbae0417ac2210f44e0b3a0be9634ac2064d60ba9dd8fba70caddae9280f",
+    "duplicateOfAnalysisId": null,
+    "sourceType": "api",
+    "sourceId": "src_openmeteo_sf",
+    "sourceLabel": "open-meteo-forecast · San Francisco, US",
+    "processedAt": "2026-12-08T16:47:53.462Z",
+    "processingDurationMs": 87,
+    "totalRows": 72,
+    "totalColumns": 8,
+    "validCount": 67,
+    "reviewCount": 5,
+    "rejectedCount": 0,
+    "missingCells": 0,
+    "duplicateCount": 0,
+    "invalidValueCount": 0,
+    "anomalyCount": 5,
+    "anomalyStatus": "completed",
+    "qualityScore": 99,
+    "classification": "Excellent",
+    "schemaSignature": "cloud_cover|location|precipitation|relative_humidity_2m|surface_pressure|temperature_2m|timestamp|wind_speed_10m",
+    "rawStoredFilename": "8cd9ad5d-dab4-474c-8a75-5105791b9c4b.json"
+  },
+  "config": {
+    "requiredColumns": [],
+    "numericRanges": [],
+    "maxMissingRatioPerRow": 0.5,
+    "rejectDuplicates": true,
+    "contamination": 0.08,
+    "weights": {
+      "completeness": 25,
+      "validity": 30,
+      "uniqueness": 20,
+      "schemaCompliance": 15,
+      "anomalyStability": 10
+    }
+  },
+  "columns": [
+    {
+      "name": "timestamp",
+      "inferredType": "date",
+      "nonNullCount": 72,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 72,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "2026-12-08T00:00",
+        "2026-12-08T01:00",
+        "2026-12-08T02:00",
+        "2026-12-08T03:00"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": false,
+      "mlExclusionReason": "Non-numeric column (date).",
+      "numericStats": null,
+      "topCategories": [
+        {
+          "value": "2026-12-08T00:00",
+          "count": 1,
+          "pct": 1.4
+        },
+        {
+          "value": "2026-12-08T01:00",
+          "count": 1,
+          "pct": 1.4
+        },
+        {
+          "value": "2026-12-08T02:00",
+          "count": 1,
+          "pct": 1.4
+        },
+        {
+          "value": "2026-12-08T03:00",
+          "count": 1,
+          "pct": 1.4
+        },
+        {
+          "value": "2026-12-08T04:00",
+          "count": 1,
+          "pct": 1.4
+        },
+        {
+          "value": "2026-12-08T05:00",
+          "count": 1,
+          "pct": 1.4
+        }
+      ]
+    },
+    {
+      "name": "location",
+      "inferredType": "string",
+      "nonNullCount": 72,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 1,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "San Francisco, US"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": false,
+      "mlExclusionReason": "Non-numeric column (string).",
+      "numericStats": null,
+      "topCategories": [
+        {
+          "value": "San Francisco, US",
+          "count": 72,
+          "pct": 100
+        }
+      ]
+    },
+    {
+      "name": "temperature_2m",
+      "inferredType": "float",
+      "nonNullCount": 72,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 54,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "14.2",
+        "11.4",
+        "9.5",
+        "9.4"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": true,
+      "mlExclusionReason": null,
+      "numericStats": {
+        "min": 5.7,
+        "max": 16.2,
+        "mean": 10.6778,
+        "std": 2.7343,
+        "median": 10.2,
+        "q25": 8.875,
+        "q75": 12.525,
+        "p05": 6.5,
+        "p95": 15.515
+      },
+      "topCategories": [
+        {
+          "value": "14.2",
+          "count": 2,
+          "pct": 2.8
+        },
+        {
+          "value": "9.4",
+          "count": 2,
+          "pct": 2.8
+        },
+        {
+          "value": "8.3",
+          "count": 2,
+          "pct": 2.8
+        },
+        {
+          "value": "7.2",
+          "count": 2,
+          "pct": 2.8
+        },
+        {
+          "value": "6.5",
+          "count": 2,
+          "pct": 2.8
+        },
+        {
+          "value": "9.3",
+          "count": 2,
+          "pct": 2.8
+        }
+      ]
+    },
+    {
+      "name": "relative_humidity_2m",
+      "inferredType": "integer",
+      "nonNullCount": 72,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 28,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "53",
+        "57",
+        "64",
+        "67"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": true,
+      "mlExclusionReason": null,
+      "numericStats": {
+        "min": 47,
+        "max": 86,
+        "mean": 69.2917,
+        "std": 8.3424,
+        "median": 69,
+        "q25": 66,
+        "q75": 75,
+        "p05": 53,
+        "p95": 81
+      },
+      "topCategories": [
+        {
+          "value": "67",
+          "count": 7,
+          "pct": 9.7
+        },
+        {
+          "value": "68",
+          "count": 7,
+          "pct": 9.7
+        },
+        {
+          "value": "75",
+          "count": 6,
+          "pct": 8.3
+        },
+        {
+          "value": "66",
+          "count": 5,
+          "pct": 6.9
+        },
+        {
+          "value": "69",
+          "count": 4,
+          "pct": 5.6
+        },
+        {
+          "value": "73",
+          "count": 4,
+          "pct": 5.6
+        }
+      ]
+    },
+    {
+      "name": "wind_speed_10m",
+      "inferredType": "float",
+      "nonNullCount": 72,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 51,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "4.2",
+        "10.9",
+        "8",
+        "4.7"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": true,
+      "mlExclusionReason": null,
+      "numericStats": {
+        "min": 1.5,
+        "max": 18.5,
+        "mean": 7.8167,
+        "std": 3.3288,
+        "median": 8,
+        "q25": 5.175,
+        "q75": 10.625,
+        "p05": 2.12,
+        "p95": 12
+      },
+      "topCategories": [
+        {
+          "value": "8",
+          "count": 4,
+          "pct": 5.6
+        },
+        {
+          "value": "5.2",
+          "count": 3,
+          "pct": 4.2
+        },
+        {
+          "value": "12",
+          "count": 3,
+          "pct": 4.2
+        },
+        {
+          "value": "6.8",
+          "count": 3,
+          "pct": 4.2
+        },
+        {
+          "value": "10.7",
+          "count": 3,
+          "pct": 4.2
+        },
+        {
+          "value": "4.7",
+          "count": 2,
+          "pct": 2.8
+        }
+      ]
+    },
+    {
+      "name": "surface_pressure",
+      "inferredType": "float",
+      "nonNullCount": 72,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 46,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "1023.4",
+        "1023.2",
+        "1023.3",
+        "1024"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": true,
+      "mlExclusionReason": null,
+      "numericStats": {
+        "min": 1019.6,
+        "max": 1029.1,
+        "mean": 1025.75,
+        "std": 2.431,
+        "median": 1026.2,
+        "q25": 1024.375,
+        "q75": 1027.725,
+        "p05": 1021.74,
+        "p95": 1028.845
+      },
+      "topCategories": [
+        {
+          "value": "1028.3",
+          "count": 4,
+          "pct": 5.6
+        },
+        {
+          "value": "1024.5",
+          "count": 3,
+          "pct": 4.2
+        },
+        {
+          "value": "1024.6",
+          "count": 3,
+          "pct": 4.2
+        },
+        {
+          "value": "1027.1",
+          "count": 3,
+          "pct": 4.2
+        },
+        {
+          "value": "1027.3",
+          "count": 3,
+          "pct": 4.2
+        },
+        {
+          "value": "1022.1",
+          "count": 3,
+          "pct": 4.2
+        }
+      ]
+    },
+    {
+      "name": "precipitation",
+      "inferredType": "integer",
+      "nonNullCount": 72,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 1,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "0"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": false,
+      "mlExclusionReason": "Zero variance (all observed numeric values are identical).",
+      "numericStats": {
+        "min": 0,
+        "max": 0,
+        "mean": 0,
+        "std": 0,
+        "median": 0,
+        "q25": 0,
+        "q75": 0,
+        "p05": 0,
+        "p95": 0
+      },
+      "topCategories": [
+        {
+          "value": "0",
+          "count": 72,
+          "pct": 100
+        }
+      ]
+    },
+    {
+      "name": "cloud_cover",
+      "inferredType": "integer",
+      "nonNullCount": 72,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 14,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "0",
+        "2",
+        "3",
+        "9"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": true,
+      "mlExclusionReason": null,
+      "numericStats": {
+        "min": 0,
+        "max": 100,
+        "mean": 9.3056,
+        "std": 24.6513,
+        "median": 0,
+        "q25": 0,
+        "q75": 2,
+        "p05": 0,
+        "p95": 84.05
+      },
+      "topCategories": [
+        {
+          "value": "0",
+          "count": 42,
+          "pct": 58.3
+        },
+        {
+          "value": "2",
+          "count": 7,
+          "pct": 9.7
+        },
+        {
+          "value": "1",
+          "count": 7,
+          "pct": 9.7
+        },
+        {
+          "value": "100",
+          "count": 4,
+          "pct": 5.6
+        },
+        {
+          "value": "8",
+          "count": 2,
+          "pct": 2.8
+        },
+        {
+          "value": "6",
+          "count": 2,
+          "pct": 2.8
+        }
+      ]
+    }
+  ],
+  "passport": {
+    "passportId": "CW-8CD9AD5D",
+    "analysisId": "8cd9ad5d-dab4-474c-8a75-5105791b9c4b",
+    "datasetName": "San Francisco Hourly Weather (2026-12-08)",
+    "sourceType": "api",
+    "sourceLabel": "open-meteo-forecast · San Francisco, US",
+    "processedAt": "2026-12-08T16:47:53.462Z",
+    "contentHash": "6a46bbae0417ac2210f44e0b3a0be9634ac2064d60ba9dd8fba70caddae9280f",
+    "overallScore": 99,
+    "classification": "Excellent",
+    "metrics": {
+      "completenessPct": 100,
+      "validityPct": 100,
+      "uniquenessPct": 100,
+      "schemaCompliancePct": 100,
+      "anomalyPct": 6.94,
+      "anomalyStabilityPct": 89.59
+    },
+    "recordCounts": {
+      "totalRows": 72,
+      "totalColumns": 8,
+      "validRecords": 67,
+      "reviewRequiredRecords": 5,
+      "rejectedRecords": 0,
+      "missingCells": 0,
+      "duplicateRecords": 0,
+      "invalidValueCount": 0
+    },
+    "scoringFormula": {
+      "rawWeights": {
+        "completeness": 25,
+        "validity": 30,
+        "uniqueness": 20,
+        "schemaCompliance": 15,
+        "anomalyStability": 10
+      },
+      "normalizedWeights": {
+        "completeness": 25,
+        "validity": 30,
+        "uniqueness": 20,
+        "schemaCompliance": 15,
+        "anomalyStability": 10
+      },
+      "equation": "(0.25 × 100.0%) + (0.30 × 100.0%) + (0.20 × 100.0%) + (0.15 × 100.0%) + (0.10 × 89.6%) = 99.0",
+      "contributions": {
+        "completeness": 25,
+        "validity": 30,
+        "uniqueness": 20,
+        "schemaCompliance": 15,
+        "anomalyStability": 8.96
+      }
+    },
+    "thresholds": {
+      "excellent": 90,
+      "good": 75,
+      "needsAttention": 55
+    },
+    "disclaimer": "This Data Reliability Passport is a statistical indicator derived from the configured validation checks and Isolation Forest scoring rules. It does not guarantee that underlying real-world facts are accurate or free from upstream measurement bias."
+  },
+  "anomalies": {
+    "algorithm": "Isolation Forest (100 trees, path-length scoring)",
+    "explanationMethod": "Independent univariate distribution comparisons (z-score, IQR fences, median, and empirical percentile)",
+    "modelDisclaimer": "Isolation Forest assigns anomaly scores from random partition depth and does not natively output feature-level causes. The explanations below are computed separately using transparent statistical comparisons. Flagged rows require human review and are not automatically rejected.",
+    "eligibleFeatures": [
+      "temperature_2m",
+      "relative_humidity_2m",
+      "wind_speed_10m",
+      "surface_pressure",
+      "cloud_cover"
+    ],
+    "excludedFeatures": [
+      {
+        "name": "timestamp",
+        "reason": "Non-numeric column (date)."
+      },
+      {
+        "name": "location",
+        "reason": "Non-numeric column (string)."
+      },
+      {
+        "name": "precipitation",
+        "reason": "Zero variance (all observed numeric values are identical)."
+      }
+    ],
+    "rowsEvaluated": 72,
+    "contamination": 0.08,
+    "status": "completed",
+    "skipReason": null,
+    "scoreThreshold": 0.6186,
+    "flaggedCount": 5,
+    "flaggedPct": 6.94,
+    "scoreDistribution": [
+      {
+        "bucket": "0.30–0.37",
+        "count": 0,
+        "flaggedCount": 0
+      },
+      {
+        "bucket": "0.37–0.44",
+        "count": 33,
+        "flaggedCount": 0
+      },
+      {
+        "bucket": "0.44–0.51",
+        "count": 26,
+        "flaggedCount": 0
+      },
+      {
+        "bucket": "0.51–0.58",
+        "count": 6,
+        "flaggedCount": 0
+      },
+      {
+        "bucket": "0.58–0.65",
+        "count": 4,
+        "flaggedCount": 2
+      },
+      {
+        "bucket": "0.65–0.72",
+        "count": 2,
+        "flaggedCount": 2
+      },
+      {
+        "bucket": "0.72–0.79",
+        "count": 1,
+        "flaggedCount": 1
+      },
+      {
+        "bucket": "0.79–0.86",
+        "count": 0,
+        "flaggedCount": 0
+      },
+      {
+        "bucket": "0.86–1.00",
+        "count": 0,
+        "flaggedCount": 0
+      }
+    ],
+    "rowScores": [
+      {
+        "rowIndex": 1,
+        "score": 0.5255,
+        "flagged": false
+      },
+      {
+        "rowIndex": 2,
+        "score": 0.501,
+        "flagged": false
+      },
+      {
+        "rowIndex": 3,
+        "score": 0.4457,
+        "flagged": false
+      },
+      {
+        "rowIndex": 4,
+        "score": 0.4161,
+        "flagged": false
+      },
+      {
+        "rowIndex": 5,
+        "score": 0.4162,
+        "flagged": false
+      },
+      {
+        "rowIndex": 6,
+        "score": 0.4619,
+        "flagged": false
+      },
+      {
+        "rowIndex": 7,
+        "score": 0.4493,
+        "flagged": false
+      },
+      {
+        "rowIndex": 8,
+        "score": 0.4438,
+        "flagged": false
+      },
+      {
+        "rowIndex": 9,
+        "score": 0.4652,
+        "flagged": false
+      },
+      {
+        "rowIndex": 10,
+        "score": 0.4859,
+        "flagged": false
+      },
+      {
+        "rowIndex": 11,
+        "score": 0.5054,
+        "flagged": false
+      },
+      {
+        "rowIndex": 12,
+        "score": 0.5069,
+        "flagged": false
+      },
+      {
+        "rowIndex": 13,
+        "score": 0.5696,
+        "flagged": false
+      },
+      {
+        "rowIndex": 14,
+        "score": 0.6766,
+        "flagged": true
+      },
+      {
+        "rowIndex": 15,
+        "score": 0.6463,
+        "flagged": true
+      },
+      {
+        "rowIndex": 16,
+        "score": 0.6084,
+        "flagged": false
+      },
+      {
+        "rowIndex": 17,
+        "score": 0.4666,
+        "flagged": false
+      },
+      {
+        "rowIndex": 18,
+        "score": 0.4078,
+        "flagged": false
+      },
+      {
+        "rowIndex": 19,
+        "score": 0.4298,
+        "flagged": false
+      },
+      {
+        "rowIndex": 20,
+        "score": 0.4401,
+        "flagged": false
+      },
+      {
+        "rowIndex": 21,
+        "score": 0.4182,
+        "flagged": false
+      },
+      {
+        "rowIndex": 22,
+        "score": 0.4398,
+        "flagged": false
+      },
+      {
+        "rowIndex": 23,
+        "score": 0.4401,
+        "flagged": false
+      },
+      {
+        "rowIndex": 24,
+        "score": 0.4369,
+        "flagged": false
+      },
+      {
+        "rowIndex": 25,
+        "score": 0.4443,
+        "flagged": false
+      },
+      {
+        "rowIndex": 26,
+        "score": 0.397,
+        "flagged": false
+      },
+      {
+        "rowIndex": 27,
+        "score": 0.4159,
+        "flagged": false
+      },
+      {
+        "rowIndex": 28,
+        "score": 0.4484,
+        "flagged": false
+      },
+      {
+        "rowIndex": 29,
+        "score": 0.5212,
+        "flagged": false
+      },
+      {
+        "rowIndex": 30,
+        "score": 0.4436,
+        "flagged": false
+      },
+      {
+        "rowIndex": 31,
+        "score": 0.4148,
+        "flagged": false
+      },
+      {
+        "rowIndex": 32,
+        "score": 0.4247,
+        "flagged": false
+      },
+      {
+        "rowIndex": 33,
+        "score": 0.4159,
+        "flagged": false
+      },
+      {
+        "rowIndex": 34,
+        "score": 0.402,
+        "flagged": false
+      },
+      {
+        "rowIndex": 35,
+        "score": 0.405,
+        "flagged": false
+      },
+      {
+        "rowIndex": 36,
+        "score": 0.4066,
+        "flagged": false
+      },
+      {
+        "rowIndex": 37,
+        "score": 0.4197,
+        "flagged": false
+      },
+      {
+        "rowIndex": 38,
+        "score": 0.4094,
+        "flagged": false
+      },
+      {
+        "rowIndex": 39,
+        "score": 0.4171,
+        "flagged": false
+      },
+      {
+        "rowIndex": 40,
+        "score": 0.4282,
+        "flagged": false
+      },
+      {
+        "rowIndex": 41,
+        "score": 0.4668,
+        "flagged": false
+      },
+      {
+        "rowIndex": 42,
+        "score": 0.4763,
+        "flagged": false
+      },
+      {
+        "rowIndex": 43,
+        "score": 0.488,
+        "flagged": false
+      },
+      {
+        "rowIndex": 44,
+        "score": 0.4787,
+        "flagged": false
+      },
+      {
+        "rowIndex": 45,
+        "score": 0.4754,
+        "flagged": false
+      },
+      {
+        "rowIndex": 46,
+        "score": 0.4739,
+        "flagged": false
+      },
+      {
+        "rowIndex": 47,
+        "score": 0.4648,
+        "flagged": false
+      },
+      {
+        "rowIndex": 48,
+        "score": 0.4543,
+        "flagged": false
+      },
+      {
+        "rowIndex": 49,
+        "score": 0.4261,
+        "flagged": false
+      },
+      {
+        "rowIndex": 50,
+        "score": 0.4019,
+        "flagged": false
+      },
+      {
+        "rowIndex": 51,
+        "score": 0.4024,
+        "flagged": false
+      },
+      {
+        "rowIndex": 52,
+        "score": 0.386,
+        "flagged": false
+      },
+      {
+        "rowIndex": 53,
+        "score": 0.4062,
+        "flagged": false
+      },
+      {
+        "rowIndex": 54,
+        "score": 0.4253,
+        "flagged": false
+      },
+      {
+        "rowIndex": 55,
+        "score": 0.4196,
+        "flagged": false
+      },
+      {
+        "rowIndex": 56,
+        "score": 0.4214,
+        "flagged": false
+      },
+      {
+        "rowIndex": 57,
+        "score": 0.4174,
+        "flagged": false
+      },
+      {
+        "rowIndex": 58,
+        "score": 0.418,
+        "flagged": false
+      },
+      {
+        "rowIndex": 59,
+        "score": 0.4297,
+        "flagged": false
+      },
+      {
+        "rowIndex": 60,
+        "score": 0.4191,
+        "flagged": false
+      },
+      {
+        "rowIndex": 61,
+        "score": 0.436,
+        "flagged": false
+      },
+      {
+        "rowIndex": 62,
+        "score": 0.4499,
+        "flagged": false
+      },
+      {
+        "rowIndex": 63,
+        "score": 0.45,
+        "flagged": false
+      },
+      {
+        "rowIndex": 64,
+        "score": 0.438,
+        "flagged": false
+      },
+      {
+        "rowIndex": 65,
+        "score": 0.4538,
+        "flagged": false
+      },
+      {
+        "rowIndex": 66,
+        "score": 0.5397,
+        "flagged": false
+      },
+      {
+        "rowIndex": 67,
+        "score": 0.5221,
+        "flagged": false
+      },
+      {
+        "rowIndex": 68,
+        "score": 0.6186,
+        "flagged": true
+      },
+      {
+        "rowIndex": 69,
+        "score": 0.5748,
+        "flagged": false
+      },
+      {
+        "rowIndex": 70,
+        "score": 0.6168,
+        "flagged": false
+      },
+      {
+        "rowIndex": 71,
+        "score": 0.6537,
+        "flagged": true
+      },
+      {
+        "rowIndex": 72,
+        "score": 0.7268,
+        "flagged": true
+      }
+    ],
+    "flaggedRecords": [
+      {
+        "rowIndex": 72,
+        "anomalyScore": 0.7268,
+        "threshold": 0.6186,
+        "record": {
+          "timestamp": "2026-12-10T23:00",
+          "location": "San Francisco, US",
+          "temperature_2m": 16,
+          "relative_humidity_2m": 73,
+          "wind_speed_10m": 18.5,
+          "surface_pressure": 1019.6,
+          "precipitation": 0,
+          "cloud_cover": 100
+        },
+        "reasons": [
+          "cloud_cover is 100, significantly higher than the typical interquartile range (0–2, mean 9.31, z = +3.68, p100).",
+          "wind_speed_10m is 18.50, significantly higher than the typical interquartile range (5.17–10.63, mean 7.82, z = +3.21, p100).",
+          "surface_pressure is 1,019.6, lower than the typical interquartile range (1,024.38–1,027.73, mean 1,025.75, z = -2.53, p1).",
+          "temperature_2m is 16, higher than the typical interquartile range (8.88–12.53, mean 10.68, z = +1.95, p97)."
+        ],
+        "deviations": [
+          {
+            "feature": "cloud_cover",
+            "value": 100,
+            "mean": 9.3056,
+            "std": 24.6513,
+            "median": 0,
+            "q25": 0,
+            "q75": 2,
+            "min": 0,
+            "max": 100,
+            "zScore": 3.68,
+            "percentile": 100,
+            "direction": "high",
+            "severity": "extreme",
+            "summary": "cloud_cover is 100, significantly higher than the typical interquartile range (0–2, mean 9.31, z = +3.68, p100)."
+          },
+          {
+            "feature": "wind_speed_10m",
+            "value": 18.5,
+            "mean": 7.8167,
+            "std": 3.3288,
+            "median": 8,
+            "q25": 5.175,
+            "q75": 10.625,
+            "min": 1.5,
+            "max": 18.5,
+            "zScore": 3.21,
+            "percentile": 100,
+            "direction": "high",
+            "severity": "extreme",
+            "summary": "wind_speed_10m is 18.50, significantly higher than the typical interquartile range (5.17–10.63, mean 7.82, z = +3.21, p100)."
+          },
+          {
+            "feature": "surface_pressure",
+            "value": 1019.6,
+            "mean": 1025.75,
+            "std": 2.431,
+            "median": 1026.2,
+            "q25": 1024.375,
+            "q75": 1027.725,
+            "min": 1019.6,
+            "max": 1029.1,
+            "zScore": -2.53,
+            "percentile": 1.4,
+            "direction": "low",
+            "severity": "elevated",
+            "summary": "surface_pressure is 1,019.6, lower than the typical interquartile range (1,024.38–1,027.73, mean 1,025.75, z = -2.53, p1)."
+          },
+          {
+            "feature": "temperature_2m",
+            "value": 16,
+            "mean": 10.6778,
+            "std": 2.7343,
+            "median": 10.2,
+            "q25": 8.875,
+            "q75": 12.525,
+            "min": 5.7,
+            "max": 16.2,
+            "zScore": 1.95,
+            "percentile": 97.2,
+            "direction": "high",
+            "severity": "elevated",
+            "summary": "temperature_2m is 16, higher than the typical interquartile range (8.88–12.53, mean 10.68, z = +1.95, p97)."
+          },
+          {
+            "feature": "relative_humidity_2m",
+            "value": 73,
+            "mean": 69.2917,
+            "std": 8.3424,
+            "median": 69,
+            "q25": 66,
+            "q75": 75,
+            "min": 47,
+            "max": 86,
+            "zScore": 0.44,
+            "percentile": 69.4,
+            "direction": "typical",
+            "severity": "mild",
+            "summary": "relative_humidity_2m is 73, near the dataset median (69, z = +0.44)."
+          }
+        ]
+      },
+      {
+        "rowIndex": 14,
+        "anomalyScore": 0.6766,
+        "threshold": 0.6186,
+        "record": {
+          "timestamp": "2026-12-08T13:00",
+          "location": "San Francisco, US",
+          "temperature_2m": 5.7,
+          "relative_humidity_2m": 86,
+          "wind_speed_10m": 1.5,
+          "surface_pressure": 1024.7,
+          "precipitation": 0,
+          "cloud_cover": 100
+        },
+        "reasons": [
+          "cloud_cover is 100, significantly higher than the typical interquartile range (0–2, mean 9.31, z = +3.68, p100).",
+          "relative_humidity_2m is 86, higher than the typical interquartile range (66–75, mean 69.29, z = +2.00, p100).",
+          "wind_speed_10m is 1.50, lower than the typical interquartile range (5.17–10.63, mean 7.82, z = -1.90, p1).",
+          "temperature_2m is 5.70, lower than the typical interquartile range (8.88–12.53, mean 10.68, z = -1.82, p1)."
+        ],
+        "deviations": [
+          {
+            "feature": "cloud_cover",
+            "value": 100,
+            "mean": 9.3056,
+            "std": 24.6513,
+            "median": 0,
+            "q25": 0,
+            "q75": 2,
+            "min": 0,
+            "max": 100,
+            "zScore": 3.68,
+            "percentile": 100,
+            "direction": "high",
+            "severity": "extreme",
+            "summary": "cloud_cover is 100, significantly higher than the typical interquartile range (0–2, mean 9.31, z = +3.68, p100)."
+          },
+          {
+            "feature": "relative_humidity_2m",
+            "value": 86,
+            "mean": 69.2917,
+            "std": 8.3424,
+            "median": 69,
+            "q25": 66,
+            "q75": 75,
+            "min": 47,
+            "max": 86,
+            "zScore": 2,
+            "percentile": 100,
+            "direction": "high",
+            "severity": "elevated",
+            "summary": "relative_humidity_2m is 86, higher than the typical interquartile range (66–75, mean 69.29, z = +2.00, p100)."
+          },
+          {
+            "feature": "wind_speed_10m",
+            "value": 1.5,
+            "mean": 7.8167,
+            "std": 3.3288,
+            "median": 8,
+            "q25": 5.175,
+            "q75": 10.625,
+            "min": 1.5,
+            "max": 18.5,
+            "zScore": -1.9,
+            "percentile": 1.4,
+            "direction": "low",
+            "severity": "elevated",
+            "summary": "wind_speed_10m is 1.50, lower than the typical interquartile range (5.17–10.63, mean 7.82, z = -1.90, p1)."
+          },
+          {
+            "feature": "temperature_2m",
+            "value": 5.7,
+            "mean": 10.6778,
+            "std": 2.7343,
+            "median": 10.2,
+            "q25": 8.875,
+            "q75": 12.525,
+            "min": 5.7,
+            "max": 16.2,
+            "zScore": -1.82,
+            "percentile": 1.4,
+            "direction": "low",
+            "severity": "elevated",
+            "summary": "temperature_2m is 5.70, lower than the typical interquartile range (8.88–12.53, mean 10.68, z = -1.82, p1)."
+          },
+          {
+            "feature": "surface_pressure",
+            "value": 1024.7,
+            "mean": 1025.75,
+            "std": 2.431,
+            "median": 1026.2,
+            "q25": 1024.375,
+            "q75": 1027.725,
+            "min": 1019.6,
+            "max": 1029.1,
+            "zScore": -0.43,
+            "percentile": 37.5,
+            "direction": "typical",
+            "severity": "mild",
+            "summary": "surface_pressure is 1,024.7, near the dataset median (1,026.2, z = -0.43)."
+          }
+        ]
+      },
+      {
+        "rowIndex": 71,
+        "anomalyScore": 0.6537,
+        "threshold": 0.6186,
+        "record": {
+          "timestamp": "2026-12-10T22:00",
+          "location": "San Francisco, US",
+          "temperature_2m": 16.1,
+          "relative_humidity_2m": 64,
+          "wind_speed_10m": 10.8,
+          "surface_pressure": 1019.9,
+          "precipitation": 0,
+          "cloud_cover": 100
+        },
+        "reasons": [
+          "cloud_cover is 100, significantly higher than the typical interquartile range (0–2, mean 9.31, z = +3.68, p100).",
+          "surface_pressure is 1,019.9, lower than the typical interquartile range (1,024.38–1,027.73, mean 1,025.75, z = -2.41, p3).",
+          "temperature_2m is 16.10, higher than the typical interquartile range (8.88–12.53, mean 10.68, z = +1.98, p99)."
+        ],
+        "deviations": [
+          {
+            "feature": "cloud_cover",
+            "value": 100,
+            "mean": 9.3056,
+            "std": 24.6513,
+            "median": 0,
+            "q25": 0,
+            "q75": 2,
+            "min": 0,
+            "max": 100,
+            "zScore": 3.68,
+            "percentile": 100,
+            "direction": "high",
+            "severity": "extreme",
+            "summary": "cloud_cover is 100, significantly higher than the typical interquartile range (0–2, mean 9.31, z = +3.68, p100)."
+          },
+          {
+            "feature": "surface_pressure",
+            "value": 1019.9,
+            "mean": 1025.75,
+            "std": 2.431,
+            "median": 1026.2,
+            "q25": 1024.375,
+            "q75": 1027.725,
+            "min": 1019.6,
+            "max": 1029.1,
+            "zScore": -2.41,
+            "percentile": 2.8,
+            "direction": "low",
+            "severity": "elevated",
+            "summary": "surface_pressure is 1,019.9, lower than the typical interquartile range (1,024.38–1,027.73, mean 1,025.75, z = -2.41, p3)."
+          },
+          {
+            "feature": "temperature_2m",
+            "value": 16.1,
+            "mean": 10.6778,
+            "std": 2.7343,
+            "median": 10.2,
+            "q25": 8.875,
+            "q75": 12.525,
+            "min": 5.7,
+            "max": 16.2,
+            "zScore": 1.98,
+            "percentile": 98.6,
+            "direction": "high",
+            "severity": "elevated",
+            "summary": "temperature_2m is 16.10, higher than the typical interquartile range (8.88–12.53, mean 10.68, z = +1.98, p99)."
+          },
+          {
+            "feature": "wind_speed_10m",
+            "value": 10.8,
+            "mean": 7.8167,
+            "std": 3.3288,
+            "median": 8,
+            "q25": 5.175,
+            "q75": 10.625,
+            "min": 1.5,
+            "max": 18.5,
+            "zScore": 0.9,
+            "percentile": 80.6,
+            "direction": "high",
+            "severity": "mild",
+            "summary": "wind_speed_10m is 10.80, higher than the typical interquartile range (5.17–10.63, mean 7.82, z = +0.90, p81)."
+          },
+          {
+            "feature": "relative_humidity_2m",
+            "value": 64,
+            "mean": 69.2917,
+            "std": 8.3424,
+            "median": 69,
+            "q25": 66,
+            "q75": 75,
+            "min": 47,
+            "max": 86,
+            "zScore": -0.63,
+            "percentile": 19.4,
+            "direction": "typical",
+            "severity": "mild",
+            "summary": "relative_humidity_2m is 64, near the dataset median (69, z = -0.63)."
+          }
+        ]
+      },
+      {
+        "rowIndex": 15,
+        "anomalyScore": 0.6463,
+        "threshold": 0.6186,
+        "record": {
+          "timestamp": "2026-12-08T14:00",
+          "location": "San Francisco, US",
+          "temperature_2m": 6.5,
+          "relative_humidity_2m": 80,
+          "wind_speed_10m": 2.5,
+          "surface_pressure": 1025,
+          "precipitation": 0,
+          "cloud_cover": 100
+        },
+        "reasons": [
+          "cloud_cover is 100, significantly higher than the typical interquartile range (0–2, mean 9.31, z = +3.68, p100)."
+        ],
+        "deviations": [
+          {
+            "feature": "cloud_cover",
+            "value": 100,
+            "mean": 9.3056,
+            "std": 24.6513,
+            "median": 0,
+            "q25": 0,
+            "q75": 2,
+            "min": 0,
+            "max": 100,
+            "zScore": 3.68,
+            "percentile": 100,
+            "direction": "high",
+            "severity": "extreme",
+            "summary": "cloud_cover is 100, significantly higher than the typical interquartile range (0–2, mean 9.31, z = +3.68, p100)."
+          },
+          {
+            "feature": "wind_speed_10m",
+            "value": 2.5,
+            "mean": 7.8167,
+            "std": 3.3288,
+            "median": 8,
+            "q25": 5.175,
+            "q75": 10.625,
+            "min": 1.5,
+            "max": 18.5,
+            "zScore": -1.6,
+            "percentile": 8.3,
+            "direction": "low",
+            "severity": "mild",
+            "summary": "wind_speed_10m is 2.50, lower than the typical interquartile range (5.17–10.63, mean 7.82, z = -1.60, p8)."
+          },
+          {
+            "feature": "temperature_2m",
+            "value": 6.5,
+            "mean": 10.6778,
+            "std": 2.7343,
+            "median": 10.2,
+            "q25": 8.875,
+            "q75": 12.525,
+            "min": 5.7,
+            "max": 16.2,
+            "zScore": -1.53,
+            "percentile": 6.9,
+            "direction": "low",
+            "severity": "mild",
+            "summary": "temperature_2m is 6.50, lower than the typical interquartile range (8.88–12.53, mean 10.68, z = -1.53, p7)."
+          },
+          {
+            "feature": "relative_humidity_2m",
+            "value": 80,
+            "mean": 69.2917,
+            "std": 8.3424,
+            "median": 69,
+            "q25": 66,
+            "q75": 75,
+            "min": 47,
+            "max": 86,
+            "zScore": 1.28,
+            "percentile": 91.7,
+            "direction": "high",
+            "severity": "mild",
+            "summary": "relative_humidity_2m is 80, higher than the typical interquartile range (66–75, mean 69.29, z = +1.28, p92)."
+          },
+          {
+            "feature": "surface_pressure",
+            "value": 1025,
+            "mean": 1025.75,
+            "std": 2.431,
+            "median": 1026.2,
+            "q25": 1024.375,
+            "q75": 1027.725,
+            "min": 1019.6,
+            "max": 1029.1,
+            "zScore": -0.31,
+            "percentile": 40.3,
+            "direction": "typical",
+            "severity": "mild",
+            "summary": "surface_pressure is 1,025, near the dataset median (1,026.2, z = -0.31)."
+          }
+        ]
+      },
+      {
+        "rowIndex": 68,
+        "anomalyScore": 0.6186,
+        "threshold": 0.6186,
+        "record": {
+          "timestamp": "2026-12-10T19:00",
+          "location": "San Francisco, US",
+          "temperature_2m": 15.2,
+          "relative_humidity_2m": 48,
+          "wind_speed_10m": 6.9,
+          "surface_pressure": 1022.1,
+          "precipitation": 0,
+          "cloud_cover": 71
+        },
+        "reasons": [
+          "relative_humidity_2m is 48, lower than the typical interquartile range (66–75, mean 69.29, z = -2.55, p3).",
+          "cloud_cover is 71, significantly higher than the typical interquartile range (0–2, mean 9.31, z = +2.50, p94)."
+        ],
+        "deviations": [
+          {
+            "feature": "relative_humidity_2m",
+            "value": 48,
+            "mean": 69.2917,
+            "std": 8.3424,
+            "median": 69,
+            "q25": 66,
+            "q75": 75,
+            "min": 47,
+            "max": 86,
+            "zScore": -2.55,
+            "percentile": 2.8,
+            "direction": "low",
+            "severity": "elevated",
+            "summary": "relative_humidity_2m is 48, lower than the typical interquartile range (66–75, mean 69.29, z = -2.55, p3)."
+          },
+          {
+            "feature": "cloud_cover",
+            "value": 71,
+            "mean": 9.3056,
+            "std": 24.6513,
+            "median": 0,
+            "q25": 0,
+            "q75": 2,
+            "min": 0,
+            "max": 100,
+            "zScore": 2.5,
+            "percentile": 94.4,
+            "direction": "high",
+            "severity": "extreme",
+            "summary": "cloud_cover is 71, significantly higher than the typical interquartile range (0–2, mean 9.31, z = +2.50, p94)."
+          },
+          {
+            "feature": "temperature_2m",
+            "value": 15.2,
+            "mean": 10.6778,
+            "std": 2.7343,
+            "median": 10.2,
+            "q25": 8.875,
+            "q75": 12.525,
+            "min": 5.7,
+            "max": 16.2,
+            "zScore": 1.65,
+            "percentile": 94.4,
+            "direction": "high",
+            "severity": "mild",
+            "summary": "temperature_2m is 15.20, higher than the typical interquartile range (8.88–12.53, mean 10.68, z = +1.65, p94)."
+          },
+          {
+            "feature": "surface_pressure",
+            "value": 1022.1,
+            "mean": 1025.75,
+            "std": 2.431,
+            "median": 1026.2,
+            "q25": 1024.375,
+            "q75": 1027.725,
+            "min": 1019.6,
+            "max": 1029.1,
+            "zScore": -1.5,
+            "percentile": 9.7,
+            "direction": "low",
+            "severity": "mild",
+            "summary": "surface_pressure is 1,022.1, lower than the typical interquartile range (1,024.38–1,027.73, mean 1,025.75, z = -1.50, p10)."
+          },
+          {
+            "feature": "wind_speed_10m",
+            "value": 6.9,
+            "mean": 7.8167,
+            "std": 3.3288,
+            "median": 8,
+            "q25": 5.175,
+            "q75": 10.625,
+            "min": 1.5,
+            "max": 18.5,
+            "zScore": -0.28,
+            "percentile": 43.1,
+            "direction": "typical",
+            "severity": "mild",
+            "summary": "wind_speed_10m is 6.90, near the dataset median (8, z = -0.28)."
+          }
+        ]
+      }
+    ]
+  },
+  "validationNotes": [],
+  "storageArtifacts": {
+    "raw": "raw/8cd9ad5d-dab4-474c-8a75-5105791b9c4b.json",
+    "validJson": "processed/8cd9ad5d-dab4-474c-8a75-5105791b9c4b_valid.json",
+    "validCsv": "processed/8cd9ad5d-dab4-474c-8a75-5105791b9c4b_valid.csv",
+    "reviewJson": "processed/8cd9ad5d-dab4-474c-8a75-5105791b9c4b_review.json",
+    "reviewCsv": "processed/8cd9ad5d-dab4-474c-8a75-5105791b9c4b_review.csv",
+    "rejectedJson": "rejected/8cd9ad5d-dab4-474c-8a75-5105791b9c4b_rejected.json",
+    "rejectedCsv": "rejected/8cd9ad5d-dab4-474c-8a75-5105791b9c4b_rejected.csv",
+    "reportJson": "reports/8cd9ad5d-dab4-474c-8a75-5105791b9c4b_report.json",
+    "passportJson": "reports/8cd9ad5d-dab4-474c-8a75-5105791b9c4b_passport.json",
+    "baselineJson": "baselines/8cd9ad5d-dab4-474c-8a75-5105791b9c4b_baseline.json"
+  }
+}

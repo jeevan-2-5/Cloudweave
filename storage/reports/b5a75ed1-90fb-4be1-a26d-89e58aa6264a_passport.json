@@ -1,0 +1,59 @@
+{
+  "passportId": "CW-B5A75ED1",
+  "analysisId": "b5a75ed1-90fb-4be1-a26d-89e58aa6264a",
+  "datasetName": "energy_grid_telemetry",
+  "sourceType": "upload",
+  "sourceLabel": "Manual file upload",
+  "processedAt": "2026-12-08T16:46:00.076Z",
+  "contentHash": "161eac42c1c2a7ed593d6621cc9078e19e69e2e3fb566255ad16a984c7c060b9",
+  "overallScore": 99.3,
+  "classification": "Excellent",
+  "metrics": {
+    "completenessPct": 100,
+    "validityPct": 100,
+    "uniquenessPct": 100,
+    "schemaCompliancePct": 100,
+    "anomalyPct": 4.44,
+    "anomalyStabilityPct": 93.34
+  },
+  "recordCounts": {
+    "totalRows": 45,
+    "totalColumns": 7,
+    "validRecords": 43,
+    "reviewRequiredRecords": 2,
+    "rejectedRecords": 0,
+    "missingCells": 0,
+    "duplicateRecords": 0,
+    "invalidValueCount": 0
+  },
+  "scoringFormula": {
+    "rawWeights": {
+      "completeness": 25,
+      "validity": 30,
+      "uniqueness": 20,
+      "schemaCompliance": 15,
+      "anomalyStability": 10
+    },
+    "normalizedWeights": {
+      "completeness": 25,
+      "validity": 30,
+      "uniqueness": 20,
+      "schemaCompliance": 15,
+      "anomalyStability": 10
+    },
+    "equation": "(0.25 × 100.0%) + (0.30 × 100.0%) + (0.20 × 100.0%) + (0.15 × 100.0%) + (0.10 × 93.3%) = 99.3",
+    "contributions": {
+      "completeness": 25,
+      "validity": 30,
+      "uniqueness": 20,
+      "schemaCompliance": 15,
+      "anomalyStability": 9.33
+    }
+  },
+  "thresholds": {
+    "excellent": 90,
+    "good": 75,
+    "needsAttention": 55
+  },
+  "disclaimer": "This Data Reliability Passport is a statistical indicator derived from the configured validation checks and Isolation Forest scoring rules. It does not guarantee that underlying real-world facts are accurate or free from upstream measurement bias."
+}

@@ -1,0 +1,6 @@
+{
+  "name": "CloudWeave",
+  "description": "Cloud-native data reliability, explainable anomaly detection, and drift monitoring platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

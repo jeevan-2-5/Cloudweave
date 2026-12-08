@@ -1,0 +1,686 @@
+[
+  {
+    "rowIndex": 1,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1001",
+      "captured_at": "2026-08-10T08:00:00.000Z",
+      "zone": "sector_a",
+      "voltage_v": "230.00",
+      "vibration_mm": "2.15",
+      "thermal_c": "46.0",
+      "rpm": "1502",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4996,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 2,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1002",
+      "captured_at": "2026-08-10T08:10:00.000Z",
+      "zone": "sector_b",
+      "voltage_v": "231.36",
+      "vibration_mm": "2.02",
+      "thermal_c": "47.2",
+      "rpm": "1499",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4508,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 3,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1003",
+      "captured_at": "2026-08-10T08:20:00.000Z",
+      "zone": "sector_a",
+      "voltage_v": "232.24",
+      "vibration_mm": "1.72",
+      "thermal_c": "48.2",
+      "rpm": "1492",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4619,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 4,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1004",
+      "captured_at": "2026-08-10T08:30:00.000Z",
+      "zone": "sector_b",
+      "voltage_v": "232.34",
+      "vibration_mm": "1.48",
+      "thermal_c": "48.9",
+      "rpm": "1482",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4863,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 5,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1005",
+      "captured_at": "2026-08-10T08:40:00.000Z",
+      "zone": "sector_a",
+      "voltage_v": "231.62",
+      "vibration_mm": "1.49",
+      "thermal_c": "49.1",
+      "rpm": "1471",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.497,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 6,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1006",
+      "captured_at": "2026-08-10T08:50:00.000Z",
+      "zone": "sector_b",
+      "voltage_v": "230.34",
+      "vibration_mm": "1.73",
+      "thermal_c": "48.8",
+      "rpm": "1462",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4792,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 8,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1007",
+      "captured_at": "2026-08-10T09:00:00.000Z",
+      "zone": "sector_a",
+      "voltage_v": "228.94",
+      "vibration_mm": "2.02",
+      "thermal_c": "48.1",
+      "rpm": "1458",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4785,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 10,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1009",
+      "captured_at": "2026-08-10T09:20:00.000Z",
+      "zone": "sector_a",
+      "voltage_v": "227.61",
+      "vibration_mm": "2.01",
+      "thermal_c": "45.8",
+      "rpm": "1466",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4906,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 11,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1010",
+      "captured_at": "2026-08-10T09:30:00.000Z",
+      "zone": "sector_b",
+      "voltage_v": "228.15",
+      "vibration_mm": "1.71",
+      "thermal_c": "44.6",
+      "rpm": "1475",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4424,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 12,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1011",
+      "captured_at": "2026-08-10T09:40:00.000Z",
+      "zone": "sector_a",
+      "voltage_v": "229.33",
+      "vibration_mm": "1.48",
+      "thermal_c": "43.7",
+      "rpm": "1486",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4676,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 13,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1012",
+      "captured_at": "2026-08-10T09:50:00.000Z",
+      "zone": "sector_b",
+      "voltage_v": "230.75",
+      "vibration_mm": "1.49",
+      "thermal_c": "43.1",
+      "rpm": "1496",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4708,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 14,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1013",
+      "captured_at": "2026-08-10T10:00:00.000Z",
+      "zone": "sector_a",
+      "voltage_v": "231.90",
+      "vibration_mm": "1.73",
+      "thermal_c": "42.9",
+      "rpm": "1501",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4695,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 15,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1014",
+      "captured_at": "2026-08-10T10:10:00.000Z",
+      "zone": "sector_b",
+      "voltage_v": "232.40",
+      "vibration_mm": "2.03",
+      "thermal_c": "43.3",
+      "rpm": "1501",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4784,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 16,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1015",
+      "captured_at": "2026-08-10T10:20:00.000Z",
+      "zone": "sector_a",
+      "voltage_v": "232.05",
+      "vibration_mm": "2.15",
+      "thermal_c": "44.0",
+      "rpm": "1497",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4864,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 17,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1016",
+      "captured_at": "2026-08-10T10:30:00.000Z",
+      "zone": "sector_b",
+      "voltage_v": "230.99",
+      "vibration_mm": "2.01",
+      "thermal_c": "45.1",
+      "rpm": "1488",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4528,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 19,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1017",
+      "captured_at": "2026-08-10T10:40:00.000Z",
+      "zone": "sector_a",
+      "voltage_v": "229.58",
+      "vibration_mm": "1.71",
+      "thermal_c": "46.4",
+      "rpm": "1477",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4409,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 20,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1018",
+      "captured_at": "2026-08-10T10:50:00.000Z",
+      "zone": "sector_b",
+      "voltage_v": "228.32",
+      "vibration_mm": "1.48",
+      "thermal_c": "47.5",
+      "rpm": "1467",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4815,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 21,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1019",
+      "captured_at": "2026-08-10T11:00:00.000Z",
+      "zone": "sector_a",
+      "voltage_v": "227.65",
+      "vibration_mm": "1.49",
+      "thermal_c": "48.5",
+      "rpm": "1460",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.5019,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 23,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1021",
+      "captured_at": "2026-08-10T11:20:00.000Z",
+      "zone": "sector_a",
+      "voltage_v": "228.71",
+      "vibration_mm": "2.03",
+      "thermal_c": "49.1",
+      "rpm": "1462",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4749,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 24,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1022",
+      "captured_at": "2026-08-10T11:30:00.000Z",
+      "zone": "sector_b",
+      "voltage_v": "230.08",
+      "vibration_mm": "2.15",
+      "thermal_c": "48.6",
+      "rpm": "1470",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4879,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 25,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1023",
+      "captured_at": "2026-08-10T11:40:00.000Z",
+      "zone": "sector_a",
+      "voltage_v": "231.42",
+      "vibration_mm": "2.00",
+      "thermal_c": "47.8",
+      "rpm": "1480",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4473,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 26,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1024",
+      "captured_at": "2026-08-10T11:50:00.000Z",
+      "zone": "sector_b",
+      "voltage_v": "232.26",
+      "vibration_mm": "1.70",
+      "thermal_c": "46.7",
+      "rpm": "1491",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4582,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 27,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1025",
+      "captured_at": "2026-08-10T12:00:00.000Z",
+      "zone": "sector_a",
+      "voltage_v": "232.32",
+      "vibration_mm": "1.48",
+      "thermal_c": "45.5",
+      "rpm": "1499",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4764,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 29,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1026",
+      "captured_at": "2026-08-10T12:10:00.000Z",
+      "zone": "sector_b",
+      "voltage_v": "231.56",
+      "vibration_mm": "1.49",
+      "thermal_c": "44.3",
+      "rpm": "1502",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4743,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 30,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1027",
+      "captured_at": "2026-08-10T12:20:00.000Z",
+      "zone": "sector_a",
+      "voltage_v": "230.26",
+      "vibration_mm": "1.74",
+      "thermal_c": "43.4",
+      "rpm": "1500",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4518,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 31,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1028",
+      "captured_at": "2026-08-10T12:30:00.000Z",
+      "zone": "sector_b",
+      "voltage_v": "228.87",
+      "vibration_mm": "2.04",
+      "thermal_c": "43.0",
+      "rpm": "1493",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4707,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 32,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1029",
+      "captured_at": "2026-08-10T12:40:00.000Z",
+      "zone": "sector_a",
+      "voltage_v": "227.87",
+      "vibration_mm": null,
+      "thermal_c": "43.0",
+      "rpm": "1483",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4654,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 33,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1030",
+      "captured_at": "2026-08-10T12:50:00.000Z",
+      "zone": "sector_b",
+      "voltage_v": "227.62",
+      "vibration_mm": "2.00",
+      "thermal_c": "43.4",
+      "rpm": "1472",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4912,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 34,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1031",
+      "captured_at": "2026-08-10T13:00:00.000Z",
+      "zone": "sector_a",
+      "voltage_v": "228.20",
+      "vibration_mm": "1.70",
+      "thermal_c": "44.3",
+      "rpm": "1463",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4744,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 35,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1032",
+      "captured_at": "2026-08-10T13:10:00.000Z",
+      "zone": "sector_b",
+      "voltage_v": "229.41",
+      "vibration_mm": "1.47",
+      "thermal_c": "45.5",
+      "rpm": "1458",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.5085,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 36,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1033",
+      "captured_at": "2026-08-10T13:20:00.000Z",
+      "zone": "sector_a",
+      "voltage_v": "230.82",
+      "vibration_mm": "1.50",
+      "thermal_c": "46.7",
+      "rpm": "1459",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4895,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 38,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1035",
+      "captured_at": "2026-08-10T13:40:00.000Z",
+      "zone": "sector_a",
+      "voltage_v": "232.40",
+      "vibration_mm": "2.04",
+      "thermal_c": "48.7",
+      "rpm": "1474",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4789,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 39,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1036",
+      "captured_at": "2026-08-10T13:50:00.000Z",
+      "zone": "sector_b",
+      "voltage_v": "232.01",
+      "vibration_mm": "2.15",
+      "thermal_c": "49.1",
+      "rpm": "1485",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4958,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 40,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1037",
+      "captured_at": "2026-08-10T14:00:00.000Z",
+      "zone": "sector_a",
+      "voltage_v": "230.92",
+      "vibration_mm": "1.99",
+      "thermal_c": "49.0",
+      "rpm": "1495",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4634,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 41,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1038",
+      "captured_at": "2026-08-10T14:10:00.000Z",
+      "zone": "sector_b",
+      "voltage_v": "229.50",
+      "vibration_mm": "1.69",
+      "thermal_c": "48.4",
+      "rpm": "1501",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4789,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 43,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1040",
+      "captured_at": "2026-08-10T14:30:00.000Z",
+      "zone": "sector_b",
+      "voltage_v": "227.63",
+      "vibration_mm": "1.50",
+      "thermal_c": "46.3",
+      "rpm": "1498",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.5069,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 44,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1041",
+      "captured_at": "2026-08-10T14:40:00.000Z",
+      "zone": "sector_a",
+      "voltage_v": "227.83",
+      "vibration_mm": "1.76",
+      "thermal_c": "45.1",
+      "rpm": "1489",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4616,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 45,
+    "classification": "valid",
+    "data": {
+      "sensor_id": "SN-1042",
+      "captured_at": "2026-08-10T14:50:00.000Z",
+      "zone": "sector_b",
+      "voltage_v": "228.78",
+      "vibration_mm": "2.04",
+      "thermal_c": "44.0",
+      "rpm": "1478",
+      "status": "nominal"
+    },
+    "issues": [],
+    "anomalyScore": 0.4514,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  }
+]

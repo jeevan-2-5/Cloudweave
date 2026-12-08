@@ -1,0 +1,59 @@
+{
+  "passportId": "CW-9C8A0819",
+  "analysisId": "9c8a0819-6708-4f0f-8c12-391a21202a10",
+  "datasetName": "weather_summer_shifted",
+  "sourceType": "upload",
+  "sourceLabel": "Manual file upload",
+  "processedAt": "2026-12-08T16:46:01.353Z",
+  "contentHash": "6834dd9ae01068593af6d8f085ce51d16ddf30d9370abd5bcaf87224b1e9a6e4",
+  "overallScore": 98.9,
+  "classification": "Excellent",
+  "metrics": {
+    "completenessPct": 99.58,
+    "validityPct": 100,
+    "uniquenessPct": 100,
+    "schemaCompliancePct": 100,
+    "anomalyPct": 6.67,
+    "anomalyStabilityPct": 90
+  },
+  "recordCounts": {
+    "totalRows": 60,
+    "totalColumns": 8,
+    "validRecords": 56,
+    "reviewRequiredRecords": 4,
+    "rejectedRecords": 0,
+    "missingCells": 2,
+    "duplicateRecords": 0,
+    "invalidValueCount": 0
+  },
+  "scoringFormula": {
+    "rawWeights": {
+      "completeness": 25,
+      "validity": 30,
+      "uniqueness": 20,
+      "schemaCompliance": 15,
+      "anomalyStability": 10
+    },
+    "normalizedWeights": {
+      "completeness": 25,
+      "validity": 30,
+      "uniqueness": 20,
+      "schemaCompliance": 15,
+      "anomalyStability": 10
+    },
+    "equation": "(0.25 × 99.6%) + (0.30 × 100.0%) + (0.20 × 100.0%) + (0.15 × 100.0%) + (0.10 × 90.0%) = 98.9",
+    "contributions": {
+      "completeness": 24.9,
+      "validity": 30,
+      "uniqueness": 20,
+      "schemaCompliance": 15,
+      "anomalyStability": 9
+    }
+  },
+  "thresholds": {
+    "excellent": 90,
+    "good": 75,
+    "needsAttention": 55
+  },
+  "disclaimer": "This Data Reliability Passport is a statistical indicator derived from the configured validation checks and Isolation Forest scoring rules. It does not guarantee that underlying real-world facts are accurate or free from upstream measurement bias."
+}

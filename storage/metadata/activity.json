@@ -1,0 +1,138 @@
+[
+  {
+    "id": "765968ad-f054-4e7c-bfd1-241c0eb51c99",
+    "timestamp": "2026-12-08T16:53:01.366Z",
+    "category": "source",
+    "title": "Checked San Francisco Hourly Weather (unchanged)",
+    "detail": "HTTP 200 in 956 ms · 72 records match previous snapshot",
+    "referenceId": "8cd9ad5d-dab4-474c-8a75-5105791b9c4b"
+  },
+  {
+    "id": "91670984-6178-4d17-a176-c2b9c4b711c4",
+    "timestamp": "2026-12-08T16:51:00.453Z",
+    "category": "pipeline",
+    "title": "Replayed job_525ba1fe-8 from simulated DLQ",
+    "detail": "weather_hourly_batch.csv recovered successfully on attempt #4",
+    "referenceId": "job_525ba1fe-8"
+  },
+  {
+    "id": "4939d44a-98ce-4caa-9df4-ff764a35baac",
+    "timestamp": "2026-12-08T16:50:59.654Z",
+    "category": "error",
+    "title": "Collection failed: Unavailable Endpoint Diagnostic",
+    "detail": "Upstream diagnostic source returned HTTP 503 Service Unavailable (timeout / host unreachable test). (121 ms · streak 2)",
+    "referenceId": "src_d4e0db77"
+  },
+  {
+    "id": "10373750-4838-412f-86b5-f3d9f633e5f0",
+    "timestamp": "2026-12-08T16:48:03.653Z",
+    "category": "error",
+    "title": "Simulated pipeline: dlq routed",
+    "detail": "job_525ba1fe-8 · weather_hourly_batch.csv · 3 attempt(s) · Status: DLQ",
+    "referenceId": "job_525ba1fe-8"
+  },
+  {
+    "id": "ce006f2c-caf2-4596-ab32-d49a938d93db",
+    "timestamp": "2026-12-08T16:48:03.257Z",
+    "category": "pipeline",
+    "title": "Simulated pipeline: temporary failure",
+    "detail": "job_fb87b5eb-d · weather_hourly_batch.csv · 2 attempt(s) · Status: RECOVERED",
+    "referenceId": "job_fb87b5eb-d"
+  },
+  {
+    "id": "4fef7b74-ffd6-48d6-afa4-070a9ccff359",
+    "timestamp": "2026-12-08T16:47:53.462Z",
+    "category": "anomaly",
+    "title": "Flagged 5 anomalous records",
+    "detail": "San Francisco Hourly Weather (2026-12-08) — routed to review queue via Isolation Forest",
+    "referenceId": "8cd9ad5d-dab4-474c-8a75-5105791b9c4b"
+  },
+  {
+    "id": "f9d01350-6ba6-4492-bab5-44446e226ec1",
+    "timestamp": "2026-12-08T16:47:53.462Z",
+    "category": "source",
+    "title": "Processed San Francisco Hourly Weather (2026-12-08)",
+    "detail": "72 rows · Score 99/100 (Excellent) · 67 valid, 5 review, 0 rejected",
+    "referenceId": "8cd9ad5d-dab4-474c-8a75-5105791b9c4b"
+  },
+  {
+    "id": "d8412325-aba0-477c-8eac-684b792fc201",
+    "timestamp": "2026-12-08T16:47:51.967Z",
+    "category": "error",
+    "title": "Collection failed: Unavailable Endpoint Diagnostic",
+    "detail": "Upstream diagnostic source returned HTTP 503 Service Unavailable (timeout / host unreachable test). (121 ms · streak 1)",
+    "referenceId": "src_d4e0db77"
+  },
+  {
+    "id": "55257d11-e07d-4754-a270-9f075ef2822c",
+    "timestamp": "2026-12-08T16:47:51.761Z",
+    "category": "source",
+    "title": "Configured source: Unavailable Endpoint Diagnostic",
+    "detail": "diagnostic-unavailable · Fault-injection test",
+    "referenceId": "src_d4e0db77"
+  },
+  {
+    "id": "8e48b49d-d2dd-42c5-bcc0-d80ac2e0a30c",
+    "timestamp": "2026-12-08T16:46:01.353Z",
+    "category": "anomaly",
+    "title": "Flagged 4 anomalous records",
+    "detail": "weather_summer_shifted — routed to review queue via Isolation Forest",
+    "referenceId": "9c8a0819-6708-4f0f-8c12-391a21202a10"
+  },
+  {
+    "id": "c85a4976-1124-4a5d-b868-6dc0914caac8",
+    "timestamp": "2026-12-08T16:46:01.353Z",
+    "category": "upload",
+    "title": "Processed weather_summer_shifted",
+    "detail": "60 rows · Score 98.9/100 (Excellent) · 56 valid, 4 review, 0 rejected",
+    "referenceId": "9c8a0819-6708-4f0f-8c12-391a21202a10"
+  },
+  {
+    "id": "63f19736-637b-4334-a1c1-e0a3a4ca73a2",
+    "timestamp": "2026-12-08T16:46:00.653Z",
+    "category": "upload",
+    "title": "Processed support_tickets_text_only",
+    "detail": "14 rows · Score 100/100 (Excellent) · 14 valid, 0 review, 0 rejected",
+    "referenceId": "3ce99dbc-39bc-4554-85c6-f7041c10794d"
+  },
+  {
+    "id": "88d78b82-a1ab-400f-a7ff-1f3b29cb305e",
+    "timestamp": "2026-12-08T16:46:00.076Z",
+    "category": "anomaly",
+    "title": "Flagged 2 anomalous records",
+    "detail": "energy_grid_telemetry — routed to review queue via Isolation Forest",
+    "referenceId": "b5a75ed1-90fb-4be1-a26d-89e58aa6264a"
+  },
+  {
+    "id": "c4fedcf8-feb5-4763-8378-524ee446e131",
+    "timestamp": "2026-12-08T16:46:00.076Z",
+    "category": "upload",
+    "title": "Processed energy_grid_telemetry",
+    "detail": "45 rows · Score 99.3/100 (Excellent) · 43 valid, 2 review, 0 rejected",
+    "referenceId": "b5a75ed1-90fb-4be1-a26d-89e58aa6264a"
+  },
+  {
+    "id": "e5fdd06d-16ee-41e0-bf20-356aa9fae20e",
+    "timestamp": "2026-12-08T16:45:59.529Z",
+    "category": "anomaly",
+    "title": "Flagged 1 anomalous record",
+    "detail": "iot_sensors_noisy — routed to review queue via Isolation Forest",
+    "referenceId": "da6261ac-7006-4971-839a-fad686f84a91"
+  },
+  {
+    "id": "ece7d67a-9503-4f29-9e9f-864e17b6f6ab",
+    "timestamp": "2026-12-08T16:45:59.529Z",
+    "category": "upload",
+    "title": "Processed iot_sensors_noisy",
+    "detail": "45 rows · Score 95.8/100 (Excellent) · 38 valid, 1 review, 6 rejected",
+    "referenceId": "da6261ac-7006-4971-839a-fad686f84a91"
+  },
+  {
+    "id": "f8e99414-1aa5-46c0-85df-f46ec5057cbf",
+    "timestamp": "2026-12-08T16:45:58.985Z",
+    "category": "upload",
+    "title": "Processed weather_spring_baseline",
+    "detail": "60 rows · Score 100/100 (Excellent) · 60 valid, 0 review, 0 rejected",
+    "referenceId": "09f48ce2-1036-4e6d-b1f0-293fbb3576c4"
+  }
+]

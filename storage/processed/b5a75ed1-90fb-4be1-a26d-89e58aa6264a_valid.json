@@ -1,0 +1,733 @@
+[
+  {
+    "rowIndex": 1,
+    "classification": "valid",
+    "data": {
+      "reading_id": 1,
+      "interval_utc": "2026-09-01T00:00:00.000Z",
+      "region": "west_coastal",
+      "load_mw": 347,
+      "frequency_hz": 60,
+      "renewable_share_pct": 38,
+      "transformer_temp_c": 49.6
+    },
+    "issues": [],
+    "anomalyScore": 0.4151,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 2,
+    "classification": "valid",
+    "data": {
+      "reading_id": 2,
+      "interval_utc": "2026-09-01T01:00:00.000Z",
+      "region": "central_plains",
+      "load_mw": 343.34,
+      "frequency_hz": 60.022,
+      "renewable_share_pct": 38,
+      "transformer_temp_c": 49.5
+    },
+    "issues": [],
+    "anomalyScore": 0.4275,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 3,
+    "classification": "valid",
+    "data": {
+      "reading_id": 3,
+      "interval_utc": "2026-09-01T02:00:00.000Z",
+      "region": "north_hydro",
+      "load_mw": 339.33,
+      "frequency_hz": 60.03,
+      "renewable_share_pct": 38,
+      "transformer_temp_c": 49.3
+    },
+    "issues": [],
+    "anomalyScore": 0.4538,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 4,
+    "classification": "valid",
+    "data": {
+      "reading_id": 4,
+      "interval_utc": "2026-09-01T03:00:00.000Z",
+      "region": "west_coastal",
+      "load_mw": 348.05,
+      "frequency_hz": 60.02,
+      "renewable_share_pct": 38,
+      "transformer_temp_c": 49.7
+    },
+    "issues": [],
+    "anomalyScore": 0.4169,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 5,
+    "classification": "valid",
+    "data": {
+      "reading_id": 5,
+      "interval_utc": "2026-09-01T04:00:00.000Z",
+      "region": "central_plains",
+      "load_mw": 373.81,
+      "frequency_hz": 59.998,
+      "renewable_share_pct": 38,
+      "transformer_temp_c": 50.8
+    },
+    "issues": [],
+    "anomalyScore": 0.4058,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 6,
+    "classification": "valid",
+    "data": {
+      "reading_id": 6,
+      "interval_utc": "2026-09-01T05:00:00.000Z",
+      "region": "north_hydro",
+      "load_mw": 406.5,
+      "frequency_hz": 59.977,
+      "renewable_share_pct": 38,
+      "transformer_temp_c": 52.3
+    },
+    "issues": [],
+    "anomalyScore": 0.423,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 7,
+    "classification": "valid",
+    "data": {
+      "reading_id": 7,
+      "interval_utc": "2026-09-01T06:00:00.000Z",
+      "region": "west_coastal",
+      "load_mw": 431.4,
+      "frequency_hz": 59.97,
+      "renewable_share_pct": 38,
+      "transformer_temp_c": 53.4
+    },
+    "issues": [],
+    "anomalyScore": 0.469,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 8,
+    "classification": "valid",
+    "data": {
+      "reading_id": 8,
+      "interval_utc": "2026-09-01T07:00:00.000Z",
+      "region": "central_plains",
+      "load_mw": 443.84,
+      "frequency_hz": 59.981,
+      "renewable_share_pct": 42.7,
+      "transformer_temp_c": 54
+    },
+    "issues": [],
+    "anomalyScore": 0.4394,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 9,
+    "classification": "valid",
+    "data": {
+      "reading_id": 9,
+      "interval_utc": "2026-09-01T08:00:00.000Z",
+      "region": "north_hydro",
+      "load_mw": 452.77,
+      "frequency_hz": 60.003,
+      "renewable_share_pct": 47,
+      "transformer_temp_c": 54.4
+    },
+    "issues": [],
+    "anomalyScore": 0.4354,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 10,
+    "classification": "valid",
+    "data": {
+      "reading_id": 10,
+      "interval_utc": "2026-09-01T09:00:00.000Z",
+      "region": "west_coastal",
+      "load_mw": 469.43,
+      "frequency_hz": 60.024,
+      "renewable_share_pct": 50.7,
+      "transformer_temp_c": 55.1
+    },
+    "issues": [],
+    "anomalyScore": 0.4484,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 11,
+    "classification": "valid",
+    "data": {
+      "reading_id": 11,
+      "interval_utc": "2026-09-01T10:00:00.000Z",
+      "region": "central_plains",
+      "load_mw": 493.67,
+      "frequency_hz": 60.03,
+      "renewable_share_pct": 53.6,
+      "transformer_temp_c": 56.2
+    },
+    "issues": [],
+    "anomalyScore": 0.4803,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 12,
+    "classification": "valid",
+    "data": {
+      "reading_id": 12,
+      "interval_utc": "2026-09-01T11:00:00.000Z",
+      "region": "north_hydro",
+      "load_mw": 512.82,
+      "frequency_hz": 60.018,
+      "renewable_share_pct": 55.4,
+      "transformer_temp_c": 57.1
+    },
+    "issues": [],
+    "anomalyScore": 0.4875,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 13,
+    "classification": "valid",
+    "data": {
+      "reading_id": 13,
+      "interval_utc": "2026-09-01T12:00:00.000Z",
+      "region": "west_coastal",
+      "load_mw": 514.67,
+      "frequency_hz": 59.995,
+      "renewable_share_pct": 56,
+      "transformer_temp_c": 57.2
+    },
+    "issues": [],
+    "anomalyScore": 0.5208,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 14,
+    "classification": "valid",
+    "data": {
+      "reading_id": 14,
+      "interval_utc": "2026-09-01T13:00:00.000Z",
+      "region": "central_plains",
+      "load_mw": 500.16,
+      "frequency_hz": 59.975,
+      "renewable_share_pct": 55.4,
+      "transformer_temp_c": 56.5
+    },
+    "issues": [],
+    "anomalyScore": 0.4769,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 15,
+    "classification": "valid",
+    "data": {
+      "reading_id": 15,
+      "interval_utc": "2026-09-01T14:00:00.000Z",
+      "region": "north_hydro",
+      "load_mw": 482.18,
+      "frequency_hz": 59.971,
+      "renewable_share_pct": 53.6,
+      "transformer_temp_c": 55.7
+    },
+    "issues": [],
+    "anomalyScore": 0.4552,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 16,
+    "classification": "valid",
+    "data": {
+      "reading_id": 16,
+      "interval_utc": "2026-09-01T15:00:00.000Z",
+      "region": "west_coastal",
+      "load_mw": 471.68,
+      "frequency_hz": 59.984,
+      "renewable_share_pct": 50.7,
+      "transformer_temp_c": 55.2
+    },
+    "issues": [],
+    "anomalyScore": 0.4468,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 17,
+    "classification": "valid",
+    "data": {
+      "reading_id": 17,
+      "interval_utc": "2026-09-01T16:00:00.000Z",
+      "region": "central_plains",
+      "load_mw": 466.29,
+      "frequency_hz": 60.007,
+      "renewable_share_pct": 47,
+      "transformer_temp_c": 55
+    },
+    "issues": [],
+    "anomalyScore": 0.4355,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 18,
+    "classification": "valid",
+    "data": {
+      "reading_id": 18,
+      "interval_utc": "2026-09-01T17:00:00.000Z",
+      "region": "north_hydro",
+      "load_mw": 453.87,
+      "frequency_hz": 60.026,
+      "renewable_share_pct": 42.7,
+      "transformer_temp_c": 54.4
+    },
+    "issues": [],
+    "anomalyScore": 0.4452,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 20,
+    "classification": "valid",
+    "data": {
+      "reading_id": 20,
+      "interval_utc": "2026-09-01T19:00:00.000Z",
+      "region": "central_plains",
+      "load_mw": 392.46,
+      "frequency_hz": 60.015,
+      "renewable_share_pct": 38,
+      "transformer_temp_c": 51.7
+    },
+    "issues": [],
+    "anomalyScore": 0.4309,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 21,
+    "classification": "valid",
+    "data": {
+      "reading_id": 21,
+      "interval_utc": "2026-09-01T20:00:00.000Z",
+      "region": "north_hydro",
+      "load_mw": 365.5,
+      "frequency_hz": 59.991,
+      "renewable_share_pct": 38,
+      "transformer_temp_c": 50.4
+    },
+    "issues": [],
+    "anomalyScore": 0.415,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 22,
+    "classification": "valid",
+    "data": {
+      "reading_id": 22,
+      "interval_utc": "2026-09-01T21:00:00.000Z",
+      "region": "west_coastal",
+      "load_mw": 354.55,
+      "frequency_hz": 59.973,
+      "renewable_share_pct": 38,
+      "transformer_temp_c": 50
+    },
+    "issues": [],
+    "anomalyScore": 0.4379,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 23,
+    "classification": "valid",
+    "data": {
+      "reading_id": 23,
+      "interval_utc": "2026-09-01T22:00:00.000Z",
+      "region": "central_plains",
+      "load_mw": 353.54,
+      "frequency_hz": 59.972,
+      "renewable_share_pct": 38,
+      "transformer_temp_c": 49.9
+    },
+    "issues": [],
+    "anomalyScore": 0.4451,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 24,
+    "classification": "valid",
+    "data": {
+      "reading_id": 24,
+      "interval_utc": "2026-09-01T23:00:00.000Z",
+      "region": "north_hydro",
+      "load_mw": 349.73,
+      "frequency_hz": 59.987,
+      "renewable_share_pct": 38,
+      "transformer_temp_c": 49.7
+    },
+    "issues": [],
+    "anomalyScore": 0.4129,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 25,
+    "classification": "valid",
+    "data": {
+      "reading_id": 25,
+      "interval_utc": "2026-09-02T00:00:00.000Z",
+      "region": "west_coastal",
+      "load_mw": 338.59,
+      "frequency_hz": 60.01,
+      "renewable_share_pct": 38,
+      "transformer_temp_c": 49.2
+    },
+    "issues": [],
+    "anomalyScore": 0.4386,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 26,
+    "classification": "valid",
+    "data": {
+      "reading_id": 26,
+      "interval_utc": "2026-09-02T01:00:00.000Z",
+      "region": "central_plains",
+      "load_mw": 329.32,
+      "frequency_hz": 60.027,
+      "renewable_share_pct": 38,
+      "transformer_temp_c": 48.8
+    },
+    "issues": [],
+    "anomalyScore": 0.4827,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 27,
+    "classification": "valid",
+    "data": {
+      "reading_id": 27,
+      "interval_utc": "2026-09-02T02:00:00.000Z",
+      "region": "north_hydro",
+      "load_mw": 335.02,
+      "frequency_hz": 60.028,
+      "renewable_share_pct": 38,
+      "transformer_temp_c": 49.1
+    },
+    "issues": [],
+    "anomalyScore": 0.4548,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 28,
+    "classification": "valid",
+    "data": {
+      "reading_id": 28,
+      "interval_utc": "2026-09-02T03:00:00.000Z",
+      "region": "west_coastal",
+      "load_mw": 358.16,
+      "frequency_hz": 60.011,
+      "renewable_share_pct": 38,
+      "transformer_temp_c": 50.1
+    },
+    "issues": [],
+    "anomalyScore": 0.4114,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 29,
+    "classification": "valid",
+    "data": {
+      "reading_id": 29,
+      "interval_utc": "2026-09-02T04:00:00.000Z",
+      "region": "central_plains",
+      "load_mw": 387.29,
+      "frequency_hz": 59.988,
+      "renewable_share_pct": 38,
+      "transformer_temp_c": 51.4
+    },
+    "issues": [],
+    "anomalyScore": 0.4112,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 30,
+    "classification": "valid",
+    "data": {
+      "reading_id": 30,
+      "interval_utc": "2026-09-02T05:00:00.000Z",
+      "region": "north_hydro",
+      "load_mw": 408.62,
+      "frequency_hz": 59.972,
+      "renewable_share_pct": 38,
+      "transformer_temp_c": 52.4
+    },
+    "issues": [],
+    "anomalyScore": 0.4251,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 31,
+    "classification": "valid",
+    "data": {
+      "reading_id": 31,
+      "interval_utc": "2026-09-02T06:00:00.000Z",
+      "region": "west_coastal",
+      "load_mw": 419.84,
+      "frequency_hz": 59.973,
+      "renewable_share_pct": 38,
+      "transformer_temp_c": 52.9
+    },
+    "issues": [],
+    "anomalyScore": 0.4268,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 32,
+    "classification": "valid",
+    "data": {
+      "reading_id": 32,
+      "interval_utc": "2026-09-02T07:00:00.000Z",
+      "region": "central_plains",
+      "load_mw": 431.23,
+      "frequency_hz": 59.99,
+      "renewable_share_pct": 42.7,
+      "transformer_temp_c": 53.4
+    },
+    "issues": [],
+    "anomalyScore": 0.4398,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 33,
+    "classification": "valid",
+    "data": {
+      "reading_id": 33,
+      "interval_utc": "2026-09-02T08:00:00.000Z",
+      "region": "north_hydro",
+      "load_mw": 452.89,
+      "frequency_hz": 60.014,
+      "renewable_share_pct": 47,
+      "transformer_temp_c": 54.4
+    },
+    "issues": [],
+    "anomalyScore": 0.428,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 34,
+    "classification": "valid",
+    "data": {
+      "reading_id": 34,
+      "interval_utc": "2026-09-02T09:00:00.000Z",
+      "region": "west_coastal",
+      "load_mw": 482.15,
+      "frequency_hz": 60.029,
+      "renewable_share_pct": 50.7,
+      "transformer_temp_c": 55.7
+    },
+    "issues": [],
+    "anomalyScore": 0.4614,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 35,
+    "classification": "valid",
+    "data": {
+      "reading_id": 35,
+      "interval_utc": "2026-09-02T10:00:00.000Z",
+      "region": "central_plains",
+      "load_mw": 505.08,
+      "frequency_hz": 60.026,
+      "renewable_share_pct": 53.6,
+      "transformer_temp_c": 56.7
+    },
+    "issues": [],
+    "anomalyScore": 0.4825,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 36,
+    "classification": "valid",
+    "data": {
+      "reading_id": 36,
+      "interval_utc": "2026-09-02T11:00:00.000Z",
+      "region": "north_hydro",
+      "load_mw": 510.46,
+      "frequency_hz": 60.008,
+      "renewable_share_pct": 55.4,
+      "transformer_temp_c": 57
+    },
+    "issues": [],
+    "anomalyScore": 0.485,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 38,
+    "classification": "valid",
+    "data": {
+      "reading_id": 38,
+      "interval_utc": "2026-09-02T13:00:00.000Z",
+      "region": "central_plains",
+      "load_mw": 490.22,
+      "frequency_hz": 59.971,
+      "renewable_share_pct": 55.4,
+      "transformer_temp_c": 56.1
+    },
+    "issues": [],
+    "anomalyScore": 0.4689,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 39,
+    "classification": "valid",
+    "data": {
+      "reading_id": 39,
+      "interval_utc": "2026-09-02T14:00:00.000Z",
+      "region": "north_hydro",
+      "load_mw": 486.72,
+      "frequency_hz": 59.975,
+      "renewable_share_pct": 53.6,
+      "transformer_temp_c": 55.9
+    },
+    "issues": [],
+    "anomalyScore": 0.4463,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 40,
+    "classification": "valid",
+    "data": {
+      "reading_id": 40,
+      "interval_utc": "2026-09-02T15:00:00.000Z",
+      "region": "west_coastal",
+      "load_mw": 485.74,
+      "frequency_hz": 59.994,
+      "renewable_share_pct": 50.7,
+      "transformer_temp_c": 55.9
+    },
+    "issues": [],
+    "anomalyScore": 0.4472,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 41,
+    "classification": "valid",
+    "data": {
+      "reading_id": 41,
+      "interval_utc": "2026-09-02T16:00:00.000Z",
+      "region": "central_plains",
+      "load_mw": 474.5,
+      "frequency_hz": 60.017,
+      "renewable_share_pct": 47,
+      "transformer_temp_c": 55.4
+    },
+    "issues": [],
+    "anomalyScore": 0.4408,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 42,
+    "classification": "valid",
+    "data": {
+      "reading_id": 42,
+      "interval_utc": "2026-09-02T17:00:00.000Z",
+      "region": "north_hydro",
+      "load_mw": 447.25,
+      "frequency_hz": 60.029,
+      "renewable_share_pct": 42.7,
+      "transformer_temp_c": 54.1
+    },
+    "issues": [],
+    "anomalyScore": 0.4537,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 43,
+    "classification": "valid",
+    "data": {
+      "reading_id": 43,
+      "interval_utc": "2026-09-02T18:00:00.000Z",
+      "region": "west_coastal",
+      "load_mw": 412.77,
+      "frequency_hz": 60.025,
+      "renewable_share_pct": 38,
+      "transformer_temp_c": 52.6
+    },
+    "issues": [],
+    "anomalyScore": 0.4511,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 44,
+    "classification": "valid",
+    "data": {
+      "reading_id": 44,
+      "interval_utc": "2026-09-02T19:00:00.000Z",
+      "region": "central_plains",
+      "load_mw": 386.19,
+      "frequency_hz": 60.005,
+      "renewable_share_pct": 38,
+      "transformer_temp_c": 51.4
+    },
+    "issues": [],
+    "anomalyScore": 0.4207,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 45,
+    "classification": "valid",
+    "data": {
+      "reading_id": 45,
+      "interval_utc": "2026-09-02T20:00:00.000Z",
+      "region": "north_hydro",
+      "load_mw": 374.01,
+      "frequency_hz": 59.982,
+      "renewable_share_pct": 38,
+      "transformer_temp_c": 50.8
+    },
+    "issues": [],
+    "anomalyScore": 0.4123,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  }
+]

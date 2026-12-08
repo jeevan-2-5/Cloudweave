@@ -1,0 +1,59 @@
+{
+  "passportId": "CW-DA6261AC",
+  "analysisId": "da6261ac-7006-4971-839a-fad686f84a91",
+  "datasetName": "iot_sensors_noisy",
+  "sourceType": "upload",
+  "sourceLabel": "Manual file upload",
+  "processedAt": "2026-12-08T16:45:59.529Z",
+  "contentHash": "3fc71b8eb185dc4d48a85666183629b2ca569bf8080ef04226335da1497977d8",
+  "overallScore": 95.8,
+  "classification": "Excellent",
+  "metrics": {
+    "completenessPct": 98.06,
+    "validityPct": 93.33,
+    "uniquenessPct": 93.33,
+    "schemaCompliancePct": 99.43,
+    "anomalyPct": 2.22,
+    "anomalyStabilityPct": 96.67
+  },
+  "recordCounts": {
+    "totalRows": 45,
+    "totalColumns": 8,
+    "validRecords": 38,
+    "reviewRequiredRecords": 1,
+    "rejectedRecords": 6,
+    "missingCells": 7,
+    "duplicateRecords": 3,
+    "invalidValueCount": 2
+  },
+  "scoringFormula": {
+    "rawWeights": {
+      "completeness": 25,
+      "validity": 30,
+      "uniqueness": 20,
+      "schemaCompliance": 15,
+      "anomalyStability": 10
+    },
+    "normalizedWeights": {
+      "completeness": 25,
+      "validity": 30,
+      "uniqueness": 20,
+      "schemaCompliance": 15,
+      "anomalyStability": 10
+    },
+    "equation": "(0.25 × 98.1%) + (0.30 × 93.3%) + (0.20 × 93.3%) + (0.15 × 99.4%) + (0.10 × 96.7%) = 95.8",
+    "contributions": {
+      "completeness": 24.52,
+      "validity": 28,
+      "uniqueness": 18.67,
+      "schemaCompliance": 14.91,
+      "anomalyStability": 9.67
+    }
+  },
+  "thresholds": {
+    "excellent": 90,
+    "good": 75,
+    "needsAttention": 55
+  },
+  "disclaimer": "This Data Reliability Passport is a statistical indicator derived from the configured validation checks and Isolation Forest scoring rules. It does not guarantee that underlying real-world facts are accurate or free from upstream measurement bias."
+}

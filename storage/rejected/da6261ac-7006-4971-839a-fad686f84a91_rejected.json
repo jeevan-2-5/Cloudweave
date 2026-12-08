@@ -1,0 +1,122 @@
+[
+  {
+    "rowIndex": 7,
+    "classification": "rejected",
+    "data": {
+      "sensor_id": "SN-1006",
+      "captured_at": "2026-08-10T08:50:00.000Z",
+      "zone": "sector_b",
+      "voltage_v": "230.34",
+      "vibration_mm": "1.73",
+      "thermal_c": "48.8",
+      "rpm": "1462",
+      "status": "nominal"
+    },
+    "issues": [
+      "Exact duplicate of row #6."
+    ],
+    "anomalyScore": null,
+    "isDuplicate": true,
+    "duplicateOfRow": 6
+  },
+  {
+    "rowIndex": 9,
+    "classification": "rejected",
+    "data": {
+      "sensor_id": "SN-1008",
+      "captured_at": "2026-08-10T09:10:00.000Z",
+      "zone": null,
+      "voltage_v": null,
+      "vibration_mm": null,
+      "thermal_c": null,
+      "rpm": null,
+      "status": null
+    },
+    "issues": [
+      "Row has 6/8 missing fields (75% exceeds 50% threshold)."
+    ],
+    "anomalyScore": null,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 18,
+    "classification": "rejected",
+    "data": {
+      "sensor_id": "SN-1016",
+      "captured_at": "2026-08-10T10:30:00.000Z",
+      "zone": "sector_b",
+      "voltage_v": "230.99",
+      "vibration_mm": "2.01",
+      "thermal_c": "45.1",
+      "rpm": "1488",
+      "status": "nominal"
+    },
+    "issues": [
+      "Exact duplicate of row #17."
+    ],
+    "anomalyScore": null,
+    "isDuplicate": true,
+    "duplicateOfRow": 17
+  },
+  {
+    "rowIndex": 22,
+    "classification": "rejected",
+    "data": {
+      "sensor_id": "SN-1020",
+      "captured_at": "2026-08-10T11:10:00.000Z",
+      "zone": "sector_b",
+      "voltage_v": "ERR_FAULT",
+      "vibration_mm": "1.74",
+      "thermal_c": "49.0",
+      "rpm": "1458",
+      "status": "fault"
+    },
+    "issues": [
+      "Invalid numeric value \"ERR_FAULT\" in column \"voltage_v\"."
+    ],
+    "anomalyScore": null,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 28,
+    "classification": "rejected",
+    "data": {
+      "sensor_id": "SN-1025",
+      "captured_at": "2026-08-10T12:00:00.000Z",
+      "zone": "sector_a",
+      "voltage_v": "232.32",
+      "vibration_mm": "1.48",
+      "thermal_c": "45.5",
+      "rpm": "1499",
+      "status": "nominal"
+    },
+    "issues": [
+      "Exact duplicate of row #27."
+    ],
+    "anomalyScore": null,
+    "isDuplicate": true,
+    "duplicateOfRow": 27
+  },
+  {
+    "rowIndex": 42,
+    "classification": "rejected",
+    "data": {
+      "sensor_id": "SN-1039",
+      "captured_at": "2026-08-10T14:20:00.000Z",
+      "zone": "sector_a",
+      "voltage_v": "228.26",
+      "vibration_mm": "corrupt",
+      "thermal_c": "47.5",
+      "rpm": "1502",
+      "status": "fault"
+    },
+    "issues": [
+      "Invalid numeric value \"corrupt\" in column \"vibration_mm\"."
+    ],
+    "anomalyScore": null,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  }
+]

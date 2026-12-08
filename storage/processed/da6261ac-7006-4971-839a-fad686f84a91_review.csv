@@ -1,0 +1,2 @@
+_row_index,_classification,_anomaly_score,_issues,sensor_id,captured_at,zone,voltage_v,vibration_mm,thermal_c,rpm,status
+37,review,0.8862,"Flagged for review by Isolation Forest (anomaly score 0.886 ≥ 0.580). | rpm is 2,190, significantly higher than the typical interquartile range (1,470.5–1,497.5, mean 1,500.56, z = +6.11, p100).",SN-1034,2026-08-10T13:30:00.000Z,sector_b,268.40,9.85,94.6,2190,warning

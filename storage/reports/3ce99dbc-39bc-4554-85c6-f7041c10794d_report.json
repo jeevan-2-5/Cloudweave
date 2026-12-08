@@ -1,0 +1,390 @@
+{
+  "summary": {
+    "analysisId": "3ce99dbc-39bc-4554-85c6-f7041c10794d",
+    "datasetName": "support_tickets_text_only",
+    "originalFilename": "support_tickets_text_only.csv",
+    "fileFormat": "csv",
+    "fileSizeBytes": 1123,
+    "contentHash": "174908646efe0fb66c5208885293c053dbfe6d8eb4d235a8d5657b6bccdaf33a",
+    "duplicateOfAnalysisId": null,
+    "sourceType": "upload",
+    "sourceId": null,
+    "sourceLabel": "Manual file upload",
+    "processedAt": "2026-12-08T16:46:00.653Z",
+    "processingDurationMs": 2,
+    "totalRows": 14,
+    "totalColumns": 5,
+    "validCount": 14,
+    "reviewCount": 0,
+    "rejectedCount": 0,
+    "missingCells": 0,
+    "duplicateCount": 0,
+    "invalidValueCount": 0,
+    "anomalyCount": 0,
+    "anomalyStatus": "skipped",
+    "qualityScore": 100,
+    "classification": "Excellent",
+    "schemaSignature": "created_at|priority|queue|resolution_note|ticket_id",
+    "rawStoredFilename": "3ce99dbc-39bc-4554-85c6-f7041c10794d.csv"
+  },
+  "config": {
+    "requiredColumns": [],
+    "numericRanges": [],
+    "maxMissingRatioPerRow": 0.5,
+    "rejectDuplicates": true,
+    "contamination": 0.08,
+    "weights": {
+      "completeness": 25,
+      "validity": 30,
+      "uniqueness": 20,
+      "schemaCompliance": 15,
+      "anomalyStability": 10
+    }
+  },
+  "columns": [
+    {
+      "name": "ticket_id",
+      "inferredType": "string",
+      "nonNullCount": 14,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 14,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "TCK-101",
+        "TCK-102",
+        "TCK-103",
+        "TCK-104"
+      ],
+      "isIdentifier": true,
+      "identifierReason": "Column name \"ticket_id\" matches identifier naming pattern.",
+      "eligibleForMl": false,
+      "mlExclusionReason": "Column name \"ticket_id\" matches identifier naming pattern.",
+      "numericStats": null,
+      "topCategories": [
+        {
+          "value": "TCK-101",
+          "count": 1,
+          "pct": 7.1
+        },
+        {
+          "value": "TCK-102",
+          "count": 1,
+          "pct": 7.1
+        },
+        {
+          "value": "TCK-103",
+          "count": 1,
+          "pct": 7.1
+        },
+        {
+          "value": "TCK-104",
+          "count": 1,
+          "pct": 7.1
+        },
+        {
+          "value": "TCK-105",
+          "count": 1,
+          "pct": 7.1
+        },
+        {
+          "value": "TCK-106",
+          "count": 1,
+          "pct": 7.1
+        }
+      ]
+    },
+    {
+      "name": "created_at",
+      "inferredType": "date",
+      "nonNullCount": 14,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 7,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-03",
+        "2026-10-04"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": false,
+      "mlExclusionReason": "Non-numeric column (date).",
+      "numericStats": null,
+      "topCategories": [
+        {
+          "value": "2026-10-01",
+          "count": 2,
+          "pct": 14.3
+        },
+        {
+          "value": "2026-10-02",
+          "count": 2,
+          "pct": 14.3
+        },
+        {
+          "value": "2026-10-03",
+          "count": 2,
+          "pct": 14.3
+        },
+        {
+          "value": "2026-10-04",
+          "count": 2,
+          "pct": 14.3
+        },
+        {
+          "value": "2026-10-05",
+          "count": 2,
+          "pct": 14.3
+        },
+        {
+          "value": "2026-10-06",
+          "count": 2,
+          "pct": 14.3
+        }
+      ]
+    },
+    {
+      "name": "queue",
+      "inferredType": "string",
+      "nonNullCount": 14,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 4,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "billing",
+        "ingestion",
+        "schema",
+        "access"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": false,
+      "mlExclusionReason": "Non-numeric column (string).",
+      "numericStats": null,
+      "topCategories": [
+        {
+          "value": "ingestion",
+          "count": 4,
+          "pct": 28.6
+        },
+        {
+          "value": "schema",
+          "count": 4,
+          "pct": 28.6
+        },
+        {
+          "value": "billing",
+          "count": 3,
+          "pct": 21.4
+        },
+        {
+          "value": "access",
+          "count": 3,
+          "pct": 21.4
+        }
+      ]
+    },
+    {
+      "name": "priority",
+      "inferredType": "string",
+      "nonNullCount": 14,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 3,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "low",
+        "high",
+        "medium"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": false,
+      "mlExclusionReason": "Non-numeric column (string).",
+      "numericStats": null,
+      "topCategories": [
+        {
+          "value": "low",
+          "count": 6,
+          "pct": 42.9
+        },
+        {
+          "value": "medium",
+          "count": 5,
+          "pct": 35.7
+        },
+        {
+          "value": "high",
+          "count": 3,
+          "pct": 21.4
+        }
+      ]
+    },
+    {
+      "name": "resolution_note",
+      "inferredType": "string",
+      "nonNullCount": 14,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 14,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "Updated invoice billing contact address",
+        "Re-ran delayed partner CSV feed after...",
+        "Approved optional humidity unit colum...",
+        "Clarified monthly storage retention w..."
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": false,
+      "mlExclusionReason": "Non-numeric column (string).",
+      "numericStats": null,
+      "topCategories": [
+        {
+          "value": "Updated invoice billing contact a...",
+          "count": 1,
+          "pct": 7.1
+        },
+        {
+          "value": "Re-ran delayed partner CSV feed a...",
+          "count": 1,
+          "pct": 7.1
+        },
+        {
+          "value": "Approved optional humidity unit c...",
+          "count": 1,
+          "pct": 7.1
+        },
+        {
+          "value": "Clarified monthly storage retenti...",
+          "count": 1,
+          "pct": 7.1
+        },
+        {
+          "value": "Rotated read-only analytics servi...",
+          "count": 1,
+          "pct": 7.1
+        },
+        {
+          "value": "Investigated upstream 503 respons...",
+          "count": 1,
+          "pct": 7.1
+        }
+      ]
+    }
+  ],
+  "passport": {
+    "passportId": "CW-3CE99DBC",
+    "analysisId": "3ce99dbc-39bc-4554-85c6-f7041c10794d",
+    "datasetName": "support_tickets_text_only",
+    "sourceType": "upload",
+    "sourceLabel": "Manual file upload",
+    "processedAt": "2026-12-08T16:46:00.653Z",
+    "contentHash": "174908646efe0fb66c5208885293c053dbfe6d8eb4d235a8d5657b6bccdaf33a",
+    "overallScore": 100,
+    "classification": "Excellent",
+    "metrics": {
+      "completenessPct": 100,
+      "validityPct": 100,
+      "uniquenessPct": 100,
+      "schemaCompliancePct": 100,
+      "anomalyPct": 0,
+      "anomalyStabilityPct": 100
+    },
+    "recordCounts": {
+      "totalRows": 14,
+      "totalColumns": 5,
+      "validRecords": 14,
+      "reviewRequiredRecords": 0,
+      "rejectedRecords": 0,
+      "missingCells": 0,
+      "duplicateRecords": 0,
+      "invalidValueCount": 0
+    },
+    "scoringFormula": {
+      "rawWeights": {
+        "completeness": 25,
+        "validity": 30,
+        "uniqueness": 20,
+        "schemaCompliance": 15,
+        "anomalyStability": 10
+      },
+      "normalizedWeights": {
+        "completeness": 25,
+        "validity": 30,
+        "uniqueness": 20,
+        "schemaCompliance": 15,
+        "anomalyStability": 10
+      },
+      "equation": "(0.25 × 100.0%) + (0.30 × 100.0%) + (0.20 × 100.0%) + (0.15 × 100.0%) + (0.10 × 100.0%) = 100.0",
+      "contributions": {
+        "completeness": 25,
+        "validity": 30,
+        "uniqueness": 20,
+        "schemaCompliance": 15,
+        "anomalyStability": 10
+      }
+    },
+    "thresholds": {
+      "excellent": 90,
+      "good": 75,
+      "needsAttention": 55
+    },
+    "disclaimer": "This Data Reliability Passport is a statistical indicator derived from the configured validation checks and Isolation Forest scoring rules. It does not guarantee that underlying real-world facts are accurate or free from upstream measurement bias."
+  },
+  "anomalies": {
+    "algorithm": "Isolation Forest (100 trees, path-length scoring)",
+    "explanationMethod": "Independent univariate distribution comparisons (z-score, IQR fences, median, and empirical percentile)",
+    "modelDisclaimer": "Isolation Forest assigns anomaly scores from random partition depth and does not natively output feature-level causes. The explanations below are computed separately using transparent statistical comparisons. Flagged rows require human review and are not automatically rejected.",
+    "eligibleFeatures": [],
+    "excludedFeatures": [
+      {
+        "name": "ticket_id",
+        "reason": "Column name \"ticket_id\" matches identifier naming pattern."
+      },
+      {
+        "name": "created_at",
+        "reason": "Non-numeric column (date)."
+      },
+      {
+        "name": "queue",
+        "reason": "Non-numeric column (string)."
+      },
+      {
+        "name": "priority",
+        "reason": "Non-numeric column (string)."
+      },
+      {
+        "name": "resolution_note",
+        "reason": "Non-numeric column (string)."
+      }
+    ],
+    "rowsEvaluated": 14,
+    "contamination": 0.08,
+    "status": "skipped",
+    "skipReason": "No eligible non-identifier numeric columns with variance were found for Isolation Forest.",
+    "scoreThreshold": 0,
+    "flaggedCount": 0,
+    "flaggedPct": 0,
+    "scoreDistribution": [],
+    "rowScores": [],
+    "flaggedRecords": []
+  },
+  "validationNotes": [],
+  "storageArtifacts": {
+    "raw": "raw/3ce99dbc-39bc-4554-85c6-f7041c10794d.csv",
+    "validJson": "processed/3ce99dbc-39bc-4554-85c6-f7041c10794d_valid.json",
+    "validCsv": "processed/3ce99dbc-39bc-4554-85c6-f7041c10794d_valid.csv",
+    "reviewJson": "processed/3ce99dbc-39bc-4554-85c6-f7041c10794d_review.json",
+    "reviewCsv": "processed/3ce99dbc-39bc-4554-85c6-f7041c10794d_review.csv",
+    "rejectedJson": "rejected/3ce99dbc-39bc-4554-85c6-f7041c10794d_rejected.json",
+    "rejectedCsv": "rejected/3ce99dbc-39bc-4554-85c6-f7041c10794d_rejected.csv",
+    "reportJson": "reports/3ce99dbc-39bc-4554-85c6-f7041c10794d_report.json",
+    "passportJson": "reports/3ce99dbc-39bc-4554-85c6-f7041c10794d_passport.json",
+    "baselineJson": "baselines/3ce99dbc-39bc-4554-85c6-f7041c10794d_baseline.json"
+  }
+}

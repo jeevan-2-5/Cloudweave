@@ -1,0 +1,140 @@
+[
+  {
+    "id": "src_openmeteo_sf",
+    "name": "San Francisco Hourly Weather",
+    "provider": "open-meteo-forecast",
+    "locationLabel": "San Francisco, US",
+    "latitude": 37.7749,
+    "longitude": -122.4194,
+    "forecastDays": 3,
+    "variables": [
+      "temperature_2m",
+      "relative_humidity_2m",
+      "wind_speed_10m",
+      "surface_pressure",
+      "precipitation",
+      "cloud_cover"
+    ],
+    "endpointDisplay": "https://api.open-meteo.com/v1/forecast",
+    "lastSuccessAt": "2026-12-08T16:53:01.366Z",
+    "lastAttemptAt": "2026-12-08T16:53:01.366Z",
+    "lastStatus": "unchanged",
+    "lastHttpStatus": 200,
+    "lastResponseTimeMs": 956,
+    "consecutiveFailures": 0,
+    "latestDatasetUpdatedAt": "2026-12-08T16:47:52.350Z",
+    "lastPayloadHash": "6a46bbae0417ac2210f44e0b3a0be9634ac2064d60ba9dd8fba70caddae9280f",
+    "lastAnalysisId": "8cd9ad5d-dab4-474c-8a75-5105791b9c4b",
+    "lastError": null,
+    "totalRuns": 2,
+    "successfulRuns": 2,
+    "recentRuns": [
+      {
+        "runId": "62a63cd4",
+        "attemptedAt": "2026-12-08T16:53:01.366Z",
+        "outcome": "unchanged",
+        "httpStatus": 200,
+        "responseTimeMs": 956,
+        "rowsFetched": 72,
+        "analysisId": "8cd9ad5d-dab4-474c-8a75-5105791b9c4b",
+        "message": "Dataset unchanged since last collection (72 hourly records, identical SHA-256). Not counted as a failure."
+      },
+      {
+        "runId": "b3aec6e4",
+        "attemptedAt": "2026-12-08T16:47:52.350Z",
+        "outcome": "ingested",
+        "httpStatus": 200,
+        "responseTimeMs": 1018,
+        "rowsFetched": 72,
+        "analysisId": "8cd9ad5d-dab4-474c-8a75-5105791b9c4b",
+        "message": "Ingested 72 hourly records · Quality score 99/100."
+      }
+    ],
+    "createdAt": "2026-12-08T16:44:32.471Z"
+  },
+  {
+    "id": "src_openmeteo_london_aq",
+    "name": "London Air Quality Feed",
+    "provider": "open-meteo-air-quality",
+    "locationLabel": "London, UK",
+    "latitude": 51.5072,
+    "longitude": -0.1276,
+    "forecastDays": 3,
+    "variables": [
+      "pm10",
+      "pm2_5",
+      "carbon_monoxide",
+      "nitrogen_dioxide",
+      "ozone",
+      "european_aqi"
+    ],
+    "endpointDisplay": "https://air-quality-api.open-meteo.com/v1/air-quality",
+    "lastSuccessAt": null,
+    "lastAttemptAt": null,
+    "lastStatus": "never_run",
+    "lastHttpStatus": null,
+    "lastResponseTimeMs": null,
+    "consecutiveFailures": 0,
+    "latestDatasetUpdatedAt": null,
+    "lastPayloadHash": null,
+    "lastAnalysisId": null,
+    "lastError": null,
+    "totalRuns": 0,
+    "successfulRuns": 0,
+    "recentRuns": [],
+    "createdAt": "2026-12-08T16:44:32.471Z"
+  },
+  {
+    "id": "src_d4e0db77",
+    "name": "Unavailable Endpoint Diagnostic",
+    "provider": "diagnostic-unavailable",
+    "locationLabel": "Fault-injection test",
+    "latitude": 0,
+    "longitude": 0,
+    "forecastDays": 3,
+    "variables": [
+      "temperature_2m",
+      "relative_humidity_2m",
+      "wind_speed_10m",
+      "surface_pressure",
+      "precipitation",
+      "cloud_cover"
+    ],
+    "createdAt": "2026-12-08T16:47:51.761Z",
+    "endpointDisplay": "diagnostic://unavailable-endpoint-test",
+    "lastSuccessAt": null,
+    "lastAttemptAt": "2026-12-08T16:50:59.654Z",
+    "lastStatus": "error",
+    "lastHttpStatus": 503,
+    "lastResponseTimeMs": 121,
+    "consecutiveFailures": 2,
+    "latestDatasetUpdatedAt": null,
+    "lastPayloadHash": null,
+    "lastAnalysisId": null,
+    "lastError": "Upstream diagnostic source returned HTTP 503 Service Unavailable (timeout / host unreachable test).",
+    "totalRuns": 2,
+    "successfulRuns": 0,
+    "recentRuns": [
+      {
+        "runId": "4924076e",
+        "attemptedAt": "2026-12-08T16:50:59.654Z",
+        "outcome": "error",
+        "httpStatus": 503,
+        "responseTimeMs": 121,
+        "rowsFetched": 0,
+        "analysisId": null,
+        "message": "Upstream diagnostic source returned HTTP 503 Service Unavailable (timeout / host unreachable test)."
+      },
+      {
+        "runId": "8a26f5f3",
+        "attemptedAt": "2026-12-08T16:47:51.967Z",
+        "outcome": "error",
+        "httpStatus": 503,
+        "responseTimeMs": 121,
+        "rowsFetched": 0,
+        "analysisId": null,
+        "message": "Upstream diagnostic source returned HTTP 503 Service Unavailable (timeout / host unreachable test)."
+      }
+    ]
+  }
+]

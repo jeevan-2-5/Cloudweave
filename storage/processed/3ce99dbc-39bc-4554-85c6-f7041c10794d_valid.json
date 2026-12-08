@@ -1,0 +1,212 @@
+[
+  {
+    "rowIndex": 1,
+    "classification": "valid",
+    "data": {
+      "ticket_id": "TCK-101",
+      "created_at": "2026-10-01",
+      "queue": "billing",
+      "priority": "low",
+      "resolution_note": "Updated invoice billing contact address"
+    },
+    "issues": [],
+    "anomalyScore": null,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 2,
+    "classification": "valid",
+    "data": {
+      "ticket_id": "TCK-102",
+      "created_at": "2026-10-01",
+      "queue": "ingestion",
+      "priority": "high",
+      "resolution_note": "Re-ran delayed partner CSV feed after timeout"
+    },
+    "issues": [],
+    "anomalyScore": null,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 3,
+    "classification": "valid",
+    "data": {
+      "ticket_id": "TCK-103",
+      "created_at": "2026-10-02",
+      "queue": "schema",
+      "priority": "medium",
+      "resolution_note": "Approved optional humidity unit column addition"
+    },
+    "issues": [],
+    "anomalyScore": null,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 4,
+    "classification": "valid",
+    "data": {
+      "ticket_id": "TCK-104",
+      "created_at": "2026-10-02",
+      "queue": "billing",
+      "priority": "low",
+      "resolution_note": "Clarified monthly storage retention window"
+    },
+    "issues": [],
+    "anomalyScore": null,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 5,
+    "classification": "valid",
+    "data": {
+      "ticket_id": "TCK-105",
+      "created_at": "2026-10-03",
+      "queue": "access",
+      "priority": "medium",
+      "resolution_note": "Rotated read-only analytics service token"
+    },
+    "issues": [],
+    "anomalyScore": null,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 6,
+    "classification": "valid",
+    "data": {
+      "ticket_id": "TCK-106",
+      "created_at": "2026-10-03",
+      "queue": "ingestion",
+      "priority": "high",
+      "resolution_note": "Investigated upstream 503 response window"
+    },
+    "issues": [],
+    "anomalyScore": null,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 7,
+    "classification": "valid",
+    "data": {
+      "ticket_id": "TCK-107",
+      "created_at": "2026-10-04",
+      "queue": "schema",
+      "priority": "low",
+      "resolution_note": "Documented ISO-8601 UTC timestamp convention"
+    },
+    "issues": [],
+    "anomalyScore": null,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 8,
+    "classification": "valid",
+    "data": {
+      "ticket_id": "TCK-108",
+      "created_at": "2026-10-04",
+      "queue": "access",
+      "priority": "medium",
+      "resolution_note": "Added analyst group to processed bucket policy"
+    },
+    "issues": [],
+    "anomalyScore": null,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 9,
+    "classification": "valid",
+    "data": {
+      "ticket_id": "TCK-109",
+      "created_at": "2026-10-05",
+      "queue": "ingestion",
+      "priority": "medium",
+      "resolution_note": "Verified deduplication checksum behavior"
+    },
+    "issues": [],
+    "anomalyScore": null,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 10,
+    "classification": "valid",
+    "data": {
+      "ticket_id": "TCK-110",
+      "created_at": "2026-10-05",
+      "queue": "billing",
+      "priority": "low",
+      "resolution_note": "Exported annual compliance summary report"
+    },
+    "issues": [],
+    "anomalyScore": null,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 11,
+    "classification": "valid",
+    "data": {
+      "ticket_id": "TCK-111",
+      "created_at": "2026-10-06",
+      "queue": "schema",
+      "priority": "high",
+      "resolution_note": "Flagged unexpected mixed string values in telemetry"
+    },
+    "issues": [],
+    "anomalyScore": null,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 12,
+    "classification": "valid",
+    "data": {
+      "ticket_id": "TCK-112",
+      "created_at": "2026-10-06",
+      "queue": "access",
+      "priority": "low",
+      "resolution_note": "Confirmed audit trail logging destination"
+    },
+    "issues": [],
+    "anomalyScore": null,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 13,
+    "classification": "valid",
+    "data": {
+      "ticket_id": "TCK-113",
+      "created_at": "2026-10-07",
+      "queue": "ingestion",
+      "priority": "medium",
+      "resolution_note": "Configured retry backoff multiplier to 2x"
+    },
+    "issues": [],
+    "anomalyScore": null,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 14,
+    "classification": "valid",
+    "data": {
+      "ticket_id": "TCK-114",
+      "created_at": "2026-10-07",
+      "queue": "schema",
+      "priority": "low",
+      "resolution_note": "Validated baseline archive compatibility rules"
+    },
+    "issues": [],
+    "anomalyScore": null,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  }
+]

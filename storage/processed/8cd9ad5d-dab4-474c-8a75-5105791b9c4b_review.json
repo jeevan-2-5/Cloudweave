@@ -1,0 +1,107 @@
+[
+  {
+    "rowIndex": 14,
+    "classification": "review",
+    "data": {
+      "timestamp": "2026-12-08T13:00",
+      "location": "San Francisco, US",
+      "temperature_2m": 5.7,
+      "relative_humidity_2m": 86,
+      "wind_speed_10m": 1.5,
+      "surface_pressure": 1024.7,
+      "precipitation": 0,
+      "cloud_cover": 100
+    },
+    "issues": [
+      "Flagged for review by Isolation Forest (anomaly score 0.677 ≥ 0.619).",
+      "cloud_cover is 100, significantly higher than the typical interquartile range (0–2, mean 9.31, z = +3.68, p100)."
+    ],
+    "anomalyScore": 0.6766,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 15,
+    "classification": "review",
+    "data": {
+      "timestamp": "2026-12-08T14:00",
+      "location": "San Francisco, US",
+      "temperature_2m": 6.5,
+      "relative_humidity_2m": 80,
+      "wind_speed_10m": 2.5,
+      "surface_pressure": 1025,
+      "precipitation": 0,
+      "cloud_cover": 100
+    },
+    "issues": [
+      "Flagged for review by Isolation Forest (anomaly score 0.646 ≥ 0.619).",
+      "cloud_cover is 100, significantly higher than the typical interquartile range (0–2, mean 9.31, z = +3.68, p100)."
+    ],
+    "anomalyScore": 0.6463,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 68,
+    "classification": "review",
+    "data": {
+      "timestamp": "2026-12-10T19:00",
+      "location": "San Francisco, US",
+      "temperature_2m": 15.2,
+      "relative_humidity_2m": 48,
+      "wind_speed_10m": 6.9,
+      "surface_pressure": 1022.1,
+      "precipitation": 0,
+      "cloud_cover": 71
+    },
+    "issues": [
+      "Flagged for review by Isolation Forest (anomaly score 0.619 ≥ 0.619).",
+      "relative_humidity_2m is 48, lower than the typical interquartile range (66–75, mean 69.29, z = -2.55, p3)."
+    ],
+    "anomalyScore": 0.6186,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 71,
+    "classification": "review",
+    "data": {
+      "timestamp": "2026-12-10T22:00",
+      "location": "San Francisco, US",
+      "temperature_2m": 16.1,
+      "relative_humidity_2m": 64,
+      "wind_speed_10m": 10.8,
+      "surface_pressure": 1019.9,
+      "precipitation": 0,
+      "cloud_cover": 100
+    },
+    "issues": [
+      "Flagged for review by Isolation Forest (anomaly score 0.654 ≥ 0.619).",
+      "cloud_cover is 100, significantly higher than the typical interquartile range (0–2, mean 9.31, z = +3.68, p100)."
+    ],
+    "anomalyScore": 0.6537,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 72,
+    "classification": "review",
+    "data": {
+      "timestamp": "2026-12-10T23:00",
+      "location": "San Francisco, US",
+      "temperature_2m": 16,
+      "relative_humidity_2m": 73,
+      "wind_speed_10m": 18.5,
+      "surface_pressure": 1019.6,
+      "precipitation": 0,
+      "cloud_cover": 100
+    },
+    "issues": [
+      "Flagged for review by Isolation Forest (anomaly score 0.727 ≥ 0.619).",
+      "cloud_cover is 100, significantly higher than the typical interquartile range (0–2, mean 9.31, z = +3.68, p100)."
+    ],
+    "anomalyScore": 0.7268,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  }
+]

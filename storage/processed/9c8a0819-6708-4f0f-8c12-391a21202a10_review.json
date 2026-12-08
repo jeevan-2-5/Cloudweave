@@ -1,0 +1,86 @@
+[
+  {
+    "rowIndex": 15,
+    "classification": "review",
+    "data": {
+      "record_id": "15",
+      "observed_at": "2026-07-18T14:00Z",
+      "station": "valley_core",
+      "temperature_c": "60.7",
+      "humidity_pct": "11.2",
+      "pressure_hpa": "1007.0",
+      "wind_kmh": "16.6",
+      "condition": "clear"
+    },
+    "issues": [
+      "Flagged for review by Isolation Forest (anomaly score 0.698 ≥ 0.698).",
+      "temperature_c is 60.70, significantly higher than the typical interquartile range (32.35–37.20, mean 34.94, z = +4.99, p100)."
+    ],
+    "anomalyScore": 0.6983,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 30,
+    "classification": "review",
+    "data": {
+      "record_id": "30",
+      "observed_at": "2026-07-19T05:00Z",
+      "station": "valley_core",
+      "temperature_c": "38.4",
+      "humidity_pct": "28.3",
+      "pressure_hpa": "958.4",
+      "wind_kmh": "96.5",
+      "condition": "clear"
+    },
+    "issues": [
+      "Flagged for review by Isolation Forest (anomaly score 0.741 ≥ 0.698).",
+      "pressure_hpa is 958.40, significantly lower than the typical interquartile range (1,006.1–1,009.7, mean 1,006.47, z = -5.60, p2)."
+    ],
+    "anomalyScore": 0.7407,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 44,
+    "classification": "review",
+    "data": {
+      "record_id": "44",
+      "observed_at": "2026-07-19T19:00Z",
+      "station": "harbor_pier",
+      "temperature_c": "12.4",
+      "humidity_pct": "98.4",
+      "pressure_hpa": "1005.5",
+      "wind_kmh": "20.4",
+      "condition": "dry_wind"
+    },
+    "issues": [
+      "Flagged for review by Isolation Forest (anomaly score 0.771 ≥ 0.698).",
+      "humidity_pct is 98.40, significantly higher than the typical interquartile range (29.15–40.25, mean 35.91, z = +5.84, p100)."
+    ],
+    "anomalyScore": 0.7706,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  },
+  {
+    "rowIndex": 53,
+    "classification": "review",
+    "data": {
+      "record_id": "53",
+      "observed_at": "2026-07-20T04:00Z",
+      "station": "harbor_pier",
+      "temperature_c": "38.3",
+      "humidity_pct": "26.6",
+      "pressure_hpa": "964.1",
+      "wind_kmh": "108.2",
+      "condition": "heat_haze"
+    },
+    "issues": [
+      "Flagged for review by Isolation Forest (anomaly score 0.745 ≥ 0.698).",
+      "wind_kmh is 108.20, significantly higher than the typical interquartile range (17.77–22.02, mean 22.30, z = +5.70, p100)."
+    ],
+    "anomalyScore": 0.7448,
+    "isDuplicate": false,
+    "duplicateOfRow": null
+  }
+]

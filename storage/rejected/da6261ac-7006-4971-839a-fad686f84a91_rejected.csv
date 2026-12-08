@@ -1,0 +1,7 @@
+_row_index,_classification,_anomaly_score,_issues,sensor_id,captured_at,zone,voltage_v,vibration_mm,thermal_c,rpm,status
+7,rejected,,Exact duplicate of row #6.,SN-1006,2026-08-10T08:50:00.000Z,sector_b,230.34,1.73,48.8,1462,nominal
+9,rejected,,Row has 6/8 missing fields (75% exceeds 50% threshold).,SN-1008,2026-08-10T09:10:00.000Z,,,,,,
+18,rejected,,Exact duplicate of row #17.,SN-1016,2026-08-10T10:30:00.000Z,sector_b,230.99,2.01,45.1,1488,nominal
+22,rejected,,"Invalid numeric value ""ERR_FAULT"" in column ""voltage_v"".",SN-1020,2026-08-10T11:10:00.000Z,sector_b,ERR_FAULT,1.74,49.0,1458,fault
+28,rejected,,Exact duplicate of row #27.,SN-1025,2026-08-10T12:00:00.000Z,sector_a,232.32,1.48,45.5,1499,nominal
+42,rejected,,"Invalid numeric value ""corrupt"" in column ""vibration_mm"".",SN-1039,2026-08-10T14:20:00.000Z,sector_a,228.26,corrupt,47.5,1502,fault

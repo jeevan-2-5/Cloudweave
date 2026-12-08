@@ -1,0 +1,1279 @@
+{
+  "summary": {
+    "analysisId": "9c8a0819-6708-4f0f-8c12-391a21202a10",
+    "datasetName": "weather_summer_shifted",
+    "originalFilename": "weather_summer_shifted.csv",
+    "fileFormat": "csv",
+    "fileSizeBytes": 3816,
+    "contentHash": "6834dd9ae01068593af6d8f085ce51d16ddf30d9370abd5bcaf87224b1e9a6e4",
+    "duplicateOfAnalysisId": null,
+    "sourceType": "upload",
+    "sourceId": null,
+    "sourceLabel": "Manual file upload",
+    "processedAt": "2026-12-08T16:46:01.353Z",
+    "processingDurationMs": 100,
+    "totalRows": 60,
+    "totalColumns": 8,
+    "validCount": 56,
+    "reviewCount": 4,
+    "rejectedCount": 0,
+    "missingCells": 2,
+    "duplicateCount": 0,
+    "invalidValueCount": 0,
+    "anomalyCount": 4,
+    "anomalyStatus": "completed",
+    "qualityScore": 98.9,
+    "classification": "Excellent",
+    "schemaSignature": "condition|humidity_pct|observed_at|pressure_hpa|record_id|station|temperature_c|wind_kmh",
+    "rawStoredFilename": "9c8a0819-6708-4f0f-8c12-391a21202a10.csv"
+  },
+  "config": {
+    "requiredColumns": [],
+    "numericRanges": [],
+    "maxMissingRatioPerRow": 0.5,
+    "rejectDuplicates": true,
+    "contamination": 0.08,
+    "weights": {
+      "completeness": 25,
+      "validity": 30,
+      "uniqueness": 20,
+      "schemaCompliance": 15,
+      "anomalyStability": 10
+    }
+  },
+  "columns": [
+    {
+      "name": "record_id",
+      "inferredType": "integer",
+      "nonNullCount": 60,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 60,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "isIdentifier": true,
+      "identifierReason": "Column name \"record_id\" matches identifier naming pattern.",
+      "eligibleForMl": false,
+      "mlExclusionReason": "Column name \"record_id\" matches identifier naming pattern.",
+      "numericStats": {
+        "min": 1,
+        "max": 60,
+        "mean": 30.5,
+        "std": 17.3181,
+        "median": 30.5,
+        "q25": 15.75,
+        "q75": 45.25,
+        "p05": 3.95,
+        "p95": 57.05
+      },
+      "topCategories": [
+        {
+          "value": "1",
+          "count": 1,
+          "pct": 1.7
+        },
+        {
+          "value": "2",
+          "count": 1,
+          "pct": 1.7
+        },
+        {
+          "value": "3",
+          "count": 1,
+          "pct": 1.7
+        },
+        {
+          "value": "4",
+          "count": 1,
+          "pct": 1.7
+        },
+        {
+          "value": "5",
+          "count": 1,
+          "pct": 1.7
+        },
+        {
+          "value": "6",
+          "count": 1,
+          "pct": 1.7
+        }
+      ]
+    },
+    {
+      "name": "observed_at",
+      "inferredType": "date",
+      "nonNullCount": 60,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 60,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "2026-07-18T00:00Z",
+        "2026-07-18T01:00Z",
+        "2026-07-18T02:00Z",
+        "2026-07-18T03:00Z"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": false,
+      "mlExclusionReason": "Non-numeric column (date).",
+      "numericStats": null,
+      "topCategories": [
+        {
+          "value": "2026-07-18T00:00Z",
+          "count": 1,
+          "pct": 1.7
+        },
+        {
+          "value": "2026-07-18T01:00Z",
+          "count": 1,
+          "pct": 1.7
+        },
+        {
+          "value": "2026-07-18T02:00Z",
+          "count": 1,
+          "pct": 1.7
+        },
+        {
+          "value": "2026-07-18T03:00Z",
+          "count": 1,
+          "pct": 1.7
+        },
+        {
+          "value": "2026-07-18T04:00Z",
+          "count": 1,
+          "pct": 1.7
+        },
+        {
+          "value": "2026-07-18T05:00Z",
+          "count": 1,
+          "pct": 1.7
+        }
+      ]
+    },
+    {
+      "name": "station",
+      "inferredType": "string",
+      "nonNullCount": 60,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 3,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "north_ridge",
+        "harbor_pier",
+        "valley_core"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": false,
+      "mlExclusionReason": "Non-numeric column (string).",
+      "numericStats": null,
+      "topCategories": [
+        {
+          "value": "north_ridge",
+          "count": 20,
+          "pct": 33.3
+        },
+        {
+          "value": "harbor_pier",
+          "count": 20,
+          "pct": 33.3
+        },
+        {
+          "value": "valley_core",
+          "count": 20,
+          "pct": 33.3
+        }
+      ]
+    },
+    {
+      "name": "temperature_c",
+      "inferredType": "float",
+      "nonNullCount": 59,
+      "missingCount": 1,
+      "missingPct": 1.67,
+      "uniqueCount": 42,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "35.1",
+        "35.2",
+        "37.2",
+        "38.3"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": true,
+      "mlExclusionReason": null,
+      "numericStats": {
+        "min": 12.4,
+        "max": 60.7,
+        "mean": 34.9424,
+        "std": 5.1637,
+        "median": 35.2,
+        "q25": 32.35,
+        "q75": 37.2,
+        "p05": 30.07,
+        "p95": 38.51
+      },
+      "topCategories": [
+        {
+          "value": "35.1",
+          "count": 4,
+          "pct": 6.8
+        },
+        {
+          "value": "36.1",
+          "count": 4,
+          "pct": 6.8
+        },
+        {
+          "value": "37.2",
+          "count": 3,
+          "pct": 5.1
+        },
+        {
+          "value": "35.2",
+          "count": 2,
+          "pct": 3.4
+        },
+        {
+          "value": "38.3",
+          "count": 2,
+          "pct": 3.4
+        },
+        {
+          "value": "37.3",
+          "count": 2,
+          "pct": 3.4
+        }
+      ]
+    },
+    {
+      "name": "humidity_pct",
+      "inferredType": "float",
+      "nonNullCount": 59,
+      "missingCount": 1,
+      "missingPct": 1.67,
+      "uniqueCount": 50,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "36.5",
+        "36.7",
+        "33.5",
+        "28.8"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": true,
+      "mlExclusionReason": null,
+      "numericStats": {
+        "min": 11.2,
+        "max": 98.4,
+        "mean": 35.9085,
+        "std": 10.7029,
+        "median": 36,
+        "q25": 29.15,
+        "q75": 40.25,
+        "p05": 26.88,
+        "p95": 45.84
+      },
+      "topCategories": [
+        {
+          "value": "36.8",
+          "count": 3,
+          "pct": 5.1
+        },
+        {
+          "value": "36.2",
+          "count": 3,
+          "pct": 5.1
+        },
+        {
+          "value": "36.5",
+          "count": 2,
+          "pct": 3.4
+        },
+        {
+          "value": "36.7",
+          "count": 2,
+          "pct": 3.4
+        },
+        {
+          "value": "28.8",
+          "count": 2,
+          "pct": 3.4
+        },
+        {
+          "value": "28.3",
+          "count": 2,
+          "pct": 3.4
+        }
+      ]
+    },
+    {
+      "name": "pressure_hpa",
+      "inferredType": "float",
+      "nonNullCount": 60,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 32,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "1007.8",
+        "1008.4",
+        "1009.0",
+        "1009.4"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": true,
+      "mlExclusionReason": null,
+      "numericStats": {
+        "min": 958.4,
+        "max": 1010.2,
+        "mean": 1006.4667,
+        "std": 8.5786,
+        "median": 1008.15,
+        "q25": 1006.1,
+        "q75": 1009.7,
+        "p05": 1005.4,
+        "p95": 1010.2
+      },
+      "topCategories": [
+        {
+          "value": "1010.2",
+          "count": 6,
+          "pct": 10
+        },
+        {
+          "value": "1010.0",
+          "count": 4,
+          "pct": 6.7
+        },
+        {
+          "value": "1005.7",
+          "count": 4,
+          "pct": 6.7
+        },
+        {
+          "value": "1005.5",
+          "count": 4,
+          "pct": 6.7
+        },
+        {
+          "value": "1009.7",
+          "count": 3,
+          "pct": 5
+        },
+        {
+          "value": "1009.4",
+          "count": 2,
+          "pct": 3.3
+        }
+      ]
+    },
+    {
+      "name": "wind_kmh",
+      "inferredType": "float",
+      "nonNullCount": 60,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 25,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "22.8",
+        "22.0",
+        "20.1",
+        "18.0"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": true,
+      "mlExclusionReason": null,
+      "numericStats": {
+        "min": 16.5,
+        "max": 108.2,
+        "mean": 22.3033,
+        "std": 15.0762,
+        "median": 19.95,
+        "q25": 17.775,
+        "q75": 22.025,
+        "p05": 16.5,
+        "p95": 22.8
+      },
+      "topCategories": [
+        {
+          "value": "22.8",
+          "count": 7,
+          "pct": 11.7
+        },
+        {
+          "value": "16.6",
+          "count": 6,
+          "pct": 10
+        },
+        {
+          "value": "16.5",
+          "count": 4,
+          "pct": 6.7
+        },
+        {
+          "value": "16.7",
+          "count": 4,
+          "pct": 6.7
+        },
+        {
+          "value": "22.0",
+          "count": 3,
+          "pct": 5
+        },
+        {
+          "value": "22.1",
+          "count": 3,
+          "pct": 5
+        }
+      ]
+    },
+    {
+      "name": "condition",
+      "inferredType": "string",
+      "nonNullCount": 60,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 3,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "clear",
+        "heat_haze",
+        "dry_wind"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": false,
+      "mlExclusionReason": "Non-numeric column (string).",
+      "numericStats": null,
+      "topCategories": [
+        {
+          "value": "clear",
+          "count": 36,
+          "pct": 60
+        },
+        {
+          "value": "heat_haze",
+          "count": 12,
+          "pct": 20
+        },
+        {
+          "value": "dry_wind",
+          "count": 12,
+          "pct": 20
+        }
+      ]
+    }
+  ],
+  "passport": {
+    "passportId": "CW-9C8A0819",
+    "analysisId": "9c8a0819-6708-4f0f-8c12-391a21202a10",
+    "datasetName": "weather_summer_shifted",
+    "sourceType": "upload",
+    "sourceLabel": "Manual file upload",
+    "processedAt": "2026-12-08T16:46:01.353Z",
+    "contentHash": "6834dd9ae01068593af6d8f085ce51d16ddf30d9370abd5bcaf87224b1e9a6e4",
+    "overallScore": 98.9,
+    "classification": "Excellent",
+    "metrics": {
+      "completenessPct": 99.58,
+      "validityPct": 100,
+      "uniquenessPct": 100,
+      "schemaCompliancePct": 100,
+      "anomalyPct": 6.67,
+      "anomalyStabilityPct": 90
+    },
+    "recordCounts": {
+      "totalRows": 60,
+      "totalColumns": 8,
+      "validRecords": 56,
+      "reviewRequiredRecords": 4,
+      "rejectedRecords": 0,
+      "missingCells": 2,
+      "duplicateRecords": 0,
+      "invalidValueCount": 0
+    },
+    "scoringFormula": {
+      "rawWeights": {
+        "completeness": 25,
+        "validity": 30,
+        "uniqueness": 20,
+        "schemaCompliance": 15,
+        "anomalyStability": 10
+      },
+      "normalizedWeights": {
+        "completeness": 25,
+        "validity": 30,
+        "uniqueness": 20,
+        "schemaCompliance": 15,
+        "anomalyStability": 10
+      },
+      "equation": "(0.25 × 99.6%) + (0.30 × 100.0%) + (0.20 × 100.0%) + (0.15 × 100.0%) + (0.10 × 90.0%) = 98.9",
+      "contributions": {
+        "completeness": 24.9,
+        "validity": 30,
+        "uniqueness": 20,
+        "schemaCompliance": 15,
+        "anomalyStability": 9
+      }
+    },
+    "thresholds": {
+      "excellent": 90,
+      "good": 75,
+      "needsAttention": 55
+    },
+    "disclaimer": "This Data Reliability Passport is a statistical indicator derived from the configured validation checks and Isolation Forest scoring rules. It does not guarantee that underlying real-world facts are accurate or free from upstream measurement bias."
+  },
+  "anomalies": {
+    "algorithm": "Isolation Forest (100 trees, path-length scoring)",
+    "explanationMethod": "Independent univariate distribution comparisons (z-score, IQR fences, median, and empirical percentile)",
+    "modelDisclaimer": "Isolation Forest assigns anomaly scores from random partition depth and does not natively output feature-level causes. The explanations below are computed separately using transparent statistical comparisons. Flagged rows require human review and are not automatically rejected.",
+    "eligibleFeatures": [
+      "temperature_c",
+      "humidity_pct",
+      "pressure_hpa",
+      "wind_kmh"
+    ],
+    "excludedFeatures": [
+      {
+        "name": "record_id",
+        "reason": "Column name \"record_id\" matches identifier naming pattern."
+      },
+      {
+        "name": "observed_at",
+        "reason": "Non-numeric column (date)."
+      },
+      {
+        "name": "station",
+        "reason": "Non-numeric column (string)."
+      },
+      {
+        "name": "condition",
+        "reason": "Non-numeric column (string)."
+      }
+    ],
+    "rowsEvaluated": 60,
+    "contamination": 0.08,
+    "status": "completed",
+    "skipReason": null,
+    "scoreThreshold": 0.6983,
+    "flaggedCount": 4,
+    "flaggedPct": 6.67,
+    "scoreDistribution": [
+      {
+        "bucket": "0.30–0.37",
+        "count": 0,
+        "flaggedCount": 0
+      },
+      {
+        "bucket": "0.37–0.44",
+        "count": 44,
+        "flaggedCount": 0
+      },
+      {
+        "bucket": "0.44–0.51",
+        "count": 12,
+        "flaggedCount": 0
+      },
+      {
+        "bucket": "0.51–0.58",
+        "count": 0,
+        "flaggedCount": 0
+      },
+      {
+        "bucket": "0.58–0.65",
+        "count": 0,
+        "flaggedCount": 0
+      },
+      {
+        "bucket": "0.65–0.72",
+        "count": 1,
+        "flaggedCount": 1
+      },
+      {
+        "bucket": "0.72–0.79",
+        "count": 3,
+        "flaggedCount": 3
+      },
+      {
+        "bucket": "0.79–0.86",
+        "count": 0,
+        "flaggedCount": 0
+      },
+      {
+        "bucket": "0.86–1.00",
+        "count": 0,
+        "flaggedCount": 0
+      }
+    ],
+    "rowScores": [
+      {
+        "rowIndex": 1,
+        "score": 0.4281,
+        "flagged": false
+      },
+      {
+        "rowIndex": 2,
+        "score": 0.4016,
+        "flagged": false
+      },
+      {
+        "rowIndex": 3,
+        "score": 0.4119,
+        "flagged": false
+      },
+      {
+        "rowIndex": 4,
+        "score": 0.4066,
+        "flagged": false
+      },
+      {
+        "rowIndex": 5,
+        "score": 0.4376,
+        "flagged": false
+      },
+      {
+        "rowIndex": 6,
+        "score": 0.417,
+        "flagged": false
+      },
+      {
+        "rowIndex": 7,
+        "score": 0.4133,
+        "flagged": false
+      },
+      {
+        "rowIndex": 8,
+        "score": 0.4396,
+        "flagged": false
+      },
+      {
+        "rowIndex": 9,
+        "score": 0.4292,
+        "flagged": false
+      },
+      {
+        "rowIndex": 10,
+        "score": 0.43,
+        "flagged": false
+      },
+      {
+        "rowIndex": 11,
+        "score": 0.4051,
+        "flagged": false
+      },
+      {
+        "rowIndex": 12,
+        "score": 0.415,
+        "flagged": false
+      },
+      {
+        "rowIndex": 13,
+        "score": 0.4157,
+        "flagged": false
+      },
+      {
+        "rowIndex": 14,
+        "score": 0.4305,
+        "flagged": false
+      },
+      {
+        "rowIndex": 15,
+        "score": 0.6983,
+        "flagged": true
+      },
+      {
+        "rowIndex": 16,
+        "score": 0.4226,
+        "flagged": false
+      },
+      {
+        "rowIndex": 17,
+        "score": 0.442,
+        "flagged": false
+      },
+      {
+        "rowIndex": 18,
+        "score": 0.4517,
+        "flagged": false
+      },
+      {
+        "rowIndex": 19,
+        "score": 0.453,
+        "flagged": false
+      },
+      {
+        "rowIndex": 20,
+        "score": 0.4378,
+        "flagged": false
+      },
+      {
+        "rowIndex": 21,
+        "score": 0.4468,
+        "flagged": false
+      },
+      {
+        "rowIndex": 22,
+        "score": 0.4388,
+        "flagged": false
+      },
+      {
+        "rowIndex": 23,
+        "score": 0.4349,
+        "flagged": false
+      },
+      {
+        "rowIndex": 24,
+        "score": 0.4129,
+        "flagged": false
+      },
+      {
+        "rowIndex": 25,
+        "score": 0.4076,
+        "flagged": false
+      },
+      {
+        "rowIndex": 26,
+        "score": 0.3997,
+        "flagged": false
+      },
+      {
+        "rowIndex": 27,
+        "score": 0.4107,
+        "flagged": false
+      },
+      {
+        "rowIndex": 28,
+        "score": 0.4323,
+        "flagged": false
+      },
+      {
+        "rowIndex": 29,
+        "score": 0.4193,
+        "flagged": false
+      },
+      {
+        "rowIndex": 30,
+        "score": 0.7407,
+        "flagged": true
+      },
+      {
+        "rowIndex": 31,
+        "score": 0.4373,
+        "flagged": false
+      },
+      {
+        "rowIndex": 32,
+        "score": 0.4248,
+        "flagged": false
+      },
+      {
+        "rowIndex": 33,
+        "score": 0.4278,
+        "flagged": false
+      },
+      {
+        "rowIndex": 34,
+        "score": 0.4084,
+        "flagged": false
+      },
+      {
+        "rowIndex": 35,
+        "score": 0.4064,
+        "flagged": false
+      },
+      {
+        "rowIndex": 36,
+        "score": 0.4333,
+        "flagged": false
+      },
+      {
+        "rowIndex": 37,
+        "score": 0.4493,
+        "flagged": false
+      },
+      {
+        "rowIndex": 38,
+        "score": 0.4108,
+        "flagged": false
+      },
+      {
+        "rowIndex": 39,
+        "score": 0.4274,
+        "flagged": false
+      },
+      {
+        "rowIndex": 40,
+        "score": 0.4411,
+        "flagged": false
+      },
+      {
+        "rowIndex": 41,
+        "score": 0.4563,
+        "flagged": false
+      },
+      {
+        "rowIndex": 42,
+        "score": 0.4412,
+        "flagged": false
+      },
+      {
+        "rowIndex": 43,
+        "score": 0.4589,
+        "flagged": false
+      },
+      {
+        "rowIndex": 44,
+        "score": 0.7706,
+        "flagged": true
+      },
+      {
+        "rowIndex": 45,
+        "score": 0.4453,
+        "flagged": false
+      },
+      {
+        "rowIndex": 46,
+        "score": 0.4506,
+        "flagged": false
+      },
+      {
+        "rowIndex": 47,
+        "score": 0.4399,
+        "flagged": false
+      },
+      {
+        "rowIndex": 48,
+        "score": 0.4134,
+        "flagged": false
+      },
+      {
+        "rowIndex": 49,
+        "score": 0.4051,
+        "flagged": false
+      },
+      {
+        "rowIndex": 50,
+        "score": 0.4105,
+        "flagged": false
+      },
+      {
+        "rowIndex": 51,
+        "score": 0.4183,
+        "flagged": false
+      },
+      {
+        "rowIndex": 52,
+        "score": 0.4311,
+        "flagged": false
+      },
+      {
+        "rowIndex": 53,
+        "score": 0.7448,
+        "flagged": true
+      },
+      {
+        "rowIndex": 54,
+        "score": 0.4136,
+        "flagged": false
+      },
+      {
+        "rowIndex": 55,
+        "score": 0.4293,
+        "flagged": false
+      },
+      {
+        "rowIndex": 56,
+        "score": 0.4397,
+        "flagged": false
+      },
+      {
+        "rowIndex": 57,
+        "score": 0.428,
+        "flagged": false
+      },
+      {
+        "rowIndex": 58,
+        "score": 0.4254,
+        "flagged": false
+      },
+      {
+        "rowIndex": 59,
+        "score": 0.4366,
+        "flagged": false
+      },
+      {
+        "rowIndex": 60,
+        "score": 0.4403,
+        "flagged": false
+      }
+    ],
+    "flaggedRecords": [
+      {
+        "rowIndex": 44,
+        "anomalyScore": 0.7706,
+        "threshold": 0.6983,
+        "record": {
+          "record_id": "44",
+          "observed_at": "2026-07-19T19:00Z",
+          "station": "harbor_pier",
+          "temperature_c": "12.4",
+          "humidity_pct": "98.4",
+          "pressure_hpa": "1005.5",
+          "wind_kmh": "20.4",
+          "condition": "dry_wind"
+        },
+        "reasons": [
+          "humidity_pct is 98.40, significantly higher than the typical interquartile range (29.15–40.25, mean 35.91, z = +5.84, p100).",
+          "temperature_c is 12.40, significantly lower than the typical interquartile range (32.35–37.20, mean 34.94, z = -4.37, p2)."
+        ],
+        "deviations": [
+          {
+            "feature": "humidity_pct",
+            "value": 98.4,
+            "mean": 35.9085,
+            "std": 10.7029,
+            "median": 36,
+            "q25": 29.15,
+            "q75": 40.25,
+            "min": 11.2,
+            "max": 98.4,
+            "zScore": 5.84,
+            "percentile": 100,
+            "direction": "high",
+            "severity": "extreme",
+            "summary": "humidity_pct is 98.40, significantly higher than the typical interquartile range (29.15–40.25, mean 35.91, z = +5.84, p100)."
+          },
+          {
+            "feature": "temperature_c",
+            "value": 12.4,
+            "mean": 34.9424,
+            "std": 5.1637,
+            "median": 35.2,
+            "q25": 32.35,
+            "q75": 37.2,
+            "min": 12.4,
+            "max": 60.7,
+            "zScore": -4.37,
+            "percentile": 1.7,
+            "direction": "low",
+            "severity": "extreme",
+            "summary": "temperature_c is 12.40, significantly lower than the typical interquartile range (32.35–37.20, mean 34.94, z = -4.37, p2)."
+          },
+          {
+            "feature": "wind_kmh",
+            "value": 20.4,
+            "mean": 22.3033,
+            "std": 15.0762,
+            "median": 19.95,
+            "q25": 17.775,
+            "q75": 22.025,
+            "min": 16.5,
+            "max": 108.2,
+            "zScore": -0.13,
+            "percentile": 63.3,
+            "direction": "typical",
+            "severity": "mild",
+            "summary": "wind_kmh is 20.40, near the dataset median (19.95, z = -0.13)."
+          },
+          {
+            "feature": "pressure_hpa",
+            "value": 1005.5,
+            "mean": 1006.4667,
+            "std": 8.5786,
+            "median": 1008.15,
+            "q25": 1006.1,
+            "q75": 1009.7,
+            "min": 958.4,
+            "max": 1010.2,
+            "zScore": -0.11,
+            "percentile": 13.3,
+            "direction": "typical",
+            "severity": "mild",
+            "summary": "pressure_hpa is 1,005.5, near the dataset median (1,008.15, z = -0.11)."
+          }
+        ]
+      },
+      {
+        "rowIndex": 53,
+        "anomalyScore": 0.7448,
+        "threshold": 0.6983,
+        "record": {
+          "record_id": "53",
+          "observed_at": "2026-07-20T04:00Z",
+          "station": "harbor_pier",
+          "temperature_c": "38.3",
+          "humidity_pct": "26.6",
+          "pressure_hpa": "964.1",
+          "wind_kmh": "108.2",
+          "condition": "heat_haze"
+        },
+        "reasons": [
+          "wind_kmh is 108.20, significantly higher than the typical interquartile range (17.77–22.02, mean 22.30, z = +5.70, p100).",
+          "pressure_hpa is 964.10, significantly lower than the typical interquartile range (1,006.1–1,009.7, mean 1,006.47, z = -4.94, p3)."
+        ],
+        "deviations": [
+          {
+            "feature": "wind_kmh",
+            "value": 108.2,
+            "mean": 22.3033,
+            "std": 15.0762,
+            "median": 19.95,
+            "q25": 17.775,
+            "q75": 22.025,
+            "min": 16.5,
+            "max": 108.2,
+            "zScore": 5.7,
+            "percentile": 100,
+            "direction": "high",
+            "severity": "extreme",
+            "summary": "wind_kmh is 108.20, significantly higher than the typical interquartile range (17.77–22.02, mean 22.30, z = +5.70, p100)."
+          },
+          {
+            "feature": "pressure_hpa",
+            "value": 964.1,
+            "mean": 1006.4667,
+            "std": 8.5786,
+            "median": 1008.15,
+            "q25": 1006.1,
+            "q75": 1009.7,
+            "min": 958.4,
+            "max": 1010.2,
+            "zScore": -4.94,
+            "percentile": 3.3,
+            "direction": "low",
+            "severity": "extreme",
+            "summary": "pressure_hpa is 964.10, significantly lower than the typical interquartile range (1,006.1–1,009.7, mean 1,006.47, z = -4.94, p3)."
+          },
+          {
+            "feature": "humidity_pct",
+            "value": 26.6,
+            "mean": 35.9085,
+            "std": 10.7029,
+            "median": 36,
+            "q25": 29.15,
+            "q75": 40.25,
+            "min": 11.2,
+            "max": 98.4,
+            "zScore": -0.87,
+            "percentile": 3.4,
+            "direction": "low",
+            "severity": "mild",
+            "summary": "humidity_pct is 26.60, lower than the typical interquartile range (29.15–40.25, mean 35.91, z = -0.87, p3)."
+          },
+          {
+            "feature": "temperature_c",
+            "value": 38.3,
+            "mean": 34.9424,
+            "std": 5.1637,
+            "median": 35.2,
+            "q25": 32.35,
+            "q75": 37.2,
+            "min": 12.4,
+            "max": 60.7,
+            "zScore": 0.65,
+            "percentile": 91.5,
+            "direction": "typical",
+            "severity": "mild",
+            "summary": "temperature_c is 38.30, near the dataset median (35.20, z = +0.65)."
+          }
+        ]
+      },
+      {
+        "rowIndex": 30,
+        "anomalyScore": 0.7407,
+        "threshold": 0.6983,
+        "record": {
+          "record_id": "30",
+          "observed_at": "2026-07-19T05:00Z",
+          "station": "valley_core",
+          "temperature_c": "38.4",
+          "humidity_pct": "28.3",
+          "pressure_hpa": "958.4",
+          "wind_kmh": "96.5",
+          "condition": "clear"
+        },
+        "reasons": [
+          "pressure_hpa is 958.40, significantly lower than the typical interquartile range (1,006.1–1,009.7, mean 1,006.47, z = -5.60, p2).",
+          "wind_kmh is 96.50, significantly higher than the typical interquartile range (17.77–22.02, mean 22.30, z = +4.92, p98)."
+        ],
+        "deviations": [
+          {
+            "feature": "pressure_hpa",
+            "value": 958.4,
+            "mean": 1006.4667,
+            "std": 8.5786,
+            "median": 1008.15,
+            "q25": 1006.1,
+            "q75": 1009.7,
+            "min": 958.4,
+            "max": 1010.2,
+            "zScore": -5.6,
+            "percentile": 1.7,
+            "direction": "low",
+            "severity": "extreme",
+            "summary": "pressure_hpa is 958.40, significantly lower than the typical interquartile range (1,006.1–1,009.7, mean 1,006.47, z = -5.60, p2)."
+          },
+          {
+            "feature": "wind_kmh",
+            "value": 96.5,
+            "mean": 22.3033,
+            "std": 15.0762,
+            "median": 19.95,
+            "q25": 17.775,
+            "q75": 22.025,
+            "min": 16.5,
+            "max": 108.2,
+            "zScore": 4.92,
+            "percentile": 98.3,
+            "direction": "high",
+            "severity": "extreme",
+            "summary": "wind_kmh is 96.50, significantly higher than the typical interquartile range (17.77–22.02, mean 22.30, z = +4.92, p98)."
+          },
+          {
+            "feature": "humidity_pct",
+            "value": 28.3,
+            "mean": 35.9085,
+            "std": 10.7029,
+            "median": 36,
+            "q25": 29.15,
+            "q75": 40.25,
+            "min": 11.2,
+            "max": 98.4,
+            "zScore": -0.71,
+            "percentile": 18.6,
+            "direction": "typical",
+            "severity": "mild",
+            "summary": "humidity_pct is 28.30, near the dataset median (36, z = -0.71)."
+          },
+          {
+            "feature": "temperature_c",
+            "value": 38.4,
+            "mean": 34.9424,
+            "std": 5.1637,
+            "median": 35.2,
+            "q25": 32.35,
+            "q75": 37.2,
+            "min": 12.4,
+            "max": 60.7,
+            "zScore": 0.67,
+            "percentile": 93.2,
+            "direction": "typical",
+            "severity": "mild",
+            "summary": "temperature_c is 38.40, near the dataset median (35.20, z = +0.67)."
+          }
+        ]
+      },
+      {
+        "rowIndex": 15,
+        "anomalyScore": 0.6983,
+        "threshold": 0.6983,
+        "record": {
+          "record_id": "15",
+          "observed_at": "2026-07-18T14:00Z",
+          "station": "valley_core",
+          "temperature_c": "60.7",
+          "humidity_pct": "11.2",
+          "pressure_hpa": "1007.0",
+          "wind_kmh": "16.6",
+          "condition": "clear"
+        },
+        "reasons": [
+          "temperature_c is 60.70, significantly higher than the typical interquartile range (32.35–37.20, mean 34.94, z = +4.99, p100).",
+          "humidity_pct is 11.20, lower than the typical interquartile range (29.15–40.25, mean 35.91, z = -2.31, p2)."
+        ],
+        "deviations": [
+          {
+            "feature": "temperature_c",
+            "value": 60.7,
+            "mean": 34.9424,
+            "std": 5.1637,
+            "median": 35.2,
+            "q25": 32.35,
+            "q75": 37.2,
+            "min": 12.4,
+            "max": 60.7,
+            "zScore": 4.99,
+            "percentile": 100,
+            "direction": "high",
+            "severity": "extreme",
+            "summary": "temperature_c is 60.70, significantly higher than the typical interquartile range (32.35–37.20, mean 34.94, z = +4.99, p100)."
+          },
+          {
+            "feature": "humidity_pct",
+            "value": 11.2,
+            "mean": 35.9085,
+            "std": 10.7029,
+            "median": 36,
+            "q25": 29.15,
+            "q75": 40.25,
+            "min": 11.2,
+            "max": 98.4,
+            "zScore": -2.31,
+            "percentile": 1.7,
+            "direction": "low",
+            "severity": "elevated",
+            "summary": "humidity_pct is 11.20, lower than the typical interquartile range (29.15–40.25, mean 35.91, z = -2.31, p2)."
+          },
+          {
+            "feature": "wind_kmh",
+            "value": 16.6,
+            "mean": 22.3033,
+            "std": 15.0762,
+            "median": 19.95,
+            "q25": 17.775,
+            "q75": 22.025,
+            "min": 16.5,
+            "max": 108.2,
+            "zScore": -0.38,
+            "percentile": 16.7,
+            "direction": "typical",
+            "severity": "mild",
+            "summary": "wind_kmh is 16.60, near the dataset median (19.95, z = -0.38)."
+          },
+          {
+            "feature": "pressure_hpa",
+            "value": 1007,
+            "mean": 1006.4667,
+            "std": 8.5786,
+            "median": 1008.15,
+            "q25": 1006.1,
+            "q75": 1009.7,
+            "min": 958.4,
+            "max": 1010.2,
+            "zScore": 0.06,
+            "percentile": 36.7,
+            "direction": "typical",
+            "severity": "mild",
+            "summary": "pressure_hpa is 1,007, near the dataset median (1,008.15, z = +0.06)."
+          }
+        ]
+      }
+    ]
+  },
+  "validationNotes": [],
+  "storageArtifacts": {
+    "raw": "raw/9c8a0819-6708-4f0f-8c12-391a21202a10.csv",
+    "validJson": "processed/9c8a0819-6708-4f0f-8c12-391a21202a10_valid.json",
+    "validCsv": "processed/9c8a0819-6708-4f0f-8c12-391a21202a10_valid.csv",
+    "reviewJson": "processed/9c8a0819-6708-4f0f-8c12-391a21202a10_review.json",
+    "reviewCsv": "processed/9c8a0819-6708-4f0f-8c12-391a21202a10_review.csv",
+    "rejectedJson": "rejected/9c8a0819-6708-4f0f-8c12-391a21202a10_rejected.json",
+    "rejectedCsv": "rejected/9c8a0819-6708-4f0f-8c12-391a21202a10_rejected.csv",
+    "reportJson": "reports/9c8a0819-6708-4f0f-8c12-391a21202a10_report.json",
+    "passportJson": "reports/9c8a0819-6708-4f0f-8c12-391a21202a10_passport.json",
+    "baselineJson": "baselines/9c8a0819-6708-4f0f-8c12-391a21202a10_baseline.json"
+  }
+}

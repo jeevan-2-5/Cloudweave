@@ -1,0 +1,996 @@
+{
+  "summary": {
+    "analysisId": "b5a75ed1-90fb-4be1-a26d-89e58aa6264a",
+    "datasetName": "energy_grid_telemetry",
+    "originalFilename": "energy_grid_telemetry.json",
+    "fileFormat": "json",
+    "fileSizeBytes": 10879,
+    "contentHash": "161eac42c1c2a7ed593d6621cc9078e19e69e2e3fb566255ad16a984c7c060b9",
+    "duplicateOfAnalysisId": null,
+    "sourceType": "upload",
+    "sourceId": null,
+    "sourceLabel": "Manual file upload",
+    "processedAt": "2026-12-08T16:46:00.076Z",
+    "processingDurationMs": 25,
+    "totalRows": 45,
+    "totalColumns": 7,
+    "validCount": 43,
+    "reviewCount": 2,
+    "rejectedCount": 0,
+    "missingCells": 0,
+    "duplicateCount": 0,
+    "invalidValueCount": 0,
+    "anomalyCount": 2,
+    "anomalyStatus": "completed",
+    "qualityScore": 99.3,
+    "classification": "Excellent",
+    "schemaSignature": "frequency_hz|interval_utc|load_mw|reading_id|region|renewable_share_pct|transformer_temp_c",
+    "rawStoredFilename": "b5a75ed1-90fb-4be1-a26d-89e58aa6264a.json"
+  },
+  "config": {
+    "requiredColumns": [],
+    "numericRanges": [],
+    "maxMissingRatioPerRow": 0.5,
+    "rejectDuplicates": true,
+    "contamination": 0.08,
+    "weights": {
+      "completeness": 25,
+      "validity": 30,
+      "uniqueness": 20,
+      "schemaCompliance": 15,
+      "anomalyStability": 10
+    }
+  },
+  "columns": [
+    {
+      "name": "reading_id",
+      "inferredType": "integer",
+      "nonNullCount": 45,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 45,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "isIdentifier": true,
+      "identifierReason": "Column name \"reading_id\" matches identifier naming pattern.",
+      "eligibleForMl": false,
+      "mlExclusionReason": "Column name \"reading_id\" matches identifier naming pattern.",
+      "numericStats": {
+        "min": 1,
+        "max": 45,
+        "mean": 23,
+        "std": 12.9872,
+        "median": 23,
+        "q25": 12,
+        "q75": 34,
+        "p05": 3.2,
+        "p95": 42.8
+      },
+      "topCategories": [
+        {
+          "value": "1",
+          "count": 1,
+          "pct": 2.2
+        },
+        {
+          "value": "2",
+          "count": 1,
+          "pct": 2.2
+        },
+        {
+          "value": "3",
+          "count": 1,
+          "pct": 2.2
+        },
+        {
+          "value": "4",
+          "count": 1,
+          "pct": 2.2
+        },
+        {
+          "value": "5",
+          "count": 1,
+          "pct": 2.2
+        },
+        {
+          "value": "6",
+          "count": 1,
+          "pct": 2.2
+        }
+      ]
+    },
+    {
+      "name": "interval_utc",
+      "inferredType": "date",
+      "nonNullCount": 45,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 45,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "2026-09-01T00:00:00.000Z",
+        "2026-09-01T01:00:00.000Z",
+        "2026-09-01T02:00:00.000Z",
+        "2026-09-01T03:00:00.000Z"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": false,
+      "mlExclusionReason": "Non-numeric column (date).",
+      "numericStats": null,
+      "topCategories": [
+        {
+          "value": "2026-09-01T00:00:00.000Z",
+          "count": 1,
+          "pct": 2.2
+        },
+        {
+          "value": "2026-09-01T01:00:00.000Z",
+          "count": 1,
+          "pct": 2.2
+        },
+        {
+          "value": "2026-09-01T02:00:00.000Z",
+          "count": 1,
+          "pct": 2.2
+        },
+        {
+          "value": "2026-09-01T03:00:00.000Z",
+          "count": 1,
+          "pct": 2.2
+        },
+        {
+          "value": "2026-09-01T04:00:00.000Z",
+          "count": 1,
+          "pct": 2.2
+        },
+        {
+          "value": "2026-09-01T05:00:00.000Z",
+          "count": 1,
+          "pct": 2.2
+        }
+      ]
+    },
+    {
+      "name": "region",
+      "inferredType": "string",
+      "nonNullCount": 45,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 3,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "west_coastal",
+        "central_plains",
+        "north_hydro"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": false,
+      "mlExclusionReason": "Non-numeric column (string).",
+      "numericStats": null,
+      "topCategories": [
+        {
+          "value": "west_coastal",
+          "count": 15,
+          "pct": 33.3
+        },
+        {
+          "value": "central_plains",
+          "count": 15,
+          "pct": 33.3
+        },
+        {
+          "value": "north_hydro",
+          "count": 15,
+          "pct": 33.3
+        }
+      ]
+    },
+    {
+      "name": "load_mw",
+      "inferredType": "float",
+      "nonNullCount": 45,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 45,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "347",
+        "343.34",
+        "339.33",
+        "348.05"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": true,
+      "mlExclusionReason": null,
+      "numericStats": {
+        "min": 112.5,
+        "max": 892.4,
+        "mean": 426.3898,
+        "std": 102.2244,
+        "median": 431.23,
+        "q25": 358.16,
+        "q75": 482.15,
+        "p05": 335.734,
+        "p95": 512.348
+      },
+      "topCategories": [
+        {
+          "value": "347",
+          "count": 1,
+          "pct": 2.2
+        },
+        {
+          "value": "343.34",
+          "count": 1,
+          "pct": 2.2
+        },
+        {
+          "value": "339.33",
+          "count": 1,
+          "pct": 2.2
+        },
+        {
+          "value": "348.05",
+          "count": 1,
+          "pct": 2.2
+        },
+        {
+          "value": "373.81",
+          "count": 1,
+          "pct": 2.2
+        },
+        {
+          "value": "406.5",
+          "count": 1,
+          "pct": 2.2
+        }
+      ]
+    },
+    {
+      "name": "frequency_hz",
+      "inferredType": "float",
+      "nonNullCount": 45,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 38,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "60",
+        "60.022",
+        "60.03",
+        "60.02"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": true,
+      "mlExclusionReason": null,
+      "numericStats": {
+        "min": 58.62,
+        "max": 60.03,
+        "mean": 59.97,
+        "std": 0.2045,
+        "median": 60,
+        "q25": 59.981,
+        "q75": 60.02,
+        "p05": 59.971,
+        "p95": 60.029
+      },
+      "topCategories": [
+        {
+          "value": "60.03",
+          "count": 2,
+          "pct": 4.4
+        },
+        {
+          "value": "59.975",
+          "count": 2,
+          "pct": 4.4
+        },
+        {
+          "value": "59.971",
+          "count": 2,
+          "pct": 4.4
+        },
+        {
+          "value": "60.026",
+          "count": 2,
+          "pct": 4.4
+        },
+        {
+          "value": "59.973",
+          "count": 2,
+          "pct": 4.4
+        },
+        {
+          "value": "59.972",
+          "count": 2,
+          "pct": 4.4
+        }
+      ]
+    },
+    {
+      "name": "renewable_share_pct",
+      "inferredType": "float",
+      "nonNullCount": 45,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 8,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "38",
+        "42.7",
+        "47",
+        "50.7"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": true,
+      "mlExclusionReason": null,
+      "numericStats": {
+        "min": 38,
+        "max": 94.2,
+        "mean": 44.9289,
+        "std": 10.0709,
+        "median": 38,
+        "q25": 38,
+        "q75": 50.7,
+        "p05": 38,
+        "p95": 55.4
+      },
+      "topCategories": [
+        {
+          "value": "38",
+          "count": 23,
+          "pct": 51.1
+        },
+        {
+          "value": "42.7",
+          "count": 4,
+          "pct": 8.9
+        },
+        {
+          "value": "47",
+          "count": 4,
+          "pct": 8.9
+        },
+        {
+          "value": "50.7",
+          "count": 4,
+          "pct": 8.9
+        },
+        {
+          "value": "53.6",
+          "count": 4,
+          "pct": 8.9
+        },
+        {
+          "value": "55.4",
+          "count": 4,
+          "pct": 8.9
+        }
+      ]
+    },
+    {
+      "name": "transformer_temp_c",
+      "inferredType": "float",
+      "nonNullCount": 45,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 37,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "49.6",
+        "49.5",
+        "49.3",
+        "49.7"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": true,
+      "mlExclusionReason": null,
+      "numericStats": {
+        "min": 39.1,
+        "max": 74.2,
+        "mean": 53.1933,
+        "std": 4.6041,
+        "median": 53.4,
+        "q25": 50.1,
+        "q75": 55.7,
+        "p05": 49.12,
+        "p95": 57.08
+      },
+      "topCategories": [
+        {
+          "value": "54.4",
+          "count": 3,
+          "pct": 6.7
+        },
+        {
+          "value": "49.7",
+          "count": 2,
+          "pct": 4.4
+        },
+        {
+          "value": "50.8",
+          "count": 2,
+          "pct": 4.4
+        },
+        {
+          "value": "53.4",
+          "count": 2,
+          "pct": 4.4
+        },
+        {
+          "value": "55.7",
+          "count": 2,
+          "pct": 4.4
+        },
+        {
+          "value": "51.4",
+          "count": 2,
+          "pct": 4.4
+        }
+      ]
+    }
+  ],
+  "passport": {
+    "passportId": "CW-B5A75ED1",
+    "analysisId": "b5a75ed1-90fb-4be1-a26d-89e58aa6264a",
+    "datasetName": "energy_grid_telemetry",
+    "sourceType": "upload",
+    "sourceLabel": "Manual file upload",
+    "processedAt": "2026-12-08T16:46:00.076Z",
+    "contentHash": "161eac42c1c2a7ed593d6621cc9078e19e69e2e3fb566255ad16a984c7c060b9",
+    "overallScore": 99.3,
+    "classification": "Excellent",
+    "metrics": {
+      "completenessPct": 100,
+      "validityPct": 100,
+      "uniquenessPct": 100,
+      "schemaCompliancePct": 100,
+      "anomalyPct": 4.44,
+      "anomalyStabilityPct": 93.34
+    },
+    "recordCounts": {
+      "totalRows": 45,
+      "totalColumns": 7,
+      "validRecords": 43,
+      "reviewRequiredRecords": 2,
+      "rejectedRecords": 0,
+      "missingCells": 0,
+      "duplicateRecords": 0,
+      "invalidValueCount": 0
+    },
+    "scoringFormula": {
+      "rawWeights": {
+        "completeness": 25,
+        "validity": 30,
+        "uniqueness": 20,
+        "schemaCompliance": 15,
+        "anomalyStability": 10
+      },
+      "normalizedWeights": {
+        "completeness": 25,
+        "validity": 30,
+        "uniqueness": 20,
+        "schemaCompliance": 15,
+        "anomalyStability": 10
+      },
+      "equation": "(0.25 × 100.0%) + (0.30 × 100.0%) + (0.20 × 100.0%) + (0.15 × 100.0%) + (0.10 × 93.3%) = 99.3",
+      "contributions": {
+        "completeness": 25,
+        "validity": 30,
+        "uniqueness": 20,
+        "schemaCompliance": 15,
+        "anomalyStability": 9.33
+      }
+    },
+    "thresholds": {
+      "excellent": 90,
+      "good": 75,
+      "needsAttention": 55
+    },
+    "disclaimer": "This Data Reliability Passport is a statistical indicator derived from the configured validation checks and Isolation Forest scoring rules. It does not guarantee that underlying real-world facts are accurate or free from upstream measurement bias."
+  },
+  "anomalies": {
+    "algorithm": "Isolation Forest (100 trees, path-length scoring)",
+    "explanationMethod": "Independent univariate distribution comparisons (z-score, IQR fences, median, and empirical percentile)",
+    "modelDisclaimer": "Isolation Forest assigns anomaly scores from random partition depth and does not natively output feature-level causes. The explanations below are computed separately using transparent statistical comparisons. Flagged rows require human review and are not automatically rejected.",
+    "eligibleFeatures": [
+      "load_mw",
+      "frequency_hz",
+      "renewable_share_pct",
+      "transformer_temp_c"
+    ],
+    "excludedFeatures": [
+      {
+        "name": "reading_id",
+        "reason": "Column name \"reading_id\" matches identifier naming pattern."
+      },
+      {
+        "name": "interval_utc",
+        "reason": "Non-numeric column (date)."
+      },
+      {
+        "name": "region",
+        "reason": "Non-numeric column (string)."
+      }
+    ],
+    "rowsEvaluated": 45,
+    "contamination": 0.08,
+    "status": "completed",
+    "skipReason": null,
+    "scoreThreshold": 0.58,
+    "flaggedCount": 2,
+    "flaggedPct": 4.44,
+    "scoreDistribution": [
+      {
+        "bucket": "0.30–0.37",
+        "count": 0,
+        "flaggedCount": 0
+      },
+      {
+        "bucket": "0.37–0.44",
+        "count": 21,
+        "flaggedCount": 0
+      },
+      {
+        "bucket": "0.44–0.51",
+        "count": 21,
+        "flaggedCount": 0
+      },
+      {
+        "bucket": "0.51–0.58",
+        "count": 1,
+        "flaggedCount": 0
+      },
+      {
+        "bucket": "0.58–0.65",
+        "count": 0,
+        "flaggedCount": 0
+      },
+      {
+        "bucket": "0.65–0.72",
+        "count": 0,
+        "flaggedCount": 0
+      },
+      {
+        "bucket": "0.72–0.79",
+        "count": 0,
+        "flaggedCount": 0
+      },
+      {
+        "bucket": "0.79–0.86",
+        "count": 2,
+        "flaggedCount": 2
+      },
+      {
+        "bucket": "0.86–1.00",
+        "count": 0,
+        "flaggedCount": 0
+      }
+    ],
+    "rowScores": [
+      {
+        "rowIndex": 1,
+        "score": 0.4151,
+        "flagged": false
+      },
+      {
+        "rowIndex": 2,
+        "score": 0.4275,
+        "flagged": false
+      },
+      {
+        "rowIndex": 3,
+        "score": 0.4538,
+        "flagged": false
+      },
+      {
+        "rowIndex": 4,
+        "score": 0.4169,
+        "flagged": false
+      },
+      {
+        "rowIndex": 5,
+        "score": 0.4058,
+        "flagged": false
+      },
+      {
+        "rowIndex": 6,
+        "score": 0.423,
+        "flagged": false
+      },
+      {
+        "rowIndex": 7,
+        "score": 0.469,
+        "flagged": false
+      },
+      {
+        "rowIndex": 8,
+        "score": 0.4394,
+        "flagged": false
+      },
+      {
+        "rowIndex": 9,
+        "score": 0.4354,
+        "flagged": false
+      },
+      {
+        "rowIndex": 10,
+        "score": 0.4484,
+        "flagged": false
+      },
+      {
+        "rowIndex": 11,
+        "score": 0.4803,
+        "flagged": false
+      },
+      {
+        "rowIndex": 12,
+        "score": 0.4875,
+        "flagged": false
+      },
+      {
+        "rowIndex": 13,
+        "score": 0.5208,
+        "flagged": false
+      },
+      {
+        "rowIndex": 14,
+        "score": 0.4769,
+        "flagged": false
+      },
+      {
+        "rowIndex": 15,
+        "score": 0.4552,
+        "flagged": false
+      },
+      {
+        "rowIndex": 16,
+        "score": 0.4468,
+        "flagged": false
+      },
+      {
+        "rowIndex": 17,
+        "score": 0.4355,
+        "flagged": false
+      },
+      {
+        "rowIndex": 18,
+        "score": 0.4452,
+        "flagged": false
+      },
+      {
+        "rowIndex": 19,
+        "score": 0.8393,
+        "flagged": true
+      },
+      {
+        "rowIndex": 20,
+        "score": 0.4309,
+        "flagged": false
+      },
+      {
+        "rowIndex": 21,
+        "score": 0.415,
+        "flagged": false
+      },
+      {
+        "rowIndex": 22,
+        "score": 0.4379,
+        "flagged": false
+      },
+      {
+        "rowIndex": 23,
+        "score": 0.4451,
+        "flagged": false
+      },
+      {
+        "rowIndex": 24,
+        "score": 0.4129,
+        "flagged": false
+      },
+      {
+        "rowIndex": 25,
+        "score": 0.4386,
+        "flagged": false
+      },
+      {
+        "rowIndex": 26,
+        "score": 0.4827,
+        "flagged": false
+      },
+      {
+        "rowIndex": 27,
+        "score": 0.4548,
+        "flagged": false
+      },
+      {
+        "rowIndex": 28,
+        "score": 0.4114,
+        "flagged": false
+      },
+      {
+        "rowIndex": 29,
+        "score": 0.4112,
+        "flagged": false
+      },
+      {
+        "rowIndex": 30,
+        "score": 0.4251,
+        "flagged": false
+      },
+      {
+        "rowIndex": 31,
+        "score": 0.4268,
+        "flagged": false
+      },
+      {
+        "rowIndex": 32,
+        "score": 0.4398,
+        "flagged": false
+      },
+      {
+        "rowIndex": 33,
+        "score": 0.428,
+        "flagged": false
+      },
+      {
+        "rowIndex": 34,
+        "score": 0.4614,
+        "flagged": false
+      },
+      {
+        "rowIndex": 35,
+        "score": 0.4825,
+        "flagged": false
+      },
+      {
+        "rowIndex": 36,
+        "score": 0.485,
+        "flagged": false
+      },
+      {
+        "rowIndex": 37,
+        "score": 0.7982,
+        "flagged": true
+      },
+      {
+        "rowIndex": 38,
+        "score": 0.4689,
+        "flagged": false
+      },
+      {
+        "rowIndex": 39,
+        "score": 0.4463,
+        "flagged": false
+      },
+      {
+        "rowIndex": 40,
+        "score": 0.4472,
+        "flagged": false
+      },
+      {
+        "rowIndex": 41,
+        "score": 0.4408,
+        "flagged": false
+      },
+      {
+        "rowIndex": 42,
+        "score": 0.4537,
+        "flagged": false
+      },
+      {
+        "rowIndex": 43,
+        "score": 0.4511,
+        "flagged": false
+      },
+      {
+        "rowIndex": 44,
+        "score": 0.4207,
+        "flagged": false
+      },
+      {
+        "rowIndex": 45,
+        "score": 0.4123,
+        "flagged": false
+      }
+    ],
+    "flaggedRecords": [
+      {
+        "rowIndex": 19,
+        "anomalyScore": 0.8393,
+        "threshold": 0.58,
+        "record": {
+          "reading_id": 19,
+          "interval_utc": "2026-09-01T18:00:00.000Z",
+          "region": "west_coastal",
+          "load_mw": 892.4,
+          "frequency_hz": 58.62,
+          "renewable_share_pct": 38,
+          "transformer_temp_c": 74.2
+        },
+        "reasons": [
+          "frequency_hz is 58.62, significantly lower than the typical interquartile range (59.98–60.02, mean 59.97, z = -6.60, p2).",
+          "load_mw is 892.40, significantly higher than the typical interquartile range (358.16–482.15, mean 426.39, z = +4.56, p100).",
+          "transformer_temp_c is 74.20, significantly higher than the typical interquartile range (50.10–55.70, mean 53.19, z = +4.56, p100)."
+        ],
+        "deviations": [
+          {
+            "feature": "frequency_hz",
+            "value": 58.62,
+            "mean": 59.97,
+            "std": 0.2045,
+            "median": 60,
+            "q25": 59.981,
+            "q75": 60.02,
+            "min": 58.62,
+            "max": 60.03,
+            "zScore": -6.6,
+            "percentile": 2.2,
+            "direction": "low",
+            "severity": "extreme",
+            "summary": "frequency_hz is 58.62, significantly lower than the typical interquartile range (59.98–60.02, mean 59.97, z = -6.60, p2)."
+          },
+          {
+            "feature": "load_mw",
+            "value": 892.4,
+            "mean": 426.3898,
+            "std": 102.2244,
+            "median": 431.23,
+            "q25": 358.16,
+            "q75": 482.15,
+            "min": 112.5,
+            "max": 892.4,
+            "zScore": 4.56,
+            "percentile": 100,
+            "direction": "high",
+            "severity": "extreme",
+            "summary": "load_mw is 892.40, significantly higher than the typical interquartile range (358.16–482.15, mean 426.39, z = +4.56, p100)."
+          },
+          {
+            "feature": "transformer_temp_c",
+            "value": 74.2,
+            "mean": 53.1933,
+            "std": 4.6041,
+            "median": 53.4,
+            "q25": 50.1,
+            "q75": 55.7,
+            "min": 39.1,
+            "max": 74.2,
+            "zScore": 4.56,
+            "percentile": 100,
+            "direction": "high",
+            "severity": "extreme",
+            "summary": "transformer_temp_c is 74.20, significantly higher than the typical interquartile range (50.10–55.70, mean 53.19, z = +4.56, p100)."
+          },
+          {
+            "feature": "renewable_share_pct",
+            "value": 38,
+            "mean": 44.9289,
+            "std": 10.0709,
+            "median": 38,
+            "q25": 38,
+            "q75": 50.7,
+            "min": 38,
+            "max": 94.2,
+            "zScore": -0.69,
+            "percentile": 51.1,
+            "direction": "typical",
+            "severity": "mild",
+            "summary": "renewable_share_pct is 38, near the dataset median (38, z = -0.69)."
+          }
+        ]
+      },
+      {
+        "rowIndex": 37,
+        "anomalyScore": 0.7982,
+        "threshold": 0.58,
+        "record": {
+          "reading_id": 37,
+          "interval_utc": "2026-09-02T12:00:00.000Z",
+          "region": "west_coastal",
+          "load_mw": 112.5,
+          "frequency_hz": 59.985,
+          "renewable_share_pct": 94.2,
+          "transformer_temp_c": 39.1
+        },
+        "reasons": [
+          "renewable_share_pct is 94.20, significantly higher than the typical interquartile range (38–50.70, mean 44.93, z = +4.89, p100).",
+          "load_mw is 112.50, significantly lower than the typical interquartile range (358.16–482.15, mean 426.39, z = -3.07, p2).",
+          "transformer_temp_c is 39.10, significantly lower than the typical interquartile range (50.10–55.70, mean 53.19, z = -3.06, p2)."
+        ],
+        "deviations": [
+          {
+            "feature": "renewable_share_pct",
+            "value": 94.2,
+            "mean": 44.9289,
+            "std": 10.0709,
+            "median": 38,
+            "q25": 38,
+            "q75": 50.7,
+            "min": 38,
+            "max": 94.2,
+            "zScore": 4.89,
+            "percentile": 100,
+            "direction": "high",
+            "severity": "extreme",
+            "summary": "renewable_share_pct is 94.20, significantly higher than the typical interquartile range (38–50.70, mean 44.93, z = +4.89, p100)."
+          },
+          {
+            "feature": "load_mw",
+            "value": 112.5,
+            "mean": 426.3898,
+            "std": 102.2244,
+            "median": 431.23,
+            "q25": 358.16,
+            "q75": 482.15,
+            "min": 112.5,
+            "max": 892.4,
+            "zScore": -3.07,
+            "percentile": 2.2,
+            "direction": "low",
+            "severity": "extreme",
+            "summary": "load_mw is 112.50, significantly lower than the typical interquartile range (358.16–482.15, mean 426.39, z = -3.07, p2)."
+          },
+          {
+            "feature": "transformer_temp_c",
+            "value": 39.1,
+            "mean": 53.1933,
+            "std": 4.6041,
+            "median": 53.4,
+            "q25": 50.1,
+            "q75": 55.7,
+            "min": 39.1,
+            "max": 74.2,
+            "zScore": -3.06,
+            "percentile": 2.2,
+            "direction": "low",
+            "severity": "extreme",
+            "summary": "transformer_temp_c is 39.10, significantly lower than the typical interquartile range (50.10–55.70, mean 53.19, z = -3.06, p2)."
+          },
+          {
+            "feature": "frequency_hz",
+            "value": 59.985,
+            "mean": 59.97,
+            "std": 0.2045,
+            "median": 60,
+            "q25": 59.981,
+            "q75": 60.02,
+            "min": 58.62,
+            "max": 60.03,
+            "zScore": 0.07,
+            "percentile": 33.3,
+            "direction": "typical",
+            "severity": "mild",
+            "summary": "frequency_hz is 59.98, near the dataset median (60, z = +0.07)."
+          }
+        ]
+      }
+    ]
+  },
+  "validationNotes": [
+    "Extracted record array from top-level \"records\" property."
+  ],
+  "storageArtifacts": {
+    "raw": "raw/b5a75ed1-90fb-4be1-a26d-89e58aa6264a.json",
+    "validJson": "processed/b5a75ed1-90fb-4be1-a26d-89e58aa6264a_valid.json",
+    "validCsv": "processed/b5a75ed1-90fb-4be1-a26d-89e58aa6264a_valid.csv",
+    "reviewJson": "processed/b5a75ed1-90fb-4be1-a26d-89e58aa6264a_review.json",
+    "reviewCsv": "processed/b5a75ed1-90fb-4be1-a26d-89e58aa6264a_review.csv",
+    "rejectedJson": "rejected/b5a75ed1-90fb-4be1-a26d-89e58aa6264a_rejected.json",
+    "rejectedCsv": "rejected/b5a75ed1-90fb-4be1-a26d-89e58aa6264a_rejected.csv",
+    "reportJson": "reports/b5a75ed1-90fb-4be1-a26d-89e58aa6264a_report.json",
+    "passportJson": "reports/b5a75ed1-90fb-4be1-a26d-89e58aa6264a_passport.json",
+    "baselineJson": "baselines/b5a75ed1-90fb-4be1-a26d-89e58aa6264a_baseline.json"
+  }
+}

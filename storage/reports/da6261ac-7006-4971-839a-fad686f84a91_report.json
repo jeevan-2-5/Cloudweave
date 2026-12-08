@@ -1,0 +1,905 @@
+{
+  "summary": {
+    "analysisId": "da6261ac-7006-4971-839a-fad686f84a91",
+    "datasetName": "iot_sensors_noisy",
+    "originalFilename": "iot_sensors_noisy.csv",
+    "fileFormat": "csv",
+    "fileSizeBytes": 3276,
+    "contentHash": "3fc71b8eb185dc4d48a85666183629b2ca569bf8080ef04226335da1497977d8",
+    "duplicateOfAnalysisId": null,
+    "sourceType": "upload",
+    "sourceId": null,
+    "sourceLabel": "Manual file upload",
+    "processedAt": "2026-12-08T16:45:59.529Z",
+    "processingDurationMs": 38,
+    "totalRows": 45,
+    "totalColumns": 8,
+    "validCount": 38,
+    "reviewCount": 1,
+    "rejectedCount": 6,
+    "missingCells": 7,
+    "duplicateCount": 3,
+    "invalidValueCount": 2,
+    "anomalyCount": 1,
+    "anomalyStatus": "completed",
+    "qualityScore": 95.8,
+    "classification": "Excellent",
+    "schemaSignature": "captured_at|rpm|sensor_id|status|thermal_c|vibration_mm|voltage_v|zone",
+    "rawStoredFilename": "da6261ac-7006-4971-839a-fad686f84a91.csv"
+  },
+  "config": {
+    "requiredColumns": [],
+    "numericRanges": [],
+    "maxMissingRatioPerRow": 0.5,
+    "rejectDuplicates": true,
+    "contamination": 0.08,
+    "weights": {
+      "completeness": 25,
+      "validity": 30,
+      "uniqueness": 20,
+      "schemaCompliance": 15,
+      "anomalyStability": 10
+    }
+  },
+  "columns": [
+    {
+      "name": "sensor_id",
+      "inferredType": "string",
+      "nonNullCount": 45,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 42,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "SN-1001",
+        "SN-1002",
+        "SN-1003",
+        "SN-1004"
+      ],
+      "isIdentifier": true,
+      "identifierReason": "Column name \"sensor_id\" matches identifier naming pattern.",
+      "eligibleForMl": false,
+      "mlExclusionReason": "Column name \"sensor_id\" matches identifier naming pattern.",
+      "numericStats": null,
+      "topCategories": [
+        {
+          "value": "SN-1006",
+          "count": 2,
+          "pct": 4.4
+        },
+        {
+          "value": "SN-1016",
+          "count": 2,
+          "pct": 4.4
+        },
+        {
+          "value": "SN-1025",
+          "count": 2,
+          "pct": 4.4
+        },
+        {
+          "value": "SN-1001",
+          "count": 1,
+          "pct": 2.2
+        },
+        {
+          "value": "SN-1002",
+          "count": 1,
+          "pct": 2.2
+        },
+        {
+          "value": "SN-1003",
+          "count": 1,
+          "pct": 2.2
+        }
+      ]
+    },
+    {
+      "name": "captured_at",
+      "inferredType": "date",
+      "nonNullCount": 45,
+      "missingCount": 0,
+      "missingPct": 0,
+      "uniqueCount": 42,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "2026-08-10T08:00:00.000Z",
+        "2026-08-10T08:10:00.000Z",
+        "2026-08-10T08:20:00.000Z",
+        "2026-08-10T08:30:00.000Z"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": false,
+      "mlExclusionReason": "Non-numeric column (date).",
+      "numericStats": null,
+      "topCategories": [
+        {
+          "value": "2026-08-10T08:50:00.000Z",
+          "count": 2,
+          "pct": 4.4
+        },
+        {
+          "value": "2026-08-10T10:30:00.000Z",
+          "count": 2,
+          "pct": 4.4
+        },
+        {
+          "value": "2026-08-10T12:00:00.000Z",
+          "count": 2,
+          "pct": 4.4
+        },
+        {
+          "value": "2026-08-10T08:00:00.000Z",
+          "count": 1,
+          "pct": 2.2
+        },
+        {
+          "value": "2026-08-10T08:10:00.000Z",
+          "count": 1,
+          "pct": 2.2
+        },
+        {
+          "value": "2026-08-10T08:20:00.000Z",
+          "count": 1,
+          "pct": 2.2
+        }
+      ]
+    },
+    {
+      "name": "zone",
+      "inferredType": "string",
+      "nonNullCount": 44,
+      "missingCount": 1,
+      "missingPct": 2.22,
+      "uniqueCount": 2,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "sector_a",
+        "sector_b"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": false,
+      "mlExclusionReason": "Non-numeric column (string).",
+      "numericStats": null,
+      "topCategories": [
+        {
+          "value": "sector_a",
+          "count": 22,
+          "pct": 50
+        },
+        {
+          "value": "sector_b",
+          "count": 22,
+          "pct": 50
+        }
+      ]
+    },
+    {
+      "name": "voltage_v",
+      "inferredType": "float",
+      "nonNullCount": 44,
+      "missingCount": 1,
+      "missingPct": 2.22,
+      "uniqueCount": 40,
+      "invalidTypeCount": 1,
+      "sampleValues": [
+        "230.00",
+        "231.36",
+        "232.24",
+        "232.34"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": true,
+      "mlExclusionReason": null,
+      "numericStats": {
+        "min": 227.61,
+        "max": 268.4,
+        "mean": 231.0314,
+        "std": 5.9901,
+        "median": 230.34,
+        "q25": 228.745,
+        "q75": 231.76,
+        "p05": 227.632,
+        "p95": 232.394
+      },
+      "topCategories": [
+        {
+          "value": "230.34",
+          "count": 2,
+          "pct": 4.5
+        },
+        {
+          "value": "232.40",
+          "count": 2,
+          "pct": 4.5
+        },
+        {
+          "value": "230.99",
+          "count": 2,
+          "pct": 4.5
+        },
+        {
+          "value": "232.32",
+          "count": 2,
+          "pct": 4.5
+        },
+        {
+          "value": "230.00",
+          "count": 1,
+          "pct": 2.3
+        },
+        {
+          "value": "231.36",
+          "count": 1,
+          "pct": 2.3
+        }
+      ]
+    },
+    {
+      "name": "vibration_mm",
+      "inferredType": "float",
+      "nonNullCount": 43,
+      "missingCount": 2,
+      "missingPct": 4.44,
+      "uniqueCount": 20,
+      "invalidTypeCount": 1,
+      "sampleValues": [
+        "2.15",
+        "2.02",
+        "1.72",
+        "1.48"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": true,
+      "mlExclusionReason": null,
+      "numericStats": {
+        "min": 1.47,
+        "max": 9.85,
+        "mean": 1.9805,
+        "std": 1.2518,
+        "median": 1.735,
+        "q25": 1.5,
+        "q75": 2.02,
+        "p05": 1.48,
+        "p95": 2.15
+      },
+      "topCategories": [
+        {
+          "value": "1.48",
+          "count": 5,
+          "pct": 11.6
+        },
+        {
+          "value": "2.15",
+          "count": 4,
+          "pct": 9.3
+        },
+        {
+          "value": "1.49",
+          "count": 4,
+          "pct": 9.3
+        },
+        {
+          "value": "1.73",
+          "count": 3,
+          "pct": 7
+        },
+        {
+          "value": "2.01",
+          "count": 3,
+          "pct": 7
+        },
+        {
+          "value": "2.04",
+          "count": 3,
+          "pct": 7
+        }
+      ]
+    },
+    {
+      "name": "thermal_c",
+      "inferredType": "float",
+      "nonNullCount": 44,
+      "missingCount": 1,
+      "missingPct": 2.22,
+      "uniqueCount": 30,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "46.0",
+        "47.2",
+        "48.2",
+        "48.9"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": true,
+      "mlExclusionReason": null,
+      "numericStats": {
+        "min": 42.9,
+        "max": 94.6,
+        "mean": 47.3545,
+        "std": 7.506,
+        "median": 46.35,
+        "q25": 44.3,
+        "q75": 48.525,
+        "p05": 43.015,
+        "p95": 49.1
+      },
+      "topCategories": [
+        {
+          "value": "49.1",
+          "count": 3,
+          "pct": 6.8
+        },
+        {
+          "value": "45.1",
+          "count": 3,
+          "pct": 6.8
+        },
+        {
+          "value": "45.5",
+          "count": 3,
+          "pct": 6.8
+        },
+        {
+          "value": "48.8",
+          "count": 2,
+          "pct": 4.5
+        },
+        {
+          "value": "44.0",
+          "count": 2,
+          "pct": 4.5
+        },
+        {
+          "value": "47.5",
+          "count": 2,
+          "pct": 4.5
+        }
+      ]
+    },
+    {
+      "name": "rpm",
+      "inferredType": "integer",
+      "nonNullCount": 44,
+      "missingCount": 1,
+      "missingPct": 2.22,
+      "uniqueCount": 33,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "1502",
+        "1499",
+        "1492",
+        "1482"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": true,
+      "mlExclusionReason": null,
+      "numericStats": {
+        "min": 1458,
+        "max": 2190,
+        "mean": 1498.4318,
+        "std": 106.5426,
+        "median": 1485.5,
+        "q25": 1469.25,
+        "q75": 1498.25,
+        "p05": 1458.15,
+        "p95": 1502
+      },
+      "topCategories": [
+        {
+          "value": "1502",
+          "count": 3,
+          "pct": 6.8
+        },
+        {
+          "value": "1499",
+          "count": 3,
+          "pct": 6.8
+        },
+        {
+          "value": "1462",
+          "count": 3,
+          "pct": 6.8
+        },
+        {
+          "value": "1458",
+          "count": 3,
+          "pct": 6.8
+        },
+        {
+          "value": "1501",
+          "count": 3,
+          "pct": 6.8
+        },
+        {
+          "value": "1488",
+          "count": 2,
+          "pct": 4.5
+        }
+      ]
+    },
+    {
+      "name": "status",
+      "inferredType": "string",
+      "nonNullCount": 44,
+      "missingCount": 1,
+      "missingPct": 2.22,
+      "uniqueCount": 3,
+      "invalidTypeCount": 0,
+      "sampleValues": [
+        "nominal",
+        "fault",
+        "warning"
+      ],
+      "isIdentifier": false,
+      "identifierReason": null,
+      "eligibleForMl": false,
+      "mlExclusionReason": "Non-numeric column (string).",
+      "numericStats": null,
+      "topCategories": [
+        {
+          "value": "nominal",
+          "count": 41,
+          "pct": 93.2
+        },
+        {
+          "value": "fault",
+          "count": 2,
+          "pct": 4.5
+        },
+        {
+          "value": "warning",
+          "count": 1,
+          "pct": 2.3
+        }
+      ]
+    }
+  ],
+  "passport": {
+    "passportId": "CW-DA6261AC",
+    "analysisId": "da6261ac-7006-4971-839a-fad686f84a91",
+    "datasetName": "iot_sensors_noisy",
+    "sourceType": "upload",
+    "sourceLabel": "Manual file upload",
+    "processedAt": "2026-12-08T16:45:59.529Z",
+    "contentHash": "3fc71b8eb185dc4d48a85666183629b2ca569bf8080ef04226335da1497977d8",
+    "overallScore": 95.8,
+    "classification": "Excellent",
+    "metrics": {
+      "completenessPct": 98.06,
+      "validityPct": 93.33,
+      "uniquenessPct": 93.33,
+      "schemaCompliancePct": 99.43,
+      "anomalyPct": 2.22,
+      "anomalyStabilityPct": 96.67
+    },
+    "recordCounts": {
+      "totalRows": 45,
+      "totalColumns": 8,
+      "validRecords": 38,
+      "reviewRequiredRecords": 1,
+      "rejectedRecords": 6,
+      "missingCells": 7,
+      "duplicateRecords": 3,
+      "invalidValueCount": 2
+    },
+    "scoringFormula": {
+      "rawWeights": {
+        "completeness": 25,
+        "validity": 30,
+        "uniqueness": 20,
+        "schemaCompliance": 15,
+        "anomalyStability": 10
+      },
+      "normalizedWeights": {
+        "completeness": 25,
+        "validity": 30,
+        "uniqueness": 20,
+        "schemaCompliance": 15,
+        "anomalyStability": 10
+      },
+      "equation": "(0.25 × 98.1%) + (0.30 × 93.3%) + (0.20 × 93.3%) + (0.15 × 99.4%) + (0.10 × 96.7%) = 95.8",
+      "contributions": {
+        "completeness": 24.52,
+        "validity": 28,
+        "uniqueness": 18.67,
+        "schemaCompliance": 14.91,
+        "anomalyStability": 9.67
+      }
+    },
+    "thresholds": {
+      "excellent": 90,
+      "good": 75,
+      "needsAttention": 55
+    },
+    "disclaimer": "This Data Reliability Passport is a statistical indicator derived from the configured validation checks and Isolation Forest scoring rules. It does not guarantee that underlying real-world facts are accurate or free from upstream measurement bias."
+  },
+  "anomalies": {
+    "algorithm": "Isolation Forest (100 trees, path-length scoring)",
+    "explanationMethod": "Independent univariate distribution comparisons (z-score, IQR fences, median, and empirical percentile)",
+    "modelDisclaimer": "Isolation Forest assigns anomaly scores from random partition depth and does not natively output feature-level causes. The explanations below are computed separately using transparent statistical comparisons. Flagged rows require human review and are not automatically rejected.",
+    "eligibleFeatures": [
+      "voltage_v",
+      "vibration_mm",
+      "thermal_c",
+      "rpm"
+    ],
+    "excludedFeatures": [
+      {
+        "name": "sensor_id",
+        "reason": "Column name \"sensor_id\" matches identifier naming pattern."
+      },
+      {
+        "name": "captured_at",
+        "reason": "Non-numeric column (date)."
+      },
+      {
+        "name": "zone",
+        "reason": "Non-numeric column (string)."
+      },
+      {
+        "name": "status",
+        "reason": "Non-numeric column (string)."
+      }
+    ],
+    "rowsEvaluated": 39,
+    "contamination": 0.08,
+    "status": "completed",
+    "skipReason": null,
+    "scoreThreshold": 0.58,
+    "flaggedCount": 1,
+    "flaggedPct": 2.56,
+    "scoreDistribution": [
+      {
+        "bucket": "0.30–0.37",
+        "count": 0,
+        "flaggedCount": 0
+      },
+      {
+        "bucket": "0.37–0.44",
+        "count": 0,
+        "flaggedCount": 0
+      },
+      {
+        "bucket": "0.44–0.51",
+        "count": 38,
+        "flaggedCount": 0
+      },
+      {
+        "bucket": "0.51–0.58",
+        "count": 0,
+        "flaggedCount": 0
+      },
+      {
+        "bucket": "0.58–0.65",
+        "count": 0,
+        "flaggedCount": 0
+      },
+      {
+        "bucket": "0.65–0.72",
+        "count": 0,
+        "flaggedCount": 0
+      },
+      {
+        "bucket": "0.72–0.79",
+        "count": 0,
+        "flaggedCount": 0
+      },
+      {
+        "bucket": "0.79–0.86",
+        "count": 0,
+        "flaggedCount": 0
+      },
+      {
+        "bucket": "0.86–1.00",
+        "count": 1,
+        "flaggedCount": 1
+      }
+    ],
+    "rowScores": [
+      {
+        "rowIndex": 1,
+        "score": 0.4996,
+        "flagged": false
+      },
+      {
+        "rowIndex": 2,
+        "score": 0.4508,
+        "flagged": false
+      },
+      {
+        "rowIndex": 3,
+        "score": 0.4619,
+        "flagged": false
+      },
+      {
+        "rowIndex": 4,
+        "score": 0.4863,
+        "flagged": false
+      },
+      {
+        "rowIndex": 5,
+        "score": 0.497,
+        "flagged": false
+      },
+      {
+        "rowIndex": 6,
+        "score": 0.4792,
+        "flagged": false
+      },
+      {
+        "rowIndex": 8,
+        "score": 0.4785,
+        "flagged": false
+      },
+      {
+        "rowIndex": 10,
+        "score": 0.4906,
+        "flagged": false
+      },
+      {
+        "rowIndex": 11,
+        "score": 0.4424,
+        "flagged": false
+      },
+      {
+        "rowIndex": 12,
+        "score": 0.4676,
+        "flagged": false
+      },
+      {
+        "rowIndex": 13,
+        "score": 0.4708,
+        "flagged": false
+      },
+      {
+        "rowIndex": 14,
+        "score": 0.4695,
+        "flagged": false
+      },
+      {
+        "rowIndex": 15,
+        "score": 0.4784,
+        "flagged": false
+      },
+      {
+        "rowIndex": 16,
+        "score": 0.4864,
+        "flagged": false
+      },
+      {
+        "rowIndex": 17,
+        "score": 0.4528,
+        "flagged": false
+      },
+      {
+        "rowIndex": 19,
+        "score": 0.4409,
+        "flagged": false
+      },
+      {
+        "rowIndex": 20,
+        "score": 0.4815,
+        "flagged": false
+      },
+      {
+        "rowIndex": 21,
+        "score": 0.5019,
+        "flagged": false
+      },
+      {
+        "rowIndex": 23,
+        "score": 0.4749,
+        "flagged": false
+      },
+      {
+        "rowIndex": 24,
+        "score": 0.4879,
+        "flagged": false
+      },
+      {
+        "rowIndex": 25,
+        "score": 0.4473,
+        "flagged": false
+      },
+      {
+        "rowIndex": 26,
+        "score": 0.4582,
+        "flagged": false
+      },
+      {
+        "rowIndex": 27,
+        "score": 0.4764,
+        "flagged": false
+      },
+      {
+        "rowIndex": 29,
+        "score": 0.4743,
+        "flagged": false
+      },
+      {
+        "rowIndex": 30,
+        "score": 0.4518,
+        "flagged": false
+      },
+      {
+        "rowIndex": 31,
+        "score": 0.4707,
+        "flagged": false
+      },
+      {
+        "rowIndex": 32,
+        "score": 0.4654,
+        "flagged": false
+      },
+      {
+        "rowIndex": 33,
+        "score": 0.4912,
+        "flagged": false
+      },
+      {
+        "rowIndex": 34,
+        "score": 0.4744,
+        "flagged": false
+      },
+      {
+        "rowIndex": 35,
+        "score": 0.5085,
+        "flagged": false
+      },
+      {
+        "rowIndex": 36,
+        "score": 0.4895,
+        "flagged": false
+      },
+      {
+        "rowIndex": 37,
+        "score": 0.8862,
+        "flagged": true
+      },
+      {
+        "rowIndex": 38,
+        "score": 0.4789,
+        "flagged": false
+      },
+      {
+        "rowIndex": 39,
+        "score": 0.4958,
+        "flagged": false
+      },
+      {
+        "rowIndex": 40,
+        "score": 0.4634,
+        "flagged": false
+      },
+      {
+        "rowIndex": 41,
+        "score": 0.4789,
+        "flagged": false
+      },
+      {
+        "rowIndex": 43,
+        "score": 0.5069,
+        "flagged": false
+      },
+      {
+        "rowIndex": 44,
+        "score": 0.4616,
+        "flagged": false
+      },
+      {
+        "rowIndex": 45,
+        "score": 0.4514,
+        "flagged": false
+      }
+    ],
+    "flaggedRecords": [
+      {
+        "rowIndex": 37,
+        "anomalyScore": 0.8862,
+        "threshold": 0.58,
+        "record": {
+          "sensor_id": "SN-1034",
+          "captured_at": "2026-08-10T13:30:00.000Z",
+          "zone": "sector_b",
+          "voltage_v": "268.40",
+          "vibration_mm": "9.85",
+          "thermal_c": "94.6",
+          "rpm": "2190",
+          "status": "warning"
+        },
+        "reasons": [
+          "rpm is 2,190, significantly higher than the typical interquartile range (1,470.5–1,497.5, mean 1,500.56, z = +6.11, p100).",
+          "vibration_mm is 9.85, significantly higher than the typical interquartile range (1.50–2.03, mean 2.01, z = +5.98, p100).",
+          "voltage_v is 268.40, significantly higher than the typical interquartile range (228.75–231.76, mean 231.09, z = +5.95, p100).",
+          "thermal_c is 94.60, significantly higher than the typical interquartile range (44.15–48.45, mean 47.38, z = +5.94, p100)."
+        ],
+        "deviations": [
+          {
+            "feature": "rpm",
+            "value": 2190,
+            "mean": 1500.5641,
+            "std": 112.7963,
+            "median": 1485,
+            "q25": 1470.5,
+            "q75": 1497.5,
+            "min": 1458,
+            "max": 2190,
+            "zScore": 6.11,
+            "percentile": 100,
+            "direction": "high",
+            "severity": "extreme",
+            "summary": "rpm is 2,190, significantly higher than the typical interquartile range (1,470.5–1,497.5, mean 1,500.56, z = +6.11, p100)."
+          },
+          {
+            "feature": "vibration_mm",
+            "value": 9.85,
+            "mean": 2.0058,
+            "std": 1.312,
+            "median": 1.735,
+            "q25": 1.5,
+            "q75": 2.0275,
+            "min": 1.47,
+            "max": 9.85,
+            "zScore": 5.98,
+            "percentile": 100,
+            "direction": "high",
+            "severity": "extreme",
+            "summary": "vibration_mm is 9.85, significantly higher than the typical interquartile range (1.50–2.03, mean 2.01, z = +5.98, p100)."
+          },
+          {
+            "feature": "voltage_v",
+            "value": 268.4,
+            "mean": 231.0882,
+            "std": 6.2694,
+            "median": 230.26,
+            "q25": 228.745,
+            "q75": 231.76,
+            "min": 227.61,
+            "max": 268.4,
+            "zScore": 5.95,
+            "percentile": 100,
+            "direction": "high",
+            "severity": "extreme",
+            "summary": "voltage_v is 268.40, significantly higher than the typical interquartile range (228.75–231.76, mean 231.09, z = +5.95, p100)."
+          },
+          {
+            "feature": "thermal_c",
+            "value": 94.6,
+            "mean": 47.3769,
+            "std": 7.9511,
+            "median": 46.3,
+            "q25": 44.15,
+            "q75": 48.45,
+            "min": 42.9,
+            "max": 94.6,
+            "zScore": 5.94,
+            "percentile": 100,
+            "direction": "high",
+            "severity": "extreme",
+            "summary": "thermal_c is 94.60, significantly higher than the typical interquartile range (44.15–48.45, mean 47.38, z = +5.94, p100)."
+          }
+        ]
+      }
+    ]
+  },
+  "validationNotes": [],
+  "storageArtifacts": {
+    "raw": "raw/da6261ac-7006-4971-839a-fad686f84a91.csv",
+    "validJson": "processed/da6261ac-7006-4971-839a-fad686f84a91_valid.json",
+    "validCsv": "processed/da6261ac-7006-4971-839a-fad686f84a91_valid.csv",
+    "reviewJson": "processed/da6261ac-7006-4971-839a-fad686f84a91_review.json",
+    "reviewCsv": "processed/da6261ac-7006-4971-839a-fad686f84a91_review.csv",
+    "rejectedJson": "rejected/da6261ac-7006-4971-839a-fad686f84a91_rejected.json",
+    "rejectedCsv": "rejected/da6261ac-7006-4971-839a-fad686f84a91_rejected.csv",
+    "reportJson": "reports/da6261ac-7006-4971-839a-fad686f84a91_report.json",
+    "passportJson": "reports/da6261ac-7006-4971-839a-fad686f84a91_passport.json",
+    "baselineJson": "baselines/da6261ac-7006-4971-839a-fad686f84a91_baseline.json"
+  }
+}

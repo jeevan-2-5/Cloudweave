@@ -1,0 +1,1 @@
+_row_index,_classification,_anomaly_score,_issues,record_id,observed_at,station,temperature_c,humidity_pct,pressure_hpa,wind_kmh,condition
